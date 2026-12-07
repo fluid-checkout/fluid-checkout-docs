@@ -10,4 +10,5 @@ pagination_prev: null
 
 Release notes for Fluid Checkout PRO. Each page covers a major or minor release.
 
+- [Fluid Checkout PRO 5.1](/pro/release-notes/5-1/)
 - [Fluid Checkout PRO 5.0](/pro/release-notes/5-0/)
