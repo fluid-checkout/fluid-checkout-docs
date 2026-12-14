@@ -12,6 +12,11 @@ export const releaseNotesSidebarCategory = {
   items: [
     {
       type: 'doc' as const,
+      id: 'release-notes/5-1' as const,
+      label: '5.1',
+    },
+    {
+      type: 'doc' as const,
       id: 'release-notes/5-0' as const,
       label: '5.0',
     },

@@ -363,10 +363,10 @@ test('published plugin changelogs keep every source version and the readme copy'
   }
 
   const lite = loadPluginChangelog(root, catalog.plugins.find((plugin) => plugin.id === 'lite'), catalog.plugins);
-  assert.equal(lite.merged.entries[0].version, '4.2.7');
-  assert.equal(lite.merged.entries[0].date, '2026-08-19');
+  assert.equal(lite.merged.entries[0].version, '5.0.0');
+  assert.equal(lite.merged.entries[0].date, '2026-11-08');
   assert.equal(lite.merged.entries.at(-1).version, '1.2.0');
-  assert.equal(lite.readmeCount, 15);
+  assert.equal(lite.readmeCount, 4);
   assert.ok(lite.merged.entries.some((entry) => entry.version === '4.0.6' && entry.source === 'changelog'));
   assert.match(lite.page, /:::info\[Using Fluid Checkout PRO\?\]\n\nLooking for Fluid Checkout PRO changes\? See the \[PRO changelog\]\(\/pro\/changelog\/\)\.\n\n:::/);
   assert.doesNotMatch(lite.page, /before merging into PRO/);
@@ -381,7 +381,7 @@ test('published plugin changelogs keep every source version and the readme copy'
   assert.doesNotMatch(lite.page, /Proceed to <next_step>/);
 
   const pro = loadPluginChangelog(root, catalog.plugins.find((plugin) => plugin.id === 'pro'), catalog.plugins);
-  assert.equal(pro.merged.entries[0].version, '4.0.6');
+  assert.equal(pro.merged.entries[0].version, '5.0.0');
   assert.equal(pro.merged.entries.at(-1).version, '1.2.0');
   assert.equal(pro.merged.entries.at(-1).suffix, '(first public release)');
   assert.match(pro.page, /:::info\[Lite changelog\]\n\nLooking for Fluid Checkout Lite changes\? See the \[Lite changelog\]\(\/lite\/changelog\/\)\.\n\n:::/);
@@ -391,7 +391,7 @@ test('published plugin changelogs keep every source version and the readme copy'
   assert.match(pro.page, /^description: "Release history for Fluid Checkout PRO, newest version first\."$/m);
   assert.match(pro.page, /^## 1\.2\.0 – 2022-02-05 \(first public release\) \{\/\* #1-2-0 \*\/\}$/m);
   assert.match(pro.page, /Minimum required version for Fluid Checkout Lite is 4\.2\.0/);
-  assert.equal(pro.readmeCount, 7);
+  assert.equal(pro.readmeCount, 4);
   assert.equal(pro.legacy.length, 3);
   assert.equal(pro.legacy[0].entries.length, 34);
   assert.equal(pro.legacy[1].entries.length, 51);
@@ -414,13 +414,13 @@ test('published plugin changelogs keep every source version and the readme copy'
   assert.ok(pro.legacyPage.indexOf('{/* #fc-google-address-autocomplete */}') < pro.legacyPage.indexOf('{/* #fc-vat-assistant */}'));
   assert.doesNotMatch(pro.legacyPage.split(/^# Changelog legacy add-ons$/m)[1], /data\/pro\/legacy/);
 
-  assert.equal(lite.merged.entries.length, 101);
-  assert.equal(lite.changelogCount, 86);
-  assert.equal(pro.merged.entries.length, 77);
-  assert.equal(pro.changelogCount, 70);
+  assert.equal(lite.merged.entries.length, 103);
+  assert.equal(lite.changelogCount, 99);
+  assert.equal(pro.merged.entries.length, 79);
+  assert.equal(pro.changelogCount, 75);
   assert.deepEqual(counts, {
-    lite: 101,
-    pro: 77,
+    lite: 103,
+    pro: 79,
   });
 });
 
