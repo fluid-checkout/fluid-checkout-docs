@@ -1,6 +1,124 @@
 {
-    "$schema": "https://raw.githubusercontent.com/wp-hooks/generator/1.0.2/schema.json",
+    "$schema": "https://raw.githubusercontent.com/wp-hooks/generator/1.0.3/schema.json",
     "hooks": [
+        {
+            "name": "'fc_admin_settings_render_field_' . $field_type",
+            "file": "inc/admin/admin-settings-renderer.php",
+            "type": "action",
+            "doc": {
+                "description": "Output a settings field of a specific type on the Fluid Checkout settings page.",
+                "long_description": "",
+                "tags": [
+                    {
+                        "name": "param",
+                        "content": "Settings field arguments.",
+                        "types": [
+                            "array"
+                        ],
+                        "variable": "$value"
+                    }
+                ],
+                "long_description_html": ""
+            },
+            "args": 1
+        },
+        {
+            "name": "'fc_admin_settings_tab_' . $tab",
+            "file": "inc/admin/admin-settings-page.php",
+            "type": "action",
+            "doc": {
+                "description": "Output additional content for a tab of the Fluid Checkout settings page.",
+                "long_description": "",
+                "tags": [],
+                "long_description_html": ""
+            },
+            "args": 0
+        },
+        {
+            "name": "'fc_admin_settings_update_' . $tab_args['section']",
+            "aliases": [
+                "fc_admin_settings_update_cart",
+                "fc_admin_settings_update_checkout",
+                "fc_admin_settings_update_local_pickup"
+            ],
+            "file": "inc/admin/admin-settings-page.php",
+            "type": "action",
+            "doc": {
+                "description": "Fires after one settings section is saved on the Fluid Checkout settings page.",
+                "long_description": "The dynamic portion of the hook name, `$section`, refers to the settings section slug. Possible hook names include:\n - `fc_admin_settings_update_checkout` - `fc_admin_settings_update_cart` - `fc_admin_settings_update_local_pickup`",
+                "tags": [
+                    {
+                        "name": "since",
+                        "content": "5.0.0"
+                    }
+                ],
+                "long_description_html": "<p>The dynamic portion of the hook name, <code>$section</code>, refers to the settings section slug. Possible hook names include:</p> <ul> <li><code>fc_admin_settings_update_checkout</code></li> <li><code>fc_admin_settings_update_cart</code></li> <li><code>fc_admin_settings_update_local_pickup</code></li> </ul>"
+            },
+            "args": 0
+        },
+        {
+            "name": "fc_admin_settings_after_content",
+            "file": "inc/admin/admin-settings-page.php",
+            "type": "action",
+            "doc": {
+                "description": "After the settings content column (e.g. page preview).",
+                "long_description": "",
+                "tags": [
+                    {
+                        "name": "param",
+                        "content": "Active settings tab slug.",
+                        "types": [
+                            "string"
+                        ],
+                        "variable": "$current_tab"
+                    }
+                ],
+                "long_description_html": ""
+            },
+            "args": 1
+        },
+        {
+            "name": "fc_admin_settings_layout_start",
+            "file": "inc/admin/admin-settings-page.php",
+            "type": "action",
+            "doc": {
+                "description": "At the start of the settings layout, before the sidebar and content columns.",
+                "long_description": "",
+                "tags": [
+                    {
+                        "name": "param",
+                        "content": "Active settings tab slug.",
+                        "types": [
+                            "string"
+                        ],
+                        "variable": "$current_tab"
+                    }
+                ],
+                "long_description_html": ""
+            },
+            "args": 1
+        },
+        {
+            "name": "fc_admin_settings_saved",
+            "file": "inc/admin/admin-settings-page.php",
+            "type": "action",
+            "doc": {
+                "description": "After settings are saved on the Fluid Checkout settings page.",
+                "long_description": "",
+                "tags": [
+                    {
+                        "name": "param",
+                        "content": "Settings tab slug that was active when saving.",
+                        "types": [
+                            "string"
+                        ],
+                        "variable": "$tab"
+                    }
+                ],
+                "long_description_html": ""
+            },
+            "args": 1
+        },
         {
             "name": "fc_after_checkout_billing_only_form_inside",
             "file": "templates/fc/checkout-steps/checkout/form-billing.php",
@@ -1006,6 +1124,23 @@
             "args": 0
         },
         {
+            "name": "fc_checkout_below_contact_login_separator",
+            "file": "templates/fc/checkout-steps/checkout/form-contact-login.php",
+            "type": "action",
+            "doc": {
+                "description": "Fires below the contact login separator.",
+                "long_description": "",
+                "tags": [
+                    {
+                        "name": "since",
+                        "content": "5.0.0"
+                    }
+                ],
+                "long_description_html": ""
+            },
+            "args": 0
+        },
+        {
             "name": "fc_checkout_contact_after_fields",
             "file": "templates/fc/checkout-steps/checkout/form-contact.php",
             "type": "action",
@@ -1090,7 +1225,7 @@
         },
         {
             "name": "fc_checkout_footer",
-            "file": "templates/compat/themes/enfold/checkout-page-template/checkout/page-checkout-footer.php",
+            "file": "templates/fc/checkout-page-template/checkout/page-checkout-footer.php",
             "type": "action",
             "doc": {
                 "description": "Fires inside the distraction-free checkout footer.",
@@ -1107,7 +1242,7 @@
         },
         {
             "name": "fc_checkout_footer",
-            "file": "templates/fc/checkout-page-template/checkout/page-checkout-footer.php",
+            "file": "templates/compat/themes/enfold/checkout-page-template/checkout/page-checkout-footer.php",
             "type": "action",
             "doc": {
                 "description": "Fires inside the distraction-free checkout footer.",
@@ -1175,7 +1310,7 @@
         },
         {
             "name": "fc_checkout_header",
-            "file": "templates/compat/themes/dt-the7/checkout-page-template/checkout/page-checkout-header.php",
+            "file": "templates/fc/checkout-page-template/checkout/page-checkout-header.php",
             "type": "action",
             "doc": {
                 "description": "Fires inside the distraction-free checkout header.",
@@ -1209,7 +1344,7 @@
         },
         {
             "name": "fc_checkout_header",
-            "file": "templates/fc/checkout-page-template/checkout/page-checkout-header.php",
+            "file": "templates/compat/themes/dt-the7/checkout-page-template/checkout/page-checkout-header.php",
             "type": "action",
             "doc": {
                 "description": "Fires inside the distraction-free checkout header.",
@@ -1537,21 +1672,71 @@
             "args": 0
         },
         {
-            "name": "fc_dashboard_addons_before_list",
-            "file": "inc/admin/admin-setting-type-fc-addons.php",
+            "name": "fc_custom_styles_after",
+            "file": "inc/design-templates.php",
             "type": "action",
             "doc": {
-                "description": "Fires before the Dashboard add-ons list.",
-                "long_description": "Extensions can print markup here, for example a PRO site key field.",
+                "description": "Fires after the custom styles of Fluid Checkout pages are output.",
+                "long_description": "",
                 "tags": [
                     {
                         "name": "since",
-                        "content": "4.2.8"
+                        "content": "5.0.0"
                     }
                 ],
-                "long_description_html": "<p>Extensions can print markup here, for example a PRO site key field.</p>"
+                "long_description_html": ""
             },
             "args": 0
+        },
+        {
+            "name": "fc_guided_setup_wrap_up_content",
+            "file": "inc/admin/guided-setup/guided-setup-fluid-checkout.php",
+            "type": "action",
+            "doc": {
+                "description": "Fires after the wrap-up intro copy, before the support link.",
+                "long_description": "",
+                "tags": [
+                    {
+                        "name": "since",
+                        "content": "5.0.0"
+                    },
+                    {
+                        "name": "param",
+                        "content": "Checkout guided setup instance.",
+                        "types": [
+                            "\\FluidCheckout_Admin_GuidedSetup_FluidCheckout"
+                        ],
+                        "variable": "$wizard"
+                    }
+                ],
+                "long_description_html": ""
+            },
+            "args": 1
+        },
+        {
+            "name": "fc_guided_setup_wrap_up_submit_actions",
+            "file": "inc/admin/guided-setup/guided-setup-fluid-checkout.php",
+            "type": "action",
+            "doc": {
+                "description": "Fires in the wrap-up submit area after Start over and before Finish.",
+                "long_description": "",
+                "tags": [
+                    {
+                        "name": "since",
+                        "content": "5.0.0"
+                    },
+                    {
+                        "name": "param",
+                        "content": "Checkout guided setup instance.",
+                        "types": [
+                            "\\FluidCheckout_Admin_GuidedSetup_FluidCheckout"
+                        ],
+                        "variable": "$wizard"
+                    }
+                ],
+                "long_description_html": ""
+            },
+            "args": 1
         },
         {
             "name": "fc_order_summary_cart_item_details",
@@ -1894,6 +2079,39 @@
                 "long_description_html": ""
             },
             "args": 0
+        },
+        {
+            "name": "woocommerce_checkout_after_cart_item_meta",
+            "file": "templates/fc/checkout-steps/checkout/review-order.php",
+            "type": "action",
+            "doc": {
+                "description": "Fires after the cart item data is rendered in the checkout review order table.",
+                "long_description": "",
+                "tags": [
+                    {
+                        "name": "since",
+                        "content": "11.4.0"
+                    },
+                    {
+                        "name": "param",
+                        "content": "The cart item data.",
+                        "types": [
+                            "array"
+                        ],
+                        "variable": "$cart_item"
+                    },
+                    {
+                        "name": "param",
+                        "content": "The cart item key.",
+                        "types": [
+                            "string"
+                        ],
+                        "variable": "$cart_item_key"
+                    }
+                ],
+                "long_description_html": ""
+            },
+            "args": 2
         },
         {
             "name": "woocommerce_email_customer_address_section",
