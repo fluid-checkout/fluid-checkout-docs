@@ -19,6 +19,41 @@ Additional labels for beta builds are available as extensions to the MAJOR.MINOR
 
 [See latest changes in the plugin's readme.txt](https://github.com/fluid-checkout/fluid-checkout-pro/blob/main/readme.txt)
 
+= 4.0.7 - 2026-10-26 =
+
+* Added checks whether the plugin is active before loading it, preparing for the upcoming release of Lite and PRO 5.0.
+
+= 4.0.6 - 2026-08-19 =
+
+* Bump tested up to WordPress 7.1+
+* Added: Compatibility with theme Sober (by Uixthemes).
+* Added: Compatibility with plugin B2BKing.
+* Added: Compatibility with plugin Order Delivery Date Pro for WooCommerce by Tyche Softwares.
+* Improved: Update replacement files for Revolut Gateway for WooCommerce.
+* Improved: Compatibility with plugin WooCommerce Subscriptions. Add option to show only one shipping methods section for subscription orders.
+* Fixed: Compatibility with theme Shoptimizer. Fix misplaced quantity field layout caused by theme quantity-nav markup conflicting with Fluid Checkout Pro quantity spinners.
+* Fixed: International phone field country flag not being automatically selected when limiting countries to those allowed for shipping or billing.
+* Fixed: Precise phone number validation no longer sends checkout back to the shipping address after refresh for US and similar numbers.
+* Fixed: Fatal error when using international phone number fields with 3rd-party plugins that request the checkout address fields multiple times during the checkout initialization.
+
+= 4.0.5 - 2026-07-26 =
+
+* Bump tested up to WordPress 7.0.2 and WooCommerce 10.9.4
+* Fixed: Compatibility with theme Twenty Twenty-Five.
+* Added: Compatibility with theme Talemy by ThemeSpirit
+* Added: Compatibility with plugin Cart Abandonment Recovery Pro. Fix compatibility issues when using international phone fields with SMS or WhatsApp abandonment tracking.
+* Improved: Compatibility with plugin WooCommerce Delivery & Pickup Date Time Pro (by CodeRockz).
+* Improved: Update Fluid Checkout template files to the current latest versions from WooCommerce.
+* Improved: Set allowed countries to specific international phone number fields using the field attribute `data-intl-tel-allowed-countries`.
+* Fixed: Compatibility with plugin Delivery & Pickup Date Time for WooCommerce (by CodeRockz). Fix delivery information not being displayed correctly on the order pay page.
+* Fixed: Compatibility with plugin Order Delivery for WooCommerce by Kestrel. Fix order delivery details fields not being displayed when local pickup method is selected. Move delivery details information to the appropriate section on the optimized order received page.
+* Fixed: Compatibility with plugin Buy One Get One Free (by Oscar Gare). Fatal error when using version 6.0 and later of that plugin.
+* Fixed: Compatibility with plugin Extra Product Options & Add-Ons for WooCommerce. Fixed Advanced Display mode breaking quantity updates on cart and checkout, removed duplicate edit options link on cart, and fixed empty option labels showing on order pages.
+* Fixed: Layout and style issues when using the Split Design Template.
+* Fixed: Billing address being hidden on the order pay page when positioned as a sub-step before the payment section.
+* Fixed: Pickup point address not being displayed on the order pay page when a local pickup method is selected.
+* Fixed: Billing address section not visible on checkout when using the billing address position "As a sub-step before/after the shipping address section" and the cart does not need shipping.
+
 = 4.0.4 - 2026-05-26 =
 
 * Bump tested up to WordPress 7.0 and WooCommerce 10.8.0
