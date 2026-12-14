@@ -141,7 +141,7 @@ Do not add the plugin-side workflow to this repo. Each plugin repository will la
 
 ### What it does
 
-1. On a push to the plugin's default branch, or when triggered manually, run [wp-hooks/generator](https://github.com/wp-hooks/generator) 1.0.x over the plugin source.
+1. On a push to the plugin's default branch, on a plain semver tag, or when triggered manually from `refs/heads/main` or from a plain semver tag, run [wp-hooks/generator](https://github.com/wp-hooks/generator) 1.0.x over the plugin source. A manual run from any other ref must fail. It must not update the latest hook-data branch.
 2. Authenticate to this repository with a GitHub App token from [`actions/create-github-app-token`](https://github.com/actions/create-github-app-token).
 3. Secrets in the **plugin** repository: `DOCS_APP_ID` and `DOCS_APP_PRIVATE_KEY`.
 4. Open (or update) a pull request against `fluid-checkout/fluid-checkout-docs` that changes **only**:
@@ -167,10 +167,20 @@ Hand-written authentication and overview copy lives in `rest-api-intro/<plugin-i
 
 ### Branch name and pull request
 
-- Branch: `docs/<plugin-id>/hooks-<source-sha>` for hook/changelog updates, or `docs/<plugin-id>/rest-api-<source-sha>` for REST API data
-- Example: `docs/lite/hooks-a1b2c3d4`, `docs/pro/rest-api-a1b2c3d4`
-- Title: `docs(<plugin-id>): update hook data` or `docs(<plugin-id>): update REST API data`
-- The pull request body should name the source repository, commit, and tag (if any).
+Hook and changelog updates use a stable branch. The branch name, commit message, and pull request body do not name the source repository, commit, or ref.
+
+- Fluid Checkout Lite: `docs/fluid-checkout-latest` from `refs/heads/main`, or `docs/fluid-checkout-<version>` on a plain semver tag. Example: `docs/fluid-checkout-4.2.7`.
+- Fluid Checkout PRO: `docs/fluid-checkout-pro-latest` from `refs/heads/main`, or `docs/fluid-checkout-pro-<version>` on a plain semver tag. Example: `docs/fluid-checkout-pro-4.0.7`.
+- `latest` is published only from `refs/heads/main`. A manual run from another branch must fail and must not replace that branch.
+- Title: `docs(<plugin-id>): update hook data`
+- Commit message: `docs(<plugin-id>): update hook data`
+- On a plain semver tag the pull request body may record the version so a later step in this repository can snapshot it. It still does not name the source repository, commit, or ref.
+
+REST API data uses a separate branch.
+
+- Branch: `docs/<plugin-id>/rest-api-<source-sha>`
+- Example: `docs/pro/rest-api-a1b2c3d4`
+- Title: `docs(<plugin-id>): update REST API data`
 
 The App needs contents and pull request write access on `fluid-checkout/fluid-checkout-docs`.
 
@@ -192,7 +202,7 @@ The snapshot command is per docs instance, not for the whole site:
 npm run docusaurus docs:version:pro 4.0.6
 ```
 
-A push to the plugin's default branch updates the latest JSON only. It does not create a version snapshot. A plain semver tag is the only versioning trigger, and even then the snapshot is a later step in this docs repo, not something the plugin workflow should write into `versioned_docs/` yet.
+A push to the plugin's default branch (`refs/heads/main`) updates the latest JSON only, on `docs/fluid-checkout-latest` or `docs/fluid-checkout-pro-latest`. It does not create a version snapshot. A plain semver tag is the only versioning trigger, and even then the snapshot is a later step in this docs repo, not something the plugin workflow should write into `versioned_docs/` yet.
 
 ## Search and deploy
 
