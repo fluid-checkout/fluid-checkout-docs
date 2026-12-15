@@ -25,6 +25,6 @@ apply_filters( 'fc_telemetry_own_plugins', $plugins, $api_url );
 
 ## Since
 
-- `4.2.8`
+Not documented.
 
 Source: `inc/admin/fc-telemetry-client.php`

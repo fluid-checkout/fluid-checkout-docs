@@ -25,6 +25,6 @@ apply_filters( 'fc_telemetry_is_domain_eligible', $eligible, $domain );
 
 ## Since
 
-- `4.2.8`
+Not documented.
 
 Source: `inc/admin/fc-telemetry-client.php`

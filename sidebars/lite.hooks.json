@@ -10,6 +10,36 @@
     "items": [
       {
         "type": "doc",
+        "id": "hooks/fc_admin_settings_after_content",
+        "label": "fc_admin_settings_after_content"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_admin_settings_layout_start",
+        "label": "fc_admin_settings_layout_start"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_admin_settings_render_field_field_type",
+        "label": "fc_admin_settings_render_field_{field_type}"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_admin_settings_saved",
+        "label": "fc_admin_settings_saved"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_admin_settings_tab_tab",
+        "label": "fc_admin_settings_tab_{tab}"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_admin_settings_update_tab_argssection",
+        "label": "fc_admin_settings_update_{tab_args}section"
+      },
+      {
+        "type": "doc",
         "id": "hooks/fc_after_checkout_billing_only_form_inside",
         "label": "fc_after_checkout_billing_only_form_inside"
       },
@@ -210,6 +240,11 @@
       },
       {
         "type": "doc",
+        "id": "hooks/fc_checkout_below_contact_login_separator",
+        "label": "fc_checkout_below_contact_login_separator"
+      },
+      {
+        "type": "doc",
         "id": "hooks/fc_checkout_contact_after_fields",
         "label": "fc_checkout_contact_after_fields"
       },
@@ -330,8 +365,18 @@
       },
       {
         "type": "doc",
-        "id": "hooks/fc_dashboard_addons_before_list",
-        "label": "fc_dashboard_addons_before_list"
+        "id": "hooks/fc_custom_styles_after",
+        "label": "fc_custom_styles_after"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_guided_setup_wrap_up_content",
+        "label": "fc_guided_setup_wrap_up_content"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_guided_setup_wrap_up_submit_actions",
+        "label": "fc_guided_setup_wrap_up_submit_actions"
       },
       {
         "type": "doc",
@@ -416,13 +461,13 @@
       },
       {
         "type": "doc",
-        "id": "hooks/fc_add_payment_method_button_classes",
-        "label": "fc_add_payment_method_button_classes"
+        "id": "hooks/fc_add_phone_localisation_formats",
+        "label": "fc_add_phone_localisation_formats"
       },
       {
         "type": "doc",
-        "id": "hooks/fc_add_phone_localisation_formats",
-        "label": "fc_add_phone_localisation_formats"
+        "id": "hooks/fc_add_pickup_point_info_as_review_text_lines",
+        "label": "fc_add_pickup_point_info_as_review_text_lines"
       },
       {
         "type": "doc",
@@ -451,8 +496,103 @@
       },
       {
         "type": "doc",
+        "id": "hooks/fc_admin_address_book_migration_settings",
+        "label": "fc_admin_address_book_migration_settings"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_admin_notice_icon_url",
+        "label": "fc_admin_notice_icon_url"
+      },
+      {
+        "type": "doc",
         "id": "hooks/fc_admin_notices",
         "label": "fc_admin_notices"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_admin_preview_allowed_hosts",
+        "label": "fc_admin_preview_allowed_hosts"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_admin_preview_args",
+        "label": "fc_admin_preview_args"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_admin_preview_dummy_customer_address",
+        "label": "fc_admin_preview_dummy_customer_address"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_admin_preview_dummy_customer_meta",
+        "label": "fc_admin_preview_dummy_customer_meta"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_admin_preview_dummy_order_fields",
+        "label": "fc_admin_preview_dummy_order_fields"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_admin_preview_dummy_order_meta",
+        "label": "fc_admin_preview_dummy_order_meta"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_admin_preview_dummy_order_props",
+        "label": "fc_admin_preview_dummy_order_props"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_admin_preview_dummy_products",
+        "label": "fc_admin_preview_dummy_products"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_admin_preview_frame_script_settings",
+        "label": "fc_admin_preview_frame_script_settings"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_admin_preview_session_field_keys",
+        "label": "fc_admin_preview_session_field_keys"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_admin_settings",
+        "label": "fc_admin_settings"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_admin_settings_preview_config",
+        "label": "fc_admin_settings_preview_config"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_admin_settings_preview_pages",
+        "label": "fc_admin_settings_preview_pages"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_admin_settings_preview_tab_modes",
+        "label": "fc_admin_settings_preview_tab_modes"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_admin_settings_sections",
+        "label": "fc_admin_settings_sections"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_admin_settings_tabs",
+        "label": "fc_admin_settings_tabs"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_admin_settings_unlocked",
+        "label": "fc_admin_settings_unlocked"
       },
       {
         "type": "doc",
@@ -478,6 +618,16 @@
         "type": "doc",
         "id": "hooks/fc_apply_button_design_styles",
         "label": "fc_apply_button_design_styles"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_available_db_migrations",
+        "label": "fc_available_db_migrations"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_available_shipping_methods",
+        "label": "fc_available_shipping_methods"
       },
       {
         "type": "doc",
@@ -613,11 +763,6 @@
         "type": "doc",
         "id": "hooks/fc_checkout_is_valid_phone_number",
         "label": "fc_checkout_is_valid_phone_number"
-      },
-      {
-        "type": "doc",
-        "id": "hooks/fc_checkout_login_button_classes",
-        "label": "fc_checkout_login_button_classes"
       },
       {
         "type": "doc",
@@ -776,6 +921,11 @@
       },
       {
         "type": "doc",
+        "id": "hooks/fc_compat_gls_for_woocommerce_is_pickup_point_required",
+        "label": "fc_compat_gls_for_woocommerce_is_pickup_point_required"
+      },
+      {
+        "type": "doc",
         "id": "hooks/fc_compat_klarna_checkout_skip_undo_hooks_classes",
         "label": "fc_compat_klarna_checkout_skip_undo_hooks_classes"
       },
@@ -886,6 +1036,11 @@
       },
       {
         "type": "doc",
+        "id": "hooks/fc_customer_accounts_settings",
+        "label": "fc_customer_accounts_settings"
+      },
+      {
+        "type": "doc",
         "id": "hooks/fc_customer_meta_data_clear_fields_order_processed",
         "label": "fc_customer_meta_data_clear_fields_order_processed"
       },
@@ -931,8 +1086,8 @@
       },
       {
         "type": "doc",
-        "id": "hooks/fc_design_template_option_image_url",
-        "label": "fc_design_template_option_image_url"
+        "id": "hooks/fc_design_body_classes",
+        "label": "fc_design_body_classes"
       },
       {
         "type": "doc",
@@ -991,6 +1146,11 @@
       },
       {
         "type": "doc",
+        "id": "hooks/fc_enable_compat_theme_admin_preview_style_theme_slug",
+        "label": "fc_enable_compat_theme_admin_preview_style_{theme_slug}"
+      },
+      {
+        "type": "doc",
         "id": "hooks/fc_enable_compat_theme_edit_address_style_theme_slug",
         "label": "fc_enable_compat_theme_edit_address_style_{theme_slug}"
       },
@@ -1041,6 +1201,11 @@
       },
       {
         "type": "doc",
+        "id": "hooks/fc_express_checkout_settings",
+        "label": "fc_express_checkout_settings"
+      },
+      {
+        "type": "doc",
         "id": "hooks/fc_fix_zoom_in_form_fields_mobile_devices",
         "label": "fc_fix_zoom_in_form_fields_mobile_devices"
       },
@@ -1056,6 +1221,11 @@
       },
       {
         "type": "doc",
+        "id": "hooks/fc_gaa_address_autocomplete_settings",
+        "label": "fc_gaa_address_autocomplete_settings"
+      },
+      {
+        "type": "doc",
         "id": "hooks/fc_get_checkout_layout",
         "label": "fc_get_checkout_layout"
       },
@@ -1063,6 +1233,31 @@
         "type": "doc",
         "id": "hooks/fc_get_checkout_steps_before",
         "label": "fc_get_checkout_steps_before"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_gift_options_settings",
+        "label": "fc_gift_options_settings"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_guided_setup_apply_pro_recommendation_options",
+        "label": "fc_guided_setup_apply_pro_recommendation_options"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_guided_setup_hide_already_applied_recommendations",
+        "label": "fc_guided_setup_hide_already_applied_recommendations"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_guided_setup_pro_recommendation_row_limit",
+        "label": "fc_guided_setup_pro_recommendation_row_limit"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_guided_setup_pro_recommendations_checked_by_default",
+        "label": "fc_guided_setup_pro_recommendations_checked_by_default"
       },
       {
         "type": "doc",
@@ -1093,6 +1288,26 @@
         "type": "doc",
         "id": "hooks/fc_integrations_woocommerce_smart_coupons_settings",
         "label": "fc_integrations_woocommerce_smart_coupons_settings"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_international_phone_settings",
+        "label": "fc_international_phone_settings"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_is_admin_notice_dismissed",
+        "label": "fc_is_admin_notice_dismissed"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_is_admin_preview_request",
+        "label": "fc_is_admin_preview_request"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_is_admin_settings_layout_page",
+        "label": "fc_is_admin_settings_layout_page"
       },
       {
         "type": "doc",
@@ -1141,6 +1356,11 @@
       },
       {
         "type": "doc",
+        "id": "hooks/fc_is_order_pay_page_or_fragment",
+        "label": "fc_is_order_pay_page_or_fragment"
+      },
+      {
+        "type": "doc",
         "id": "hooks/fc_is_shipping_address_available_for_billing",
         "label": "fc_is_shipping_address_available_for_billing"
       },
@@ -1186,8 +1406,18 @@
       },
       {
         "type": "doc",
-        "id": "hooks/fc_layout_selector_option_image_url",
-        "label": "fc_layout_selector_option_image_url"
+        "id": "hooks/fc_js_settings_admin",
+        "label": "fc_js_settings_admin"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_local_pickup_settings",
+        "label": "fc_local_pickup_settings"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_local_pickup_shipping_zone_fields_options",
+        "label": "fc_local_pickup_shipping_zone_fields_options"
       },
       {
         "type": "doc",
@@ -1221,11 +1451,6 @@
       },
       {
         "type": "doc",
-        "id": "hooks/fc_next_step_button_label",
-        "label": "fc_next_step_button_label"
-      },
-      {
-        "type": "doc",
         "id": "hooks/fc_no_order_notes_order_review_notice",
         "label": "fc_no_order_notes_order_review_notice"
       },
@@ -1243,6 +1468,16 @@
         "type": "doc",
         "id": "hooks/fc_no_validation_icon_field_types",
         "label": "fc_no_validation_icon_field_types"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_optional_fields_link_label_lowercase",
+        "label": "fc_optional_fields_link_label_lowercase"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_optional_fields_link_label_preserve_case_languages",
+        "label": "fc_optional_fields_link_label_preserve_case_languages"
       },
       {
         "type": "doc",
@@ -1321,6 +1556,16 @@
       },
       {
         "type": "doc",
+        "id": "hooks/fc_prevent_shipping_method_autoselect",
+        "label": "fc_prevent_shipping_method_autoselect"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_pro_address_book_settings",
+        "label": "fc_pro_address_book_settings"
+      },
+      {
+        "type": "doc",
         "id": "hooks/fc_pro_cart_settings",
         "label": "fc_pro_cart_settings"
       },
@@ -1328,6 +1573,11 @@
         "type": "doc",
         "id": "hooks/fc_pro_checkout_review_order_table_classes",
         "label": "fc_pro_checkout_review_order_table_classes"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_pro_is_order_pay_page_or_fragment",
+        "label": "fc_pro_is_order_pay_page_or_fragment"
       },
       {
         "type": "doc",
@@ -1386,6 +1636,21 @@
       },
       {
         "type": "doc",
+        "id": "hooks/fc_rest_api_documentation_endpoint_classes",
+        "label": "fc_rest_api_documentation_endpoint_classes"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_rest_api_error_definitions",
+        "label": "fc_rest_api_error_definitions"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_rest_api_feature_error_code_map",
+        "label": "fc_rest_api_feature_error_code_map"
+      },
+      {
+        "type": "doc",
         "id": "hooks/fc_save_new_address_data_billing_skip_update",
         "label": "fc_save_new_address_data_billing_skip_update"
       },
@@ -1403,6 +1668,36 @@
         "type": "doc",
         "id": "hooks/fc_set_parsed_posted_data",
         "label": "fc_set_parsed_posted_data"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_settings_context_profile",
+        "label": "fc_settings_context_profile"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_settings_effective_values",
+        "label": "fc_settings_effective_values"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_settings_header_logo_after_title",
+        "label": "fc_settings_header_logo_after_title"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_settings_promo_actions_html",
+        "label": "fc_settings_promo_actions_html"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_setup_checklist_steps",
+        "label": "fc_setup_checklist_steps"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_setup_checklist_tab_to_step",
+        "label": "fc_setup_checklist_tab_to_step"
       },
       {
         "type": "doc",
@@ -1506,11 +1801,6 @@
       },
       {
         "type": "doc",
-        "id": "hooks/fc_shipping_methods_disable_auto_select",
-        "label": "fc_shipping_methods_disable_auto_select"
-      },
-      {
-        "type": "doc",
         "id": "hooks/fc_shipping_not_needed_shipping_field_keys",
         "label": "fc_shipping_not_needed_shipping_field_keys"
       },
@@ -1543,6 +1833,21 @@
         "type": "doc",
         "id": "hooks/fc_shipping_same_as_billing_skip_fields",
         "label": "fc_shipping_same_as_billing_skip_fields"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_shipping_step_substep_visibility",
+        "label": "fc_shipping_step_substep_visibility"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_should_load_admin_preview",
+        "label": "fc_should_load_admin_preview"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_should_load_pro_features",
+        "label": "fc_should_load_pro_features"
       },
       {
         "type": "doc",
@@ -1691,6 +1996,11 @@
       },
       {
         "type": "doc",
+        "id": "hooks/fc_telemetry_guided_setup_progress",
+        "label": "fc_telemetry_guided_setup_progress"
+      },
+      {
+        "type": "doc",
         "id": "hooks/fc_telemetry_is_domain_eligible",
         "label": "fc_telemetry_is_domain_eligible"
       },
@@ -1701,8 +2011,18 @@
       },
       {
         "type": "doc",
+        "id": "hooks/fc_telemetry_payload",
+        "label": "fc_telemetry_payload"
+      },
+      {
+        "type": "doc",
         "id": "hooks/fc_thwcfe_clear_field_keys_skip_list",
         "label": "fc_thwcfe_clear_field_keys_skip_list"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_trust_symbols_settings",
+        "label": "fc_trust_symbols_settings"
       },
       {
         "type": "doc",
@@ -1718,6 +2038,16 @@
         "type": "doc",
         "id": "hooks/fc_use_verbose_loading_indicator",
         "label": "fc_use_verbose_loading_indicator"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_vat_current_section_settings",
+        "label": "fc_vat_{current_section}_settings"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_wc_accounts_managed_option_ids",
+        "label": "fc_wc_accounts_managed_option_ids"
       },
       {
         "type": "doc",

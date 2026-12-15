@@ -28,6 +28,6 @@ apply_filters( 'fc_admin_notices', $value );
 
 ## Since
 
-- `2.3.2`
+- `2.3.2` — Each notice item may include <code>dismissible</code> (bool). Default true. <code>dismissable</code> is a deprecated alias kept for backwards compatibility. It is used only when <code>dismissible</code> is omitted; if both are set, <code>dismissible</code> wins. Each notice item may include <code>visible</code> (bool). Default true. When false, the notice stays registered for dismiss handling but is not output on the current screen.
 
 Source: `inc/admin/admin-notices.php`

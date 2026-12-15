@@ -363,16 +363,19 @@ test('published plugin changelogs keep every source version and the readme copy'
   }
 
   const lite = loadPluginChangelog(root, catalog.plugins.find((plugin) => plugin.id === 'lite'), catalog.plugins);
-  assert.equal(lite.merged.entries[0].version, '5.0.0');
-  assert.equal(lite.merged.entries[0].date, '2026-11-08');
+  assert.equal(lite.merged.entries[0].version, '5.1.0');
+  assert.equal(lite.merged.entries[0].date, '2026-12-14');
   assert.equal(lite.merged.entries.at(-1).version, '1.2.0');
-  assert.equal(lite.readmeCount, 4);
+  assert.equal(lite.readmeCount, 3);
   assert.ok(lite.merged.entries.some((entry) => entry.version === '4.0.6' && entry.source === 'changelog'));
   assert.match(lite.page, /:::info\[Using Fluid Checkout PRO\?\]\n\nLooking for Fluid Checkout PRO changes\? See the \[PRO changelog\]\(\/pro\/changelog\/\)\.\n\n:::/);
   assert.doesNotMatch(lite.page, /before merging into PRO/);
-  assert.ok(lite.page.indexOf('Looking for Fluid Checkout PRO changes?') < lite.page.indexOf('## 4.2.7'));
+  assert.ok(lite.page.indexOf('Looking for Fluid Checkout PRO changes?') < lite.page.indexOf('## 5.1.0'));
+  assert.ok(lite.page.indexOf('## 5.1.0') < lite.page.indexOf('## 5.0.1'));
+  assert.ok(lite.page.indexOf('## 5.0.1') < lite.page.indexOf('## 4.2.7'));
   assert.match(lite.page, /^title: "Fluid Checkout Lite changelog"$/m);
   assert.match(lite.page, /^description: "Release history for Fluid Checkout Lite, newest version first\."$/m);
+  assert.match(lite.page, /\{\/\* #5-1-0 \*\/\}/);
   assert.match(lite.page, /\{\/\* #4-2-7 \*\/\}/);
   assert.match(lite.page, /Add &lt;field>/);
   assert.match(lite.page, /`fc_expansible_section_toggle_label_\{\$key\}_add_optional_text`/);
@@ -381,7 +384,8 @@ test('published plugin changelogs keep every source version and the readme copy'
   assert.doesNotMatch(lite.page, /Proceed to <next_step>/);
 
   const pro = loadPluginChangelog(root, catalog.plugins.find((plugin) => plugin.id === 'pro'), catalog.plugins);
-  assert.equal(pro.merged.entries[0].version, '5.0.0');
+  assert.equal(pro.merged.entries[0].version, '5.1.0');
+  assert.equal(pro.merged.entries[0].date, '2026-12-14');
   assert.equal(pro.merged.entries.at(-1).version, '1.2.0');
   assert.equal(pro.merged.entries.at(-1).suffix, '(first public release)');
   assert.match(pro.page, /:::info\[Lite changelog\]\n\nLooking for Fluid Checkout Lite changes\? See the \[Lite changelog\]\(\/lite\/changelog\/\)\.\n\n:::/);
@@ -391,7 +395,9 @@ test('published plugin changelogs keep every source version and the readme copy'
   assert.match(pro.page, /^description: "Release history for Fluid Checkout PRO, newest version first\."$/m);
   assert.match(pro.page, /^## 1\.2\.0 – 2022-02-05 \(first public release\) \{\/\* #1-2-0 \*\/\}$/m);
   assert.match(pro.page, /Minimum required version for Fluid Checkout Lite is 4\.2\.0/);
-  assert.equal(pro.readmeCount, 4);
+  assert.equal(pro.readmeCount, 3);
+  assert.match(pro.page, /^## 5\.1\.0 - 2026-12-14 \{\/\* #5-1-0 \*\/\}$/m);
+  assert.ok(pro.page.indexOf('## 5.1.0') < pro.page.indexOf('## 5.0.1'));
   assert.equal(pro.legacy.length, 3);
   assert.equal(pro.legacy[0].entries.length, 34);
   assert.equal(pro.legacy[1].entries.length, 51);
@@ -414,13 +420,13 @@ test('published plugin changelogs keep every source version and the readme copy'
   assert.ok(pro.legacyPage.indexOf('{/* #fc-google-address-autocomplete */}') < pro.legacyPage.indexOf('{/* #fc-vat-assistant */}'));
   assert.doesNotMatch(pro.legacyPage.split(/^# Changelog legacy add-ons$/m)[1], /data\/pro\/legacy/);
 
-  assert.equal(lite.merged.entries.length, 103);
-  assert.equal(lite.changelogCount, 99);
-  assert.equal(pro.merged.entries.length, 79);
-  assert.equal(pro.changelogCount, 75);
+  assert.equal(lite.merged.entries.length, 105);
+  assert.equal(lite.changelogCount, 102);
+  assert.equal(pro.merged.entries.length, 81);
+  assert.equal(pro.changelogCount, 78);
   assert.deepEqual(counts, {
-    lite: 103,
-    pro: 79,
+    lite: 105,
+    pro: 81,
   });
 });
 
