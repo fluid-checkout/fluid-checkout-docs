@@ -26,6 +26,6 @@ apply_filters( 'fc_vat_vat_number_account_details_field_additional_args', $addit
 
 ## Since
 
-- `2.0.5`
+- `5.0.0`
 
-Source: `inc/compat/plugins/compat-plugin-fc-address-book.php`
+Source: `inc/checkout-eu-vat.php`
