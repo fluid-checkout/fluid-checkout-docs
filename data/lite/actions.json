@@ -1225,7 +1225,7 @@
         },
         {
             "name": "fc_checkout_footer",
-            "file": "templates/compat/themes/enfold/checkout-page-template/checkout/page-checkout-footer.php",
+            "file": "templates/fc/checkout-page-template/checkout/page-checkout-footer.php",
             "type": "action",
             "doc": {
                 "description": "Fires inside the distraction-free checkout footer.",
@@ -1242,7 +1242,7 @@
         },
         {
             "name": "fc_checkout_footer",
-            "file": "templates/fc/checkout-page-template/checkout/page-checkout-footer.php",
+            "file": "templates/compat/themes/enfold/checkout-page-template/checkout/page-checkout-footer.php",
             "type": "action",
             "doc": {
                 "description": "Fires inside the distraction-free checkout footer.",
@@ -1310,6 +1310,23 @@
         },
         {
             "name": "fc_checkout_header",
+            "file": "templates/fc/checkout-page-template/checkout/page-checkout-header.php",
+            "type": "action",
+            "doc": {
+                "description": "Fires inside the distraction-free checkout header.",
+                "long_description": "",
+                "tags": [
+                    {
+                        "name": "since",
+                        "content": "1.2.0"
+                    }
+                ],
+                "long_description_html": ""
+            },
+            "args": 0
+        },
+        {
+            "name": "fc_checkout_header",
             "file": "templates/compat/themes/enfold/checkout-page-template/checkout/page-checkout-header.php",
             "type": "action",
             "doc": {
@@ -1328,23 +1345,6 @@
         {
             "name": "fc_checkout_header",
             "file": "templates/compat/themes/dt-the7/checkout-page-template/checkout/page-checkout-header.php",
-            "type": "action",
-            "doc": {
-                "description": "Fires inside the distraction-free checkout header.",
-                "long_description": "",
-                "tags": [
-                    {
-                        "name": "since",
-                        "content": "1.2.0"
-                    }
-                ],
-                "long_description_html": ""
-            },
-            "args": 0
-        },
-        {
-            "name": "fc_checkout_header",
-            "file": "templates/fc/checkout-page-template/checkout/page-checkout-header.php",
             "type": "action",
             "doc": {
                 "description": "Fires inside the distraction-free checkout header.",
