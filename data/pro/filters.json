@@ -3018,6 +3018,43 @@
             "args": 2
         },
         {
+            "name": "fc_pro_account_matching_is_user_eligible",
+            "file": "inc/account-matching.php",
+            "type": "filter",
+            "doc": {
+                "description": "Filters whether a registered user can be matched. Defaults to `false` for users with access to manage the website, store or other users.",
+                "long_description": "",
+                "tags": [
+                    {
+                        "name": "since",
+                        "content": "5.1.1"
+                    },
+                    {
+                        "name": "param",
+                        "content": "Whether the user can be matched.",
+                        "types": [
+                            "bool"
+                        ],
+                        "variable": "$is_eligible"
+                    },
+                    {
+                        "name": "param",
+                        "content": "Registered user for the checkout email.",
+                        "types": [
+                            "\\WP_User"
+                        ],
+                        "variable": "$user"
+                    },
+                    {
+                        "name": "return",
+                        "content": "Whether the user can be matched."
+                    }
+                ],
+                "long_description_html": ""
+            },
+            "args": 2
+        },
+        {
             "name": "fc_pro_add_container_class_cart",
             "file": "inc/cart-page.php",
             "type": "filter",
@@ -3542,6 +3579,72 @@
                 "long_description_html": ""
             },
             "args": 3
+        },
+        {
+            "name": "fc_pro_apply_order_to_profile_enabled",
+            "file": "inc/apply-order-to-profile.php",
+            "type": "filter",
+            "doc": {
+                "description": "Filters whether the customer can update their account with the details from the order.",
+                "long_description": "",
+                "tags": [
+                    {
+                        "name": "since",
+                        "content": "5.1.1"
+                    },
+                    {
+                        "name": "param",
+                        "content": "Whether the customer can update their account with the details from the order. Default <code>true</code>.",
+                        "types": [
+                            "bool"
+                        ],
+                        "variable": "$is_allowed"
+                    },
+                    {
+                        "name": "param",
+                        "content": "The order object.",
+                        "types": [
+                            "\\WC_Order"
+                        ],
+                        "variable": "$order"
+                    }
+                ],
+                "long_description_html": ""
+            },
+            "args": 2
+        },
+        {
+            "name": "fc_pro_apply_order_to_profile_order_statuses",
+            "file": "inc/apply-order-to-profile.php",
+            "type": "filter",
+            "doc": {
+                "description": "Filters the order statuses for which customers can update their account with the details from the order.",
+                "long_description": "",
+                "tags": [
+                    {
+                        "name": "since",
+                        "content": "5.1.1"
+                    },
+                    {
+                        "name": "param",
+                        "content": "Order statuses without the <code>wc-</code> prefix.",
+                        "types": [
+                            "string[]"
+                        ],
+                        "variable": "$order_statuses"
+                    },
+                    {
+                        "name": "param",
+                        "content": "The order object.",
+                        "types": [
+                            "\\WC_Order"
+                        ],
+                        "variable": "$order"
+                    }
+                ],
+                "long_description_html": ""
+            },
+            "args": 2
         },
         {
             "name": "fc_pro_cart_action_button_class_continue_shopping",
@@ -4852,6 +4955,14 @@
                     {
                         "name": "since",
                         "content": "1.3.0"
+                    },
+                    {
+                        "name": "param",
+                        "content": "Settings.",
+                        "types": [
+                            "array"
+                        ],
+                        "variable": "$settings"
                     }
                 ],
                 "long_description_html": ""
@@ -11608,39 +11719,6 @@
                 "description": "Email Order Item Thumbnail hook.",
                 "long_description": "",
                 "tags": [
-                    {
-                        "name": "since",
-                        "content": "2.1.0"
-                    }
-                ],
-                "long_description_html": ""
-            },
-            "args": 3
-        },
-        {
-            "name": "woocommerce_order_item_name",
-            "file": "templates/fc-pro/order-details-emails/emails/email-fulfillment-items.php",
-            "type": "filter",
-            "doc": {
-                "description": "Order Item Name hook.",
-                "long_description": "",
-                "tags": [
-                    {
-                        "name": "param",
-                        "content": "The item name HTML.",
-                        "types": [
-                            "string"
-                        ],
-                        "variable": "$item_name"
-                    },
-                    {
-                        "name": "param",
-                        "content": "The item being displayed.",
-                        "types": [
-                            "\\WC_Order_Item_Product"
-                        ],
-                        "variable": "$item"
-                    },
                     {
                         "name": "since",
                         "content": "2.1.0"

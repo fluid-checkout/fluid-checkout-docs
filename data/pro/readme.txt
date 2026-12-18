@@ -4,7 +4,7 @@ Tags: woocommerce, checkout, conversion, multi-step, one-page
 Requires PHP: 7.4
 Requires at least: 6.5
 Tested up to: 7.2
-Stable tag: 5.1.0
+Stable tag: 5.1.1
 License: Proprietary
 License URI: https://fluidcheckout.com/terms/
 
@@ -36,6 +36,24 @@ Press the "Upload Plugin" and select the zip file, then click "Install Now".
 
 
 == Changelog ==
+
+= 5.1.1 - 2026-12-17 =
+
+* Added: Option to update the account details from an order.
+* Improved: Save addresses from orders matched to an existing customer as new entries in their address book.
+* Improved: Account matching keeps the saved details of existing customers.
+* Improved: Account matching links orders to customer accounts only.
+* Improved: Access checks for customer orders and account creation on the order received page.
+* Improved: Keep the create-account password across checkout reloads without printing it in the page, by storing it encrypted in the session.
+* Improved: Skip account passwords and oversized values when saving checkout data to the customer session.
+* Improved: "Turn them on" link on the side cart settings preview now opens the Cart settings, where the side cart option is.
+* Fixed: Account and save address fields changing for existing customers when the existing account message is disabled.
+* Fixed: Text with square brackets entered in the cart not always shown as entered.
+* Fixed: Text with square brackets in order notes, addresses and gift messages not always shown as entered.
+* Fixed: Continuous cart fragments AJAX requests with themes that sync the WooCommerce blocks cart store, such as Blocksy.
+* Fixed: Permission checks when activating Fluid Checkout add-ons from the dashboard.
+* Fixed: Pickup point names and addresses with square brackets not always shown correctly.
+* Fixed: Text with square brackets entered in the checkout fields not always shown as entered.
 
 = 5.1.0 - 2026-12-14 =
 
