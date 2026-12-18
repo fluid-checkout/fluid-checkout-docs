@@ -768,41 +768,13 @@
         {
             "name": "fc_' . $current_section . '_settings",
             "aliases": [
-                "fc_license_keys_settings"
+                "fc__settings"
             ],
-            "file": "inc/admin/admin-settings-license-keys.php",
-            "type": "filter",
-            "doc": {
-                "description": "Filters the License keys settings.",
-                "long_description": "The dynamic portion of the hook name, `$current_section`, refers to the settings section slug. Possible hook names include:\n - `fc_license_keys_settings`",
-                "tags": [
-                    {
-                        "name": "since",
-                        "content": "5.0.0"
-                    },
-                    {
-                        "name": "param",
-                        "content": "Current settings section slug.",
-                        "types": [
-                            "string"
-                        ],
-                        "variable": "$current_section"
-                    }
-                ],
-                "long_description_html": "<p>The dynamic portion of the hook name, <code>$current_section</code>, refers to the settings section slug. Possible hook names include:</p> <ul> <li><code>fc_license_keys_settings</code></li> </ul>"
-            },
-            "args": 2
-        },
-        {
-            "name": "fc_' . $current_section . '_settings",
-            "aliases": [
-                "fc_tools_settings"
-            ],
-            "file": "inc/admin/admin-settings-tools.php",
+            "file": "inc/admin/admin-settings-dashboard.php",
             "type": "filter",
             "doc": {
                 "description": "Filters the settings for one Fluid Checkout admin section.",
-                "long_description": "The dynamic portion of the hook name, `$current_section`, refers to the settings section slug. At this call the section is fixed by the surrounding condition. Possible hook names include:\n - `fc_tools_settings`",
+                "long_description": "The dynamic portion of the hook name, `$current_section`, refers to the settings section slug. The dashboard section slug is an empty string, so the hook name is `fc__settings`. Possible hook names include:\n - `fc__settings`",
                 "tags": [
                     {
                         "name": "since",
@@ -825,7 +797,7 @@
                         "variable": "$current_section"
                     }
                 ],
-                "long_description_html": "<p>The dynamic portion of the hook name, <code>$current_section</code>, refers to the settings section slug. At this call the section is fixed by the surrounding condition. Possible hook names include:</p> <ul> <li><code>fc_tools_settings</code></li> </ul>"
+                "long_description_html": "<p>The dynamic portion of the hook name, <code>$current_section</code>, refers to the settings section slug. The dashboard section slug is an empty string, so the hook name is <code>fc__settings</code>. Possible hook names include:</p> <ul> <li><code>fc__settings</code></li> </ul>"
             },
             "args": 2
         },
@@ -868,13 +840,13 @@
         {
             "name": "fc_' . $current_section . '_settings",
             "aliases": [
-                "fc__settings"
+                "fc_tools_settings"
             ],
-            "file": "inc/admin/admin-settings-dashboard.php",
+            "file": "inc/admin/admin-settings-tools.php",
             "type": "filter",
             "doc": {
                 "description": "Filters the settings for one Fluid Checkout admin section.",
-                "long_description": "The dynamic portion of the hook name, `$current_section`, refers to the settings section slug. The dashboard section slug is an empty string, so the hook name is `fc__settings`. Possible hook names include:\n - `fc__settings`",
+                "long_description": "The dynamic portion of the hook name, `$current_section`, refers to the settings section slug. At this call the section is fixed by the surrounding condition. Possible hook names include:\n - `fc_tools_settings`",
                 "tags": [
                     {
                         "name": "since",
@@ -897,20 +869,20 @@
                         "variable": "$current_section"
                     }
                 ],
-                "long_description_html": "<p>The dynamic portion of the hook name, <code>$current_section</code>, refers to the settings section slug. The dashboard section slug is an empty string, so the hook name is <code>fc__settings</code>. Possible hook names include:</p> <ul> <li><code>fc__settings</code></li> </ul>"
+                "long_description_html": "<p>The dynamic portion of the hook name, <code>$current_section</code>, refers to the settings section slug. At this call the section is fixed by the surrounding condition. Possible hook names include:</p> <ul> <li><code>fc_tools_settings</code></li> </ul>"
             },
             "args": 2
         },
         {
-            "name": "fc_' . $current_section . '_settings_add",
+            "name": "fc_' . $current_section . '_settings",
             "aliases": [
-                "fc_license_keys_settings_add"
+                "fc_license_keys_settings"
             ],
             "file": "inc/admin/admin-settings-license-keys.php",
             "type": "filter",
             "doc": {
-                "description": "Filters extra settings rows appended to the License keys section.",
-                "long_description": "The dynamic portion of the hook name, `$current_section`, refers to the settings section slug. Possible hook names include:\n - `fc_license_keys_settings_add`",
+                "description": "Filters the License keys settings.",
+                "long_description": "The dynamic portion of the hook name, `$current_section`, refers to the settings section slug. Possible hook names include:\n - `fc_license_keys_settings`",
                 "tags": [
                     {
                         "name": "since",
@@ -925,7 +897,7 @@
                         "variable": "$current_section"
                     }
                 ],
-                "long_description_html": "<p>The dynamic portion of the hook name, <code>$current_section</code>, refers to the settings section slug. Possible hook names include:</p> <ul> <li><code>fc_license_keys_settings_add</code></li> </ul>"
+                "long_description_html": "<p>The dynamic portion of the hook name, <code>$current_section</code>, refers to the settings section slug. Possible hook names include:</p> <ul> <li><code>fc_license_keys_settings</code></li> </ul>"
             },
             "args": 2
         },
@@ -964,6 +936,59 @@
                 "long_description_html": "<p>The dynamic portion of the hook name, <code>$current_section</code>, refers to the settings section slug. At this call the section is fixed by the surrounding condition. Possible hook names include:</p> <ul> <li><code>fc_integrations_settings_add</code></li> </ul>"
             },
             "args": 2
+        },
+        {
+            "name": "fc_' . $current_section . '_settings_add",
+            "aliases": [
+                "fc_license_keys_settings_add"
+            ],
+            "file": "inc/admin/admin-settings-license-keys.php",
+            "type": "filter",
+            "doc": {
+                "description": "Filters extra settings rows appended to the License keys section.",
+                "long_description": "The dynamic portion of the hook name, `$current_section`, refers to the settings section slug. Possible hook names include:\n - `fc_license_keys_settings_add`",
+                "tags": [
+                    {
+                        "name": "since",
+                        "content": "5.0.0"
+                    },
+                    {
+                        "name": "param",
+                        "content": "Current settings section slug.",
+                        "types": [
+                            "string"
+                        ],
+                        "variable": "$current_section"
+                    }
+                ],
+                "long_description_html": "<p>The dynamic portion of the hook name, <code>$current_section</code>, refers to the settings section slug. Possible hook names include:</p> <ul> <li><code>fc_license_keys_settings_add</code></li> </ul>"
+            },
+            "args": 2
+        },
+        {
+            "name": "fc_activatable_plugin_files",
+            "file": "inc/admin/admin-dashboard-actions.php",
+            "type": "filter",
+            "doc": {
+                "description": "Filters the plugin files that can be activated from the dashboard.",
+                "long_description": "",
+                "tags": [
+                    {
+                        "name": "since",
+                        "content": "5.1.1"
+                    },
+                    {
+                        "name": "param",
+                        "content": "Plugin basenames, such as <code>fluid-checkout-pro/fluid-checkout-pro.php</code>.",
+                        "types": [
+                            "array"
+                        ],
+                        "variable": "$plugin_files"
+                    }
+                ],
+                "long_description_html": ""
+            },
+            "args": 1
         },
         {
             "name": "fc_add_container_class",
@@ -1498,31 +1523,6 @@
         },
         {
             "name": "fc_admin_settings",
-            "file": "inc/admin/admin-tab-fluid-checkout.php",
-            "type": "filter",
-            "doc": {
-                "description": "Filters the settings fields for one section of the Fluid Checkout settings page.",
-                "long_description": "",
-                "tags": [
-                    {
-                        "name": "since",
-                        "content": "5.0.0"
-                    },
-                    {
-                        "name": "param",
-                        "content": "Settings section slug.",
-                        "types": [
-                            "string"
-                        ],
-                        "variable": "$current_section"
-                    }
-                ],
-                "long_description_html": ""
-            },
-            "args": 2
-        },
-        {
-            "name": "fc_admin_settings",
             "file": "inc/admin/admin-settings-page.php",
             "type": "filter",
             "doc": {
@@ -1540,6 +1540,31 @@
                             "string"
                         ],
                         "variable": "$section"
+                    }
+                ],
+                "long_description_html": ""
+            },
+            "args": 2
+        },
+        {
+            "name": "fc_admin_settings",
+            "file": "inc/admin/admin-tab-fluid-checkout.php",
+            "type": "filter",
+            "doc": {
+                "description": "Filters the settings fields for one section of the Fluid Checkout settings page.",
+                "long_description": "",
+                "tags": [
+                    {
+                        "name": "since",
+                        "content": "5.0.0"
+                    },
+                    {
+                        "name": "param",
+                        "content": "Settings section slug.",
+                        "types": [
+                            "string"
+                        ],
+                        "variable": "$current_section"
                     }
                 ],
                 "long_description_html": ""
@@ -1589,7 +1614,7 @@
             "type": "filter",
             "doc": {
                 "description": "Filters preview page tabs on the Fluid Checkout settings page.",
-                "long_description": "Each page is an array with the keys `label`, `requires_pro`, `url` of the frontend page to preview, and optionally `enable_setting`, the setting that enables the page on the settings tab with the same slug.",
+                "long_description": "",
                 "tags": [
                     {
                         "name": "since",
@@ -1597,7 +1622,7 @@
                     },
                     {
                         "name": "param",
-                        "content": "Preview page definitions by page slug.",
+                        "content": "Preview page definitions by page slug. Each page may include <code>label</code>, <code>requires_pro</code>, <code>url</code>, <code>enable_setting</code>, and <code>settings_tab</code>. When <code>settings_tab</code> is omitted, links to the setting that enables the page use the preview page slug as the settings tab.",
                         "types": [
                             "array"
                         ],
@@ -1608,7 +1633,7 @@
                         "content": "Preview page definitions."
                     }
                 ],
-                "long_description_html": "<p>Each page is an array with the keys <code>label</code>, <code>requires_pro</code>, <code>url</code> of the frontend page to preview, and optionally <code>enable_setting</code>, the setting that enables the page on the settings tab with the same slug.</p>"
+                "long_description_html": ""
             },
             "args": 1
         },
@@ -2274,7 +2299,7 @@
         },
         {
             "name": "fc_checkout_body_custom_attributes",
-            "file": "templates/compat/themes/dt-the7/checkout-page-template/checkout/page-checkout-header.php",
+            "file": "templates/fc/checkout-page-template/checkout/page-checkout-header.php",
             "type": "filter",
             "doc": {
                 "description": "Filters custom attributes added to the checkout body element.",
@@ -2299,7 +2324,7 @@
         },
         {
             "name": "fc_checkout_body_custom_attributes",
-            "file": "templates/fc/checkout-page-template/checkout/page-checkout-header.php",
+            "file": "templates/compat/themes/dt-the7/checkout-page-template/checkout/page-checkout-header.php",
             "type": "filter",
             "doc": {
                 "description": "Filters custom attributes added to the checkout body element.",
@@ -2599,56 +2624,6 @@
         },
         {
             "name": "fc_checkout_header_logo_home_url",
-            "file": "templates/fc/checkout-page-template/checkout/checkout-header.php",
-            "type": "filter",
-            "doc": {
-                "description": "Filters the URL used by the checkout header logo.",
-                "long_description": "",
-                "tags": [
-                    {
-                        "name": "since",
-                        "content": "1.5.4"
-                    },
-                    {
-                        "name": "param",
-                        "content": "URL.",
-                        "types": [
-                            "mixed"
-                        ],
-                        "variable": "$url"
-                    }
-                ],
-                "long_description_html": ""
-            },
-            "args": 1
-        },
-        {
-            "name": "fc_checkout_header_logo_home_url",
-            "file": "templates/fc/checkout-page-template/checkout/checkout-header.php",
-            "type": "filter",
-            "doc": {
-                "description": "Filters the URL used by the checkout header logo.",
-                "long_description": "",
-                "tags": [
-                    {
-                        "name": "since",
-                        "content": "1.5.4"
-                    },
-                    {
-                        "name": "param",
-                        "content": "URL.",
-                        "types": [
-                            "mixed"
-                        ],
-                        "variable": "$url"
-                    }
-                ],
-                "long_description_html": ""
-            },
-            "args": 1
-        },
-        {
-            "name": "fc_checkout_header_logo_home_url",
             "file": "inc/compat/themes/compat-theme-hazel.php",
             "type": "filter",
             "doc": {
@@ -2698,8 +2673,58 @@
             "args": 1
         },
         {
+            "name": "fc_checkout_header_logo_home_url",
+            "file": "templates/fc/checkout-page-template/checkout/checkout-header.php",
+            "type": "filter",
+            "doc": {
+                "description": "Filters the URL used by the checkout header logo.",
+                "long_description": "",
+                "tags": [
+                    {
+                        "name": "since",
+                        "content": "1.5.4"
+                    },
+                    {
+                        "name": "param",
+                        "content": "URL.",
+                        "types": [
+                            "mixed"
+                        ],
+                        "variable": "$url"
+                    }
+                ],
+                "long_description_html": ""
+            },
+            "args": 1
+        },
+        {
+            "name": "fc_checkout_header_logo_home_url",
+            "file": "templates/fc/checkout-page-template/checkout/checkout-header.php",
+            "type": "filter",
+            "doc": {
+                "description": "Filters the URL used by the checkout header logo.",
+                "long_description": "",
+                "tags": [
+                    {
+                        "name": "since",
+                        "content": "1.5.4"
+                    },
+                    {
+                        "name": "param",
+                        "content": "URL.",
+                        "types": [
+                            "mixed"
+                        ],
+                        "variable": "$url"
+                    }
+                ],
+                "long_description_html": ""
+            },
+            "args": 1
+        },
+        {
             "name": "fc_checkout_html_custom_attributes",
-            "file": "templates/compat/themes/dt-the7/checkout-page-template/checkout/page-checkout-header.php",
+            "file": "templates/fc/checkout-page-template/checkout/page-checkout-header.php",
             "type": "filter",
             "doc": {
                 "description": "Filters custom attributes added to the checkout root HTML element.",
@@ -2724,7 +2749,7 @@
         },
         {
             "name": "fc_checkout_html_custom_attributes",
-            "file": "templates/fc/checkout-page-template/checkout/page-checkout-header.php",
+            "file": "templates/compat/themes/dt-the7/checkout-page-template/checkout/page-checkout-header.php",
             "type": "filter",
             "doc": {
                 "description": "Filters custom attributes added to the checkout root HTML element.",
@@ -3140,6 +3165,31 @@
                             "mixed"
                         ],
                         "variable": "$title"
+                    }
+                ],
+                "long_description_html": ""
+            },
+            "args": 1
+        },
+        {
+            "name": "fc_checkout_persist_encrypted_account_password",
+            "file": "inc/checkout-account-password-store.php",
+            "type": "filter",
+            "doc": {
+                "description": "Filters whether the checkout account password is stored encrypted in the session.",
+                "long_description": "",
+                "tags": [
+                    {
+                        "name": "since",
+                        "content": "5.1.1"
+                    },
+                    {
+                        "name": "param",
+                        "content": "Whether persistence is enabled. Default true.",
+                        "types": [
+                            "bool"
+                        ],
+                        "variable": "$enabled"
                     }
                 ],
                 "long_description_html": ""
@@ -3730,7 +3780,7 @@
         },
         {
             "name": "fc_compat_klarna_checkout_skip_undo_hooks_classes",
-            "file": "inc/compat/plugins/compat-plugin-klarna-checkout-for-woocommerce.php",
+            "file": "inc/compat/plugins/compat-plugin-svea-checkout-for-woocommerce.php",
             "type": "filter",
             "doc": {
                 "description": "Filters the classes whose checkout hooks are not restored when leaving Klarna Checkout or Svea Checkout.",
@@ -3755,7 +3805,7 @@
         },
         {
             "name": "fc_compat_klarna_checkout_skip_undo_hooks_classes",
-            "file": "inc/compat/plugins/compat-plugin-svea-checkout-for-woocommerce.php",
+            "file": "inc/compat/plugins/compat-plugin-klarna-checkout-for-woocommerce.php",
             "type": "filter",
             "doc": {
                 "description": "Filters the classes whose checkout hooks are not restored when leaving Klarna Checkout or Svea Checkout.",
@@ -3780,7 +3830,7 @@
         },
         {
             "name": "fc_compat_klarna_checkout_skip_undo_hooks_early_classes",
-            "file": "inc/compat/plugins/compat-plugin-klarna-checkout-for-woocommerce.php",
+            "file": "inc/compat/plugins/compat-plugin-svea-checkout-for-woocommerce.php",
             "type": "filter",
             "doc": {
                 "description": "Filters the classes whose checkout hooks are not restored early when leaving Klarna Checkout or Svea Checkout.",
@@ -3805,7 +3855,7 @@
         },
         {
             "name": "fc_compat_klarna_checkout_skip_undo_hooks_early_classes",
-            "file": "inc/compat/plugins/compat-plugin-svea-checkout-for-woocommerce.php",
+            "file": "inc/compat/plugins/compat-plugin-klarna-checkout-for-woocommerce.php",
             "type": "filter",
             "doc": {
                 "description": "Filters the classes whose checkout hooks are not restored early when leaving Klarna Checkout or Svea Checkout.",
@@ -3930,7 +3980,7 @@
         },
         {
             "name": "fc_content_section_class",
-            "file": "templates/fc/checkout-page-template/checkout/page-checkout.php",
+            "file": "inc/checkout-page-template.php",
             "type": "filter",
             "doc": {
                 "description": "Filters extra CSS classes for the checkout content wrapper.",
@@ -3955,7 +4005,7 @@
         },
         {
             "name": "fc_content_section_class",
-            "file": "inc/checkout-page-template.php",
+            "file": "templates/fc/checkout-page-template/checkout/page-checkout.php",
             "type": "filter",
             "doc": {
                 "description": "Filters extra CSS classes for the checkout content wrapper.",
@@ -4430,6 +4480,31 @@
                             "mixed"
                         ],
                         "variable": "$clear_field_keys"
+                    }
+                ],
+                "long_description_html": ""
+            },
+            "args": 1
+        },
+        {
+            "name": "fc_customer_persisted_data_max_size",
+            "file": "inc/checkout-steps.php",
+            "type": "filter",
+            "doc": {
+                "description": "Filters the maximum size of the posted checkout data saved to the session on each request.",
+                "long_description": "",
+                "tags": [
+                    {
+                        "name": "since",
+                        "content": "5.1.1"
+                    },
+                    {
+                        "name": "param",
+                        "content": "Maximum size in bytes. Default 200 KB.",
+                        "types": [
+                            "int"
+                        ],
+                        "variable": "$max_data_size"
                     }
                 ],
                 "long_description_html": ""
@@ -6772,6 +6847,55 @@
         },
         {
             "name": "fc_override_template_with_theme_file",
+            "file": "inc/checkout-page-template.php",
+            "type": "filter",
+            "doc": {
+                "description": "Filters whether a theme template file may replace a plugin template.",
+                "long_description": "",
+                "tags": [
+                    {
+                        "name": "since",
+                        "content": "1.2.0"
+                    },
+                    {
+                        "name": "param",
+                        "content": "Value to filter. Default false.",
+                        "types": [
+                            "bool"
+                        ],
+                        "variable": "$value"
+                    },
+                    {
+                        "name": "param",
+                        "content": "Located template path.",
+                        "types": [
+                            "string"
+                        ],
+                        "variable": "$template"
+                    },
+                    {
+                        "name": "param",
+                        "content": "Template name.",
+                        "types": [
+                            "string"
+                        ],
+                        "variable": "$template_name"
+                    },
+                    {
+                        "name": "param",
+                        "content": "Template path.",
+                        "types": [
+                            "string"
+                        ],
+                        "variable": "$template_path"
+                    }
+                ],
+                "long_description_html": ""
+            },
+            "args": 4
+        },
+        {
+            "name": "fc_override_template_with_theme_file",
             "file": "inc/checkout-steps.php",
             "type": "filter",
             "doc": {
@@ -6821,7 +6945,7 @@
         },
         {
             "name": "fc_override_template_with_theme_file",
-            "file": "inc/compat/themes/compat-theme-enfold.php",
+            "file": "inc/compat/plugins/compat-plugin-lp-express-shipping-method-for-woocommerce.php",
             "type": "filter",
             "doc": {
                 "description": "Filters whether a theme template file may replace a plugin template.",
@@ -6870,7 +6994,7 @@
         },
         {
             "name": "fc_override_template_with_theme_file",
-            "file": "inc/compat/themes/compat-theme-dt-the7.php",
+            "file": "inc/compat/plugins/compat-plugin-woo-ups-pickup.php",
             "type": "filter",
             "doc": {
                 "description": "Filters whether a theme template file may replace a plugin template.",
@@ -6968,7 +7092,7 @@
         },
         {
             "name": "fc_override_template_with_theme_file",
-            "file": "inc/compat/plugins/compat-plugin-woo-ups-pickup.php",
+            "file": "inc/compat/plugins/compat-plugin-curiero-plugin.php",
             "type": "filter",
             "doc": {
                 "description": "Filters whether a theme template file may replace a plugin template.",
@@ -7115,7 +7239,7 @@
         },
         {
             "name": "fc_override_template_with_theme_file",
-            "file": "inc/compat/plugins/compat-plugin-curiero-plugin.php",
+            "file": "inc/compat/themes/compat-theme-enfold.php",
             "type": "filter",
             "doc": {
                 "description": "Filters whether a theme template file may replace a plugin template.",
@@ -7164,56 +7288,7 @@
         },
         {
             "name": "fc_override_template_with_theme_file",
-            "file": "inc/compat/plugins/compat-plugin-lp-express-shipping-method-for-woocommerce.php",
-            "type": "filter",
-            "doc": {
-                "description": "Filters whether a theme template file may replace a plugin template.",
-                "long_description": "",
-                "tags": [
-                    {
-                        "name": "since",
-                        "content": "1.2.0"
-                    },
-                    {
-                        "name": "param",
-                        "content": "Value to filter. Default false.",
-                        "types": [
-                            "bool"
-                        ],
-                        "variable": "$value"
-                    },
-                    {
-                        "name": "param",
-                        "content": "Located template path.",
-                        "types": [
-                            "string"
-                        ],
-                        "variable": "$template"
-                    },
-                    {
-                        "name": "param",
-                        "content": "Template name.",
-                        "types": [
-                            "string"
-                        ],
-                        "variable": "$template_name"
-                    },
-                    {
-                        "name": "param",
-                        "content": "Template path.",
-                        "types": [
-                            "string"
-                        ],
-                        "variable": "$template_path"
-                    }
-                ],
-                "long_description_html": ""
-            },
-            "args": 4
-        },
-        {
-            "name": "fc_override_template_with_theme_file",
-            "file": "inc/checkout-page-template.php",
+            "file": "inc/compat/themes/compat-theme-dt-the7.php",
             "type": "filter",
             "doc": {
                 "description": "Filters whether a theme template file may replace a plugin template.",
@@ -8635,7 +8710,7 @@
         },
         {
             "name": "fc_shipping_method_option_end_tag_markup",
-            "file": "templates/compat/plugins/woocommerce-subscriptions/cart/cart-recurring-shipping.php",
+            "file": "templates/fc/checkout-steps/cart/shipping-methods-available.php",
             "type": "filter",
             "doc": {
                 "description": "Filters the closing markup of the shipping method options list.",
@@ -8660,7 +8735,7 @@
         },
         {
             "name": "fc_shipping_method_option_end_tag_markup",
-            "file": "templates/fc/checkout-steps/cart/shipping-methods-available.php",
+            "file": "templates/compat/plugins/woocommerce-subscriptions/cart/cart-recurring-shipping.php",
             "type": "filter",
             "doc": {
                 "description": "Filters the closing markup of the shipping method options list.",
@@ -8899,7 +8974,7 @@
         },
         {
             "name": "fc_shipping_method_option_markup",
-            "file": "templates/compat/plugins/woocommerce-subscriptions/cart/cart-recurring-shipping.php",
+            "file": "templates/fc/checkout-steps/cart/shipping-methods-available.php",
             "type": "filter",
             "doc": {
                 "description": "Filters the HTML for the shipping method option.",
@@ -8956,7 +9031,7 @@
         },
         {
             "name": "fc_shipping_method_option_markup",
-            "file": "templates/fc/checkout-steps/cart/shipping-methods-available.php",
+            "file": "templates/compat/plugins/woocommerce-subscriptions/cart/cart-recurring-shipping.php",
             "type": "filter",
             "doc": {
                 "description": "Filters the HTML for the shipping method option.",
@@ -9161,7 +9236,7 @@
         },
         {
             "name": "fc_shipping_method_option_start_tag_markup",
-            "file": "templates/compat/plugins/woocommerce-subscriptions/cart/cart-recurring-shipping.php",
+            "file": "templates/fc/checkout-steps/cart/shipping-methods-available.php",
             "type": "filter",
             "doc": {
                 "description": "Filters the opening markup of the shipping method options list.",
@@ -9186,7 +9261,7 @@
         },
         {
             "name": "fc_shipping_method_option_start_tag_markup",
-            "file": "templates/fc/checkout-steps/cart/shipping-methods-available.php",
+            "file": "templates/compat/plugins/woocommerce-subscriptions/cart/cart-recurring-shipping.php",
             "type": "filter",
             "doc": {
                 "description": "Filters the opening markup of the shipping method options list.",
