@@ -13,7 +13,7 @@ Filters whether the package destination is included in the shipping method revie
 ## Signature
 
 ```php
-apply_filters( 'fc_shipping_method_display_package_destination_substep_text_lines', $text );
+apply_filters( 'fc_shipping_method_display_package_destination_substep_text_lines', $text, $method, $package_index );
 ```
 
 ## Parameters
@@ -21,6 +21,8 @@ apply_filters( 'fc_shipping_method_display_package_destination_substep_text_line
 | Name | Type | Description |
 | --- | --- | --- |
 | `$text` | `bool` | Text to display. Default true. |
+| `$method` | `\WC_Shipping_Rate` \| `null` | The shipping method object. |
+| `$package_index` | `int` | The shipping package index. |
 
 ## Since
 

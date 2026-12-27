@@ -40,6 +40,16 @@
       },
       {
         "type": "doc",
+        "id": "hooks/fc_pro_address_book_after_checkout_entries_list",
+        "label": "fc_pro_address_book_after_checkout_entries_list"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_pro_address_book_before_checkout_entries_list",
+        "label": "fc_pro_address_book_before_checkout_entries_list"
+      },
+      {
+        "type": "doc",
         "id": "hooks/fc_pro_after_cart_section_section_id",
         "label": "fc_pro_after_cart_section_{section_id}"
       },
@@ -320,6 +330,16 @@
       },
       {
         "type": "doc",
+        "id": "hooks/fc_pro_delayed_account_created",
+        "label": "fc_pro_delayed_account_created"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_pro_delivery_fields",
+        "label": "fc_pro_delivery_fields"
+      },
+      {
+        "type": "doc",
         "id": "hooks/fc_pro_order_details_section_header_section_id",
         "label": "fc_pro_order_details_section_header_{section_id}"
       },
@@ -475,8 +495,43 @@
       },
       {
         "type": "doc",
-        "id": "hooks/fc_pro_pickup_point_fields",
-        "label": "fc_pro_pickup_point_fields"
+        "id": "hooks/fc_pro_side_cart_after",
+        "label": "fc_pro_side_cart_after"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_pro_side_cart_before",
+        "label": "fc_pro_side_cart_before"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_pro_side_cart_contents",
+        "label": "fc_pro_side_cart_contents"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_pro_side_cart_footer",
+        "label": "fc_pro_side_cart_footer"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_pro_side_cart_header",
+        "label": "fc_pro_side_cart_header"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_pro_side_cart_item_details",
+        "label": "fc_pro_side_cart_item_details"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_pro_side_cart_item_totals_after",
+        "label": "fc_pro_side_cart_item_totals_after"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_pro_side_cart_item_totals_before",
+        "label": "fc_pro_side_cart_item_totals_before"
       },
       {
         "type": "doc",
@@ -531,13 +586,43 @@
     "items": [
       {
         "type": "doc",
+        "id": "hooks/fc_adb_is_entry_add_enabled",
+        "label": "fc_adb_is_entry_add_enabled"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_adb_is_entry_delete_enabled",
+        "label": "fc_adb_is_entry_delete_enabled"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_adb_is_entry_edit_enabled",
+        "label": "fc_adb_is_entry_edit_enabled"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_adb_is_new_address_source_enabled",
+        "label": "fc_adb_is_new_address_source_enabled"
+      },
+      {
+        "type": "doc",
         "id": "hooks/fc_address_type_same_as_address_type_alt_display_substep_review_text_notice",
         "label": "fc_{address_type}_same_as_{address_type_alt}_display_substep_review_text_notice"
       },
       {
         "type": "doc",
+        "id": "hooks/fc_admin_license_key_activate_response",
+        "label": "fc_admin_license_key_activate_response"
+      },
+      {
+        "type": "doc",
         "id": "hooks/fc_billing_same_as_shipping_display_substep_review_text_notice",
         "label": "fc_billing_same_as_shipping_display_substep_review_text_notice"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_checkout_contact_login_link_classes",
+        "label": "fc_checkout_contact_login_link_classes"
       },
       {
         "type": "doc",
@@ -553,11 +638,6 @@
         "type": "doc",
         "id": "hooks/fc_checkout_express_checkout_section_title",
         "label": "fc_checkout_express_checkout_section_title"
-      },
-      {
-        "type": "doc",
-        "id": "hooks/fc_checkout_login_button_class",
-        "label": "fc_checkout_login_button_class"
       },
       {
         "type": "doc",
@@ -666,6 +746,31 @@
       },
       {
         "type": "doc",
+        "id": "hooks/fc_gaa_brasil_api_autocomplete_js_settings",
+        "label": "fc_gaa_brasil_api_autocomplete_js_settings"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_gaa_google_autocomplete_js_settings",
+        "label": "fc_gaa_google_autocomplete_js_settings"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_gaa_google_places_api_test_url_parameters",
+        "label": "fc_gaa_google_places_api_test_url_parameters"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_gaa_settings",
+        "label": "fc_gaa_settings"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_gaa_use_field_description_for_instructions",
+        "label": "fc_gaa_use_field_description_for_instructions"
+      },
+      {
+        "type": "doc",
         "id": "hooks/fc_gift_card_apply_button_classes",
         "label": "fc_gift_card_apply_button_classes"
       },
@@ -766,11 +871,6 @@
       },
       {
         "type": "doc",
-        "id": "hooks/fc_override_template_with_theme_file",
-        "label": "fc_override_template_with_theme_file"
-      },
-      {
-        "type": "doc",
         "id": "hooks/fc_packing_slips_message_box_args",
         "label": "fc_packing_slips_message_box_args"
       },
@@ -786,6 +886,11 @@
       },
       {
         "type": "doc",
+        "id": "hooks/fc_pro_account_matching_defer_customer_assignment",
+        "label": "fc_pro_account_matching_defer_customer_assignment"
+      },
+      {
+        "type": "doc",
         "id": "hooks/fc_pro_account_matching_has_account_match",
         "label": "fc_pro_account_matching_has_account_match"
       },
@@ -796,8 +901,78 @@
       },
       {
         "type": "doc",
-        "id": "hooks/fc_pro_admin_notices",
-        "label": "fc_pro_admin_notices"
+        "id": "hooks/fc_pro_add_container_class_order_received",
+        "label": "fc_pro_add_container_class_order_received"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_pro_address_book_address_sources_options",
+        "label": "fc_pro_address_book_address_sources_options"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_pro_address_book_display_layout",
+        "label": "fc_pro_address_book_display_layout"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_pro_address_book_entries_before_add_entry",
+        "label": "fc_pro_address_book_entries_before_add_entry"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_pro_address_book_entries_end_tag_markup",
+        "label": "fc_pro_address_book_entries_end_tag_markup"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_pro_address_book_entries_start_tag_markup",
+        "label": "fc_pro_address_book_entries_start_tag_markup"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_pro_address_book_entry_before_add",
+        "label": "fc_pro_address_book_entry_before_add"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_pro_address_book_entry_before_update",
+        "label": "fc_pro_address_book_entry_before_update"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_pro_address_book_entry_display_data",
+        "label": "fc_pro_address_book_entry_display_data"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_pro_address_book_entry_markup",
+        "label": "fc_pro_address_book_entry_markup"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_pro_address_book_entry_template",
+        "label": "fc_pro_address_book_entry_template"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_pro_address_book_sanitize_extra_fields",
+        "label": "fc_pro_address_book_sanitize_extra_fields"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_pro_address_book_save_from_order_extra_fields",
+        "label": "fc_pro_address_book_save_from_order_extra_fields"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_pro_address_book_save_from_order_skip_fields",
+        "label": "fc_pro_address_book_save_from_order_skip_fields"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_pro_address_book_saved_addresses_filter_min_count",
+        "label": "fc_pro_address_book_saved_addresses_filter_min_count"
       },
       {
         "type": "doc",
@@ -831,6 +1006,11 @@
       },
       {
         "type": "doc",
+        "id": "hooks/fc_pro_cart_button_class_view_cart",
+        "label": "fc_pro_cart_button_class_view_cart"
+      },
+      {
+        "type": "doc",
         "id": "hooks/fc_pro_cart_coupon_code_field_initially_expanded",
         "label": "fc_pro_cart_coupon_code_field_initially_expanded"
       },
@@ -848,6 +1028,11 @@
         "type": "doc",
         "id": "hooks/fc_pro_cart_display_items_count_html",
         "label": "fc_pro_cart_display_items_count_html"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_pro_cart_empty_message",
+        "label": "fc_pro_cart_empty_message"
       },
       {
         "type": "doc",
@@ -981,6 +1166,11 @@
       },
       {
         "type": "doc",
+        "id": "hooks/fc_pro_cart_shipping_settings",
+        "label": "fc_pro_cart_shipping_settings"
+      },
+      {
+        "type": "doc",
         "id": "hooks/fc_pro_cart_should_output_shipping_same_as_billing_field",
         "label": "fc_pro_cart_should_output_shipping_same_as_billing_field"
       },
@@ -1076,8 +1266,48 @@
       },
       {
         "type": "doc",
+        "id": "hooks/fc_pro_delayed_account_creation_display_benefits",
+        "label": "fc_pro_delayed_account_creation_display_benefits"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_pro_delayed_account_creation_privacy_notice_text",
+        "label": "fc_pro_delayed_account_creation_privacy_notice_text"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_pro_delayed_account_creation_script_settings",
+        "label": "fc_pro_delayed_account_creation_script_settings"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_pro_delayed_account_creation_section_position_args",
+        "label": "fc_pro_delayed_account_creation_section_position_args"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_pro_delayed_account_creation_success_message",
+        "label": "fc_pro_delayed_account_creation_success_message"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_pro_delayed_account_creation_terms_notice_text",
+        "label": "fc_pro_delayed_account_creation_terms_notice_text"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_pro_design_context_profile",
+        "label": "fc_pro_design_context_profile"
+      },
+      {
+        "type": "doc",
         "id": "hooks/fc_pro_display_cart_page_title",
         "label": "fc_pro_display_cart_page_title"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_pro_display_pickup_shipping_zone_filter_fields",
+        "label": "fc_pro_display_pickup_shipping_zone_filter_fields"
       },
       {
         "type": "doc",
@@ -1093,6 +1323,16 @@
         "type": "doc",
         "id": "hooks/fc_pro_enable_cart_quantity_spinner_buttons",
         "label": "fc_pro_enable_cart_quantity_spinner_buttons"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_pro_enable_compat_account_details_plugin_style_plugin_slug",
+        "label": "fc_pro_enable_compat_account_details_plugin_style_{plugin_slug}"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_pro_enable_compat_account_details_style_theme_slug",
+        "label": "fc_pro_enable_compat_account_details_style_{theme_slug}"
       },
       {
         "type": "doc",
@@ -1161,6 +1401,36 @@
       },
       {
         "type": "doc",
+        "id": "hooks/fc_pro_enable_compat_side_cart_plugin_script_plugin_slug",
+        "label": "fc_pro_enable_compat_side_cart_plugin_script_{plugin_slug}"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_pro_enable_compat_side_cart_plugin_script_plugin_slug_script_basename",
+        "label": "fc_pro_enable_compat_side_cart_plugin_script_{plugin_slug}_{script_basename}"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_pro_enable_compat_side_cart_plugin_style_plugin_slug",
+        "label": "fc_pro_enable_compat_side_cart_plugin_style_{plugin_slug}"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_pro_enable_compat_side_cart_theme_script_theme_slug",
+        "label": "fc_pro_enable_compat_side_cart_theme_script_{theme_slug}"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_pro_enable_compat_side_cart_theme_script_theme_slug_script_basename",
+        "label": "fc_pro_enable_compat_side_cart_theme_script_{theme_slug}_{script_basename}"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_pro_enable_compat_side_cart_theme_style_theme_slug",
+        "label": "fc_pro_enable_compat_side_cart_theme_style_{theme_slug}"
+      },
+      {
+        "type": "doc",
         "id": "hooks/fc_pro_enable_compat_theme_theme_slug",
         "label": "fc_pro_enable_compat_theme_{theme_slug}"
       },
@@ -1196,6 +1466,11 @@
       },
       {
         "type": "doc",
+        "id": "hooks/fc_pro_enable_side_cart",
+        "label": "fc_pro_enable_side_cart"
+      },
+      {
+        "type": "doc",
         "id": "hooks/fc_pro_fooevents_attendee_details_position_args",
         "label": "fc_pro_fooevents_attendee_details_position_args"
       },
@@ -1221,8 +1496,18 @@
       },
       {
         "type": "doc",
-        "id": "hooks/fc_pro_is_order_pay_page_or_fragment",
-        "label": "fc_pro_is_order_pay_page_or_fragment"
+        "id": "hooks/fc_pro_is_ship_delivery_available",
+        "label": "fc_pro_is_ship_delivery_available"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_pro_is_shipping_method_selected_per_package",
+        "label": "fc_pro_is_shipping_method_selected_per_package"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_pro_is_side_cart_displayed",
+        "label": "fc_pro_is_side_cart_displayed"
       },
       {
         "type": "doc",
@@ -1231,13 +1516,23 @@
       },
       {
         "type": "doc",
-        "id": "hooks/fc_pro_is_substep_pickup_location_visible",
-        "label": "fc_pro_is_substep_pickup_location_visible"
+        "id": "hooks/fc_pro_is_substep_delivery_visible",
+        "label": "fc_pro_is_substep_delivery_visible"
       },
       {
         "type": "doc",
         "id": "hooks/fc_pro_license_manager_for_woocommerce_order_details_section_hook_priority_order_subscriptions",
         "label": "fc_pro_license_manager_for_woocommerce_order_details_section_hook_priority_order_subscriptions"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_pro_local_pickup_shipping_address_skip_field_keys",
+        "label": "fc_pro_local_pickup_shipping_address_skip_field_keys"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_pro_local_pickup_shipping_zone_selected_fields_keys",
+        "label": "fc_pro_local_pickup_shipping_zone_selected_fields_keys"
       },
       {
         "type": "doc",
@@ -1278,11 +1573,6 @@
         "type": "doc",
         "id": "hooks/fc_pro_order_details_customer_information_show_shipping",
         "label": "fc_pro_order_details_customer_information_show_shipping"
-      },
-      {
-        "type": "doc",
-        "id": "hooks/fc_pro_order_details_customer_shipping_address_formatted",
-        "label": "fc_pro_order_details_customer_shipping_address_formatted"
       },
       {
         "type": "doc",
@@ -1566,18 +1856,8 @@
       },
       {
         "type": "doc",
-        "id": "hooks/fc_pro_override_template_with_theme_file",
-        "label": "fc_pro_override_template_with_theme_file"
-      },
-      {
-        "type": "doc",
         "id": "hooks/fc_pro_pickup_point_address_data",
         "label": "fc_pro_pickup_point_address_data"
-      },
-      {
-        "type": "doc",
-        "id": "hooks/fc_pro_pickup_point_label_text",
-        "label": "fc_pro_pickup_point_label_text"
       },
       {
         "type": "doc",
@@ -1616,6 +1896,71 @@
       },
       {
         "type": "doc",
+        "id": "hooks/fc_pro_side_cart_always_update_fragments_on_open",
+        "label": "fc_pro_side_cart_always_update_fragments_on_open"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_pro_side_cart_excluded_wc_fragment_keys",
+        "label": "fc_pro_side_cart_excluded_wc_fragment_keys"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_pro_side_cart_inner_classes",
+        "label": "fc_pro_side_cart_inner_classes"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_pro_side_cart_is_view_cart_button_enabled",
+        "label": "fc_pro_side_cart_is_view_cart_button_enabled"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_pro_side_cart_section_hook_priority_coupon_code",
+        "label": "fc_pro_side_cart_section_hook_priority_coupon_code"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_pro_side_cart_section_hook_priority_cross_sells",
+        "label": "fc_pro_side_cart_section_hook_priority_cross_sells"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_pro_side_cart_settings",
+        "label": "fc_pro_side_cart_settings"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_pro_side_cart_title",
+        "label": "fc_pro_side_cart_title"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_pro_side_cart_trigger_button_classes",
+        "label": "fc_pro_side_cart_trigger_button_classes"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_pro_side_cart_trigger_selectors",
+        "label": "fc_pro_side_cart_trigger_selectors"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_pro_side_cart_view_cart_button_layout",
+        "label": "fc_pro_side_cart_view_cart_button_layout"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_pro_skip_add_pickup_info_as_shipping_method_description",
+        "label": "fc_pro_skip_add_pickup_info_as_shipping_method_description"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_pro_skip_choose_pickup_location_description",
+        "label": "fc_pro_skip_choose_pickup_location_description"
+      },
+      {
+        "type": "doc",
         "id": "hooks/fc_pro_skip_international_phone_fields_validation",
         "label": "fc_pro_skip_international_phone_fields_validation"
       },
@@ -1648,6 +1993,11 @@
         "type": "doc",
         "id": "hooks/fc_pro_update_cart_fragments",
         "label": "fc_pro_update_cart_fragments"
+      },
+      {
+        "type": "doc",
+        "id": "hooks/fc_pro_update_side_cart_fragments",
+        "label": "fc_pro_update_side_cart_fragments"
       },
       {
         "type": "doc",
@@ -1756,8 +2106,8 @@
       },
       {
         "type": "doc",
-        "id": "hooks/fc_vat_admin_notices",
-        "label": "fc_vat_admin_notices"
+        "id": "hooks/fc_vat_account_vat_company_field_script_settings",
+        "label": "fc_vat_account_vat_company_field_script_settings"
       },
       {
         "type": "doc",
@@ -1766,68 +2116,13 @@
       },
       {
         "type": "doc",
-        "id": "hooks/fc_vat_current_section_settings",
-        "label": "fc_vat_{current_section}_settings"
-      },
-      {
-        "type": "doc",
-        "id": "hooks/fc_vat_enable_compat_account_details_plugin_style_plugin_slug",
-        "label": "fc_vat_enable_compat_account_details_plugin_style_{plugin_slug}"
-      },
-      {
-        "type": "doc",
-        "id": "hooks/fc_vat_enable_compat_account_details_style_theme_slug",
-        "label": "fc_vat_enable_compat_account_details_style_{theme_slug}"
-      },
-      {
-        "type": "doc",
-        "id": "hooks/fc_vat_enable_compat_edit_address_plugin_style_plugin_slug",
-        "label": "fc_vat_enable_compat_edit_address_plugin_style_{plugin_slug}"
-      },
-      {
-        "type": "doc",
-        "id": "hooks/fc_vat_enable_compat_edit_address_style_theme_slug",
-        "label": "fc_vat_enable_compat_edit_address_style_{theme_slug}"
-      },
-      {
-        "type": "doc",
-        "id": "hooks/fc_vat_enable_compat_plugin_plugin_slug",
-        "label": "fc_vat_enable_compat_plugin_{plugin_slug}"
-      },
-      {
-        "type": "doc",
-        "id": "hooks/fc_vat_enable_compat_plugin_style_plugin_slug",
-        "label": "fc_vat_enable_compat_plugin_style_{plugin_slug}"
-      },
-      {
-        "type": "doc",
-        "id": "hooks/fc_vat_enable_compat_theme_style_theme_slug",
-        "label": "fc_vat_enable_compat_theme_style_{theme_slug}"
-      },
-      {
-        "type": "doc",
-        "id": "hooks/fc_vat_enable_compat_theme_theme_slug",
-        "label": "fc_vat_enable_compat_theme_{theme_slug}"
-      },
-      {
-        "type": "doc",
         "id": "hooks/fc_vat_is_vat_number_field",
         "label": "fc_vat_is_vat_number_field"
       },
       {
         "type": "doc",
-        "id": "hooks/fc_vat_js_settings",
-        "label": "fc_vat_js_settings"
-      },
-      {
-        "type": "doc",
         "id": "hooks/fc_vat_number_field_args",
         "label": "fc_vat_number_field_args"
-      },
-      {
-        "type": "doc",
-        "id": "hooks/fc_vat_reverse_charge_countries_skip_list_options",
-        "label": "fc_vat_reverse_charge_countries_skip_list_options"
       },
       {
         "type": "doc",

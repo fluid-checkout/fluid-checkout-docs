@@ -61,6 +61,12 @@ Actions and filters in Fluid Checkout Lite.
 
 <div className="hook-list">
 
+- [`fc_admin_settings_after_content`](/lite/hooks/fc_admin_settings_after_content/) After the settings content column (e.g. page preview).
+- [`fc_admin_settings_layout_start`](/lite/hooks/fc_admin_settings_layout_start/) At the start of the settings layout, before the sidebar and content columns.
+- [`fc_admin_settings_render_field_{field_type}`](/lite/hooks/fc_admin_settings_render_field_field_type/) Output a settings field of a specific type on the Fluid Checkout settings page.
+- [`fc_admin_settings_saved`](/lite/hooks/fc_admin_settings_saved/) After settings are saved on the Fluid Checkout settings page.
+- [`fc_admin_settings_tab_{tab}`](/lite/hooks/fc_admin_settings_tab_tab/) Output additional content for a tab of the Fluid Checkout settings page.
+- [`fc_admin_settings_update_{tab_args}section`](/lite/hooks/fc_admin_settings_update_tab_argssection/) Fires after one settings section is saved on the Fluid Checkout settings page.
 - [`fc_after_checkout_billing_only_form_inside`](/lite/hooks/fc_after_checkout_billing_only_form_inside/) Fires after the billing-only checkout fields.
 - [`fc_after_substep_fields_{substep_id}`](/lite/hooks/fc_after_substep_fields_substep_id/) Fires after the fields inside a checkout substep.
 - [`fc_after_substep_{substep_id}`](/lite/hooks/fc_after_substep_substep_id/) Fires after a checkout substep.
@@ -101,6 +107,7 @@ Actions and filters in Fluid Checkout Lite.
 - [`fc_checkout_before_step_shipping_fields_inside`](/lite/hooks/fc_checkout_before_step_shipping_fields_inside/) Fires inside the shipping step, before its fields.
 - [`fc_checkout_before_steps`](/lite/hooks/fc_checkout_before_steps/) Fires before the checkout steps.
 - [`fc_checkout_below_contact_login_cta`](/lite/hooks/fc_checkout_below_contact_login_cta/) Fires below the contact step login call to action.
+- [`fc_checkout_below_contact_login_separator`](/lite/hooks/fc_checkout_below_contact_login_separator/) Fires below the contact login separator.
 - [`fc_checkout_contact_after_fields`](/lite/hooks/fc_checkout_contact_after_fields/) Fires after the contact fields.
 - [`fc_checkout_contact_before_fields`](/lite/hooks/fc_checkout_contact_before_fields/) Fires before the contact fields.
 - [`fc_checkout_end_step`](/lite/hooks/fc_checkout_end_step/) Fires at the end of a checkout step, inside the step element.
@@ -125,7 +132,9 @@ Actions and filters in Fluid Checkout Lite.
 - [`fc_checkout_steps`](/lite/hooks/fc_checkout_steps/) Fires inside the checkout form where the checkout steps are rendered.
 - [`fc_coupon_code_section_after`](/lite/hooks/fc_coupon_code_section_after/) Fires after the coupon code field inside the coupon section.
 - [`fc_coupon_code_section_before`](/lite/hooks/fc_coupon_code_section_before/) Fires before the coupon code field inside the coupon section.
-- [`fc_dashboard_addons_before_list`](/lite/hooks/fc_dashboard_addons_before_list/) Fires before the Dashboard add-ons list.
+- [`fc_custom_styles_after`](/lite/hooks/fc_custom_styles_after/) Fires after the custom styles of Fluid Checkout pages are output.
+- [`fc_guided_setup_wrap_up_content`](/lite/hooks/fc_guided_setup_wrap_up_content/) Fires after the wrap-up intro copy, before the support link.
+- [`fc_guided_setup_wrap_up_submit_actions`](/lite/hooks/fc_guided_setup_wrap_up_submit_actions/) Fires in the wrap-up submit area after Start over and before Finish.
 - [`fc_order_summary_cart_item_details`](/lite/hooks/fc_order_summary_cart_item_details/) Fires inside each order summary cart item, where the product details are rendered.
 - [`fc_order_summary_cart_item_totals_after`](/lite/hooks/fc_order_summary_cart_item_totals_after/) Fires after the line total of an order summary cart item.
 - [`fc_order_summary_cart_item_totals_before`](/lite/hooks/fc_order_summary_cart_item_totals_before/) Fires before the line total of an order summary cart item.
@@ -148,19 +157,40 @@ Actions and filters in Fluid Checkout Lite.
 <div className="hook-list">
 
 - [`fc_add_container_class`](/lite/hooks/fc_add_container_class/) Filters whether the checkout step markup includes the container class.
-- [`fc_add_payment_method_button_classes`](/lite/hooks/fc_add_payment_method_button_classes/) Filters the CSS classes of the add-payment-method button.
 - [`fc_add_phone_localisation_formats`](/lite/hooks/fc_add_phone_localisation_formats/) Filters whether the phone number is added to formatted address formats.
+- [`fc_add_pickup_point_info_as_review_text_lines`](/lite/hooks/fc_add_pickup_point_info_as_review_text_lines/) Filters whether pickup point information is added to the shipping method review text.
 - [`fc_addons_catalog`](/lite/hooks/fc_addons_catalog/) Filters the add-ons catalog shown on the dashboard.
 - [`fc_address_field_keys`](/lite/hooks/fc_address_field_keys/) Filters the field keys that belong to an address type.
 - [`fc_address_field_keys_skip_list`](/lite/hooks/fc_address_field_keys_skip_list/) Filters the address field keys skipped when formatting an address.
 - [`fc_{address_type}_same_as_{address_type_alt}_display_substep_review_text_notice`](/lite/hooks/fc_address_type_same_as_address_type_alt_display_substep_review_text_notice/) Filters whether to show the "same as the other address" notice in a substep review text.
 - [`fc_{address_type}_substep_text_address_data`](/lite/hooks/fc_address_type_substep_text_address_data/) Filters the address data used to build a substep review text line.
+- [`fc_admin_address_book_migration_settings`](/lite/hooks/fc_admin_address_book_migration_settings/) Filters the Address Book migration settings displayed on the Address Book tab.
+- [`fc_admin_notice_icon_url`](/lite/hooks/fc_admin_notice_icon_url/) Filters the plugin icon URL for Fluid Checkout Lite admin notices.
 - [`fc_admin_notices`](/lite/hooks/fc_admin_notices/) Filters the admin notices displayed by Fluid Checkout.
+- [`fc_admin_preview_allowed_hosts`](/lite/hooks/fc_admin_preview_allowed_hosts/) Filter the hosts of other sites that preview pages and preview requests may contact, where a leading `*.` matches any subdomain.
+- [`fc_admin_preview_args`](/lite/hooks/fc_admin_preview_args/) Filter the query arguments that make requests preview requests, which must stay the same for all requests of a page.
+- [`fc_admin_preview_dummy_customer_address`](/lite/hooks/fc_admin_preview_dummy_customer_address/) Filter the address of the dummy customer in the admin preview.
+- [`fc_admin_preview_dummy_customer_meta`](/lite/hooks/fc_admin_preview_dummy_customer_meta/) Filter the meta values of the dummy logged-in customer in the admin preview.
+- [`fc_admin_preview_dummy_order_fields`](/lite/hooks/fc_admin_preview_dummy_order_fields/) Filter the values of the order fields the dummy customer fills at checkout in the admin preview.
+- [`fc_admin_preview_dummy_order_meta`](/lite/hooks/fc_admin_preview_dummy_order_meta/) Filter the meta data of a dummy order in the admin preview.
+- [`fc_admin_preview_dummy_order_props`](/lite/hooks/fc_admin_preview_dummy_order_props/) Filter the properties of a dummy order in the admin preview.
+- [`fc_admin_preview_dummy_products`](/lite/hooks/fc_admin_preview_dummy_products/) Filter the dummy products used to top up the preview cart when the catalog has fewer products.
+- [`fc_admin_preview_frame_script_settings`](/lite/hooks/fc_admin_preview_frame_script_settings/) Filter the settings of the admin preview frame script.
+- [`fc_admin_preview_session_field_keys`](/lite/hooks/fc_admin_preview_session_field_keys/) Filter the keys of fields saved to the session by their own requests, whose values the preview sends with each request as the preview session does not keep them.
+- [`fc_admin_settings`](/lite/hooks/fc_admin_settings/) Filters the settings fields for one tab of the Fluid Checkout settings page.
+- [`fc_admin_settings_preview_config`](/lite/hooks/fc_admin_settings_preview_config/) Filter the preview pane configuration on the Fluid Checkout settings page.
+- [`fc_admin_settings_preview_pages`](/lite/hooks/fc_admin_settings_preview_pages/) Filters preview page tabs on the Fluid Checkout settings page.
+- [`fc_admin_settings_preview_tab_modes`](/lite/hooks/fc_admin_settings_preview_tab_modes/) Filter the default preview mode per Fluid Checkout settings tab.
+- [`fc_admin_settings_sections`](/lite/hooks/fc_admin_settings_sections/) Filters settings sections registered for the Fluid Checkout settings page.
+- [`fc_admin_settings_tabs`](/lite/hooks/fc_admin_settings_tabs/) Filter the tabs of the Fluid Checkout settings page.
+- [`fc_admin_settings_unlocked`](/lite/hooks/fc_admin_settings_unlocked/) Filter the list of unlocked feature slugs for the Fluid Checkout settings page.
 - [`fc_admin_tab_fluidcheckout_exists`](/lite/hooks/fc_admin_tab_fluidcheckout_exists/) Filters whether the Fluid Checkout settings tab has already been added.
 - [`fc_apply_address_1_field_description`](/lite/hooks/fc_apply_address_1_field_description/) Filters whether the address line 1 field description is replaced.
 - [`fc_apply_address_2_field_description`](/lite/hooks/fc_apply_address_2_field_description/) Filters whether the address line 2 field description and placeholder are replaced.
 - [`fc_apply_button_colors_styles`](/lite/hooks/fc_apply_button_colors_styles/) Filters whether Fluid Checkout button color styles are applied.
 - [`fc_apply_button_design_styles`](/lite/hooks/fc_apply_button_design_styles/) Filters whether Fluid Checkout button design styles are applied.
+- [`fc_available_db_migrations`](/lite/hooks/fc_available_db_migrations/) Filters the list of available database migration files.
+- [`fc_available_shipping_methods`](/lite/hooks/fc_available_shipping_methods/) Filters the shipping methods available for a package.
 - [`fc_billing_address_substep_position_args`](/lite/hooks/fc_billing_address_substep_position_args/) Filters the step and priority used to place the billing address substep.
 - [`fc_billing_same_as_shipping_display_substep_review_text_notice`](/lite/hooks/fc_billing_same_as_shipping_display_substep_review_text_notice/) Filters whether the billing substep review text shows the same-as-shipping notice.
 - [`fc_billing_same_as_shipping_field_keys`](/lite/hooks/fc_billing_same_as_shipping_field_keys/) Filters the billing field keys copied from the shipping address.
@@ -188,7 +218,6 @@ Actions and filters in Fluid Checkout Lite.
 - [`fc_checkout_header_logo_home_url`](/lite/hooks/fc_checkout_header_logo_home_url/) Filters the URL used by the checkout header logo.
 - [`fc_checkout_html_custom_attributes`](/lite/hooks/fc_checkout_html_custom_attributes/) Filters custom attributes added to the checkout root HTML element.
 - [`fc_checkout_is_valid_phone_number`](/lite/hooks/fc_checkout_is_valid_phone_number/) Filters whether a checkout phone number passes validation.
-- [`fc_checkout_login_button_classes`](/lite/hooks/fc_checkout_login_button_classes/) Filters the CSS classes of the login submit button.
 - [`fc_checkout_login_button_label`](/lite/hooks/fc_checkout_login_button_label/) Filters the login button label at checkout.
 - [`fc_checkout_login_cta_text`](/lite/hooks/fc_checkout_login_cta_text/) Filters the call-to-action text prompting customers to log in.
 - [`fc_checkout_login_fields_unique_id`](/lite/hooks/fc_checkout_login_fields_unique_id/) Filters the unique ID suffix used by the checkout login fields.
@@ -220,6 +249,7 @@ Actions and filters in Fluid Checkout Lite.
 - [`fc_compat_dibs_easy_skip_undo_hooks_early_classes`](/lite/hooks/fc_compat_dibs_easy_skip_undo_hooks_early_classes/) Filters the classes whose checkout hooks are not restored early when leaving Nets Easy.
 - [`fc_compat_dintero_checkout_skip_undo_hooks_classes`](/lite/hooks/fc_compat_dintero_checkout_skip_undo_hooks_classes/) Filters the classes whose checkout hooks are not restored when leaving Dintero Checkout.
 - [`fc_compat_dintero_checkout_skip_undo_hooks_early_classes`](/lite/hooks/fc_compat_dintero_checkout_skip_undo_hooks_early_classes/) Filters the classes whose checkout hooks are not restored early when leaving Dintero Checkout.
+- [`fc_compat_gls_for_woocommerce_is_pickup_point_required`](/lite/hooks/fc_compat_gls_for_woocommerce_is_pickup_point_required/) Filters whether a pickup point from the plugin GLS for WooCommerce is required for the shipping method.
 - [`fc_compat_klarna_checkout_skip_undo_hooks_classes`](/lite/hooks/fc_compat_klarna_checkout_skip_undo_hooks_classes/) Filters the classes whose checkout hooks are not restored when leaving Klarna Checkout or Svea Checkout.
 - [`fc_compat_klarna_checkout_skip_undo_hooks_early_classes`](/lite/hooks/fc_compat_klarna_checkout_skip_undo_hooks_early_classes/) Filters the classes whose checkout hooks are not restored early when leaving Klarna Checkout or Svea Checkout.
 - [`fc_compat_payson_checkout_skip_undo_hooks_classes`](/lite/hooks/fc_compat_payson_checkout_skip_undo_hooks_classes/) Filters the classes whose checkout hooks are not restored when leaving Payson Checkout.
@@ -242,6 +272,7 @@ Actions and filters in Fluid Checkout Lite.
 - [`fc_css_variables`](/lite/hooks/fc_css_variables/) Filters the CSS variables output for Fluid Checkout design templates.
 - [`fc_{current_section}_settings`](/lite/hooks/fc_current_section_settings/) Filters the settings for one Fluid Checkout admin section.
 - [`fc_{current_section}_settings_add`](/lite/hooks/fc_current_section_settings_add/) Filters extra settings rows appended to a Fluid Checkout settings section.
+- [`fc_customer_accounts_settings`](/lite/hooks/fc_customer_accounts_settings/) Filters the Customer accounts settings.
 - [`fc_customer_meta_data_clear_fields_order_processed`](/lite/hooks/fc_customer_meta_data_clear_fields_order_processed/) Filters the customer meta keys cleared after the order is processed.
 - [`fc_customer_persisted_data_clear_all_fields_skip_list`](/lite/hooks/fc_customer_persisted_data_clear_all_fields_skip_list/) Filters the persisted field keys that are not cleared.
 - [`fc_customer_persisted_data_clear_fields_order_processed`](/lite/hooks/fc_customer_persisted_data_clear_fields_order_processed/) Filters the persisted checkout field keys cleared after the order is processed.
@@ -251,7 +282,7 @@ Actions and filters in Fluid Checkout Lite.
 - [`fc_default_locale_field_args`](/lite/hooks/fc_default_locale_field_args/) Filters the default field arguments applied for the current locale.
 - [`fc_default_option_values`](/lite/hooks/fc_default_option_values/) Filters the default values for Fluid Checkout options.
 - [`fc_default_to_billing_same_as_shipping`](/lite/hooks/fc_default_to_billing_same_as_shipping/) Filters whether the "same address" checkbox starts checked.
-- [`fc_design_template_option_image_url`](/lite/hooks/fc_design_template_option_image_url/) Filters the preview image URL of a design template option in settings.
+- [`fc_design_body_classes`](/lite/hooks/fc_design_body_classes/) Filters the body classes for the design of Fluid Checkout pages.
 - [`fc_display_checkout_page_title`](/lite/hooks/fc_display_checkout_page_title/) Filters whether the checkout page title is visible.
 - [`fc_do_order_notes_hooks_position`](/lite/hooks/fc_do_order_notes_hooks_position/) Filters the hook used to render the order notes section.
 - [`fc_do_order_notes_hooks_priority`](/lite/hooks/fc_do_order_notes_hooks_priority/) Filters the priority used to render the order notes section.
@@ -263,6 +294,7 @@ Actions and filters in Fluid Checkout Lite.
 - [`fc_enable_compat_plugin_{plugin_slug}`](/lite/hooks/fc_enable_compat_plugin_plugin_slug/) Filters whether to load a plugin compatibility class.
 - [`fc_enable_compat_plugin_style_{plugin_slug}`](/lite/hooks/fc_enable_compat_plugin_style_plugin_slug/) Filters whether to enqueue a plugin compatibility stylesheet on checkout and account screens.
 - [`fc_enable_compat_theme_account_style_{theme_slug}`](/lite/hooks/fc_enable_compat_theme_account_style_theme_slug/) Filters whether to enqueue a theme compatibility stylesheet on customer account screens.
+- [`fc_enable_compat_theme_admin_preview_style_{theme_slug}`](/lite/hooks/fc_enable_compat_theme_admin_preview_style_theme_slug/) Filter whether to enqueue the admin preview compatibility styles of a theme, where the dynamic portion of the hook name is the theme directory name.
 - [`fc_enable_compat_theme_edit_address_style_{theme_slug}`](/lite/hooks/fc_enable_compat_theme_edit_address_style_theme_slug/) Filters whether to enqueue a theme compatibility stylesheet on the account edit-address screen.
 - [`fc_enable_compat_theme_style_{theme_slug}`](/lite/hooks/fc_enable_compat_theme_style_theme_slug/) Filters whether to enqueue a theme compatibility stylesheet on checkout and account screens.
 - [`fc_enable_compat_theme_{theme_slug}`](/lite/hooks/fc_enable_compat_theme_theme_slug/) Filters whether to load a theme compatibility class.
@@ -273,17 +305,28 @@ Actions and filters in Fluid Checkout Lite.
 - [`fc_expansible_section_toggle_label_{key}`](/lite/hooks/fc_expansible_section_toggle_label_key/) Filters the toggle label of an expansible section.
 - [`fc_expansible_section_toggle_label_{key}_add_optional_text`](/lite/hooks/fc_expansible_section_toggle_label_key_add_optional_text/) Filters whether to append the "optional" text to one expansible section toggle label.
 - [`fc_expansible_section_toggle_label_{section_id}`](/lite/hooks/fc_expansible_section_toggle_label_section_id/) Filters the toggle label of an expansible section.
+- [`fc_express_checkout_settings`](/lite/hooks/fc_express_checkout_settings/) Filters the Express checkout settings.
 - [`fc_fix_zoom_in_form_fields_mobile_devices`](/lite/hooks/fc_fix_zoom_in_form_fields_mobile_devices/) Filters whether form fields use a 16px font size to prevent mobile browsers from zooming in.
 - [`fc_formatted_address_replacements_custom_field_keys`](/lite/hooks/fc_formatted_address_replacements_custom_field_keys/) Filters the custom field keys added to formatted address replacements.
 - [`fc_fragments_update_settings`](/lite/hooks/fc_fragments_update_settings/) Filters the fragment-refresh settings passed to the frontend script.
+- [`fc_gaa_address_autocomplete_settings`](/lite/hooks/fc_gaa_address_autocomplete_settings/) Filters the settings for the Address Autocomplete tab.
 - [`fc_get_checkout_layout`](/lite/hooks/fc_get_checkout_layout/) Filters the checkout layout slug.
 - [`fc_get_checkout_steps_before`](/lite/hooks/fc_get_checkout_steps_before/) Filters the checkout steps list before the default steps are returned.
+- [`fc_gift_options_settings`](/lite/hooks/fc_gift_options_settings/) Filters the Gift options settings.
+- [`fc_guided_setup_apply_pro_recommendation_options`](/lite/hooks/fc_guided_setup_apply_pro_recommendation_options/) Filters whether PRO recommendation option keys are applied on finish.
+- [`fc_guided_setup_hide_already_applied_recommendations`](/lite/hooks/fc_guided_setup_hide_already_applied_recommendations/) Filters whether already-applied recommendations are hidden until expanded.
+- [`fc_guided_setup_pro_recommendation_row_limit`](/lite/hooks/fc_guided_setup_pro_recommendation_row_limit/) Filters how many PRO recommendation rows are visible before "Show more" on Lite.
+- [`fc_guided_setup_pro_recommendations_checked_by_default`](/lite/hooks/fc_guided_setup_pro_recommendations_checked_by_default/) Filters whether PRO recommendation toggles start checked.
 - [`fc_hide_optional_fields_skip_by_class`](/lite/hooks/fc_hide_optional_fields_skip_by_class/) Filters the CSS classes that keep an optional field visible.
 - [`fc_hide_optional_fields_skip_field`](/lite/hooks/fc_hide_optional_fields_skip_field/) Filters whether a single optional field is excluded from being collapsed.
 - [`fc_hide_optional_fields_skip_list`](/lite/hooks/fc_hide_optional_fields_skip_list/) Filters the field keys that are not hidden when optional fields are collapsed.
 - [`fc_hide_optional_fields_skip_types`](/lite/hooks/fc_hide_optional_fields_skip_types/) Filters the field types that are not collapsed behind an "Add" link.
 - [`fc_integration_woo_checkout_field_editor_pro_enable_edit_address_changes`](/lite/hooks/fc_integration_woo_checkout_field_editor_pro_enable_edit_address_changes/) Filters whether Checkout Field Editor Pro changes are applied on the edit-address screen.
 - [`fc_integrations_woocommerce_smart_coupons_settings`](/lite/hooks/fc_integrations_woocommerce_smart_coupons_settings/) Filters the Smart Coupons integration settings.
+- [`fc_international_phone_settings`](/lite/hooks/fc_international_phone_settings/) Filters the Phone fields settings.
+- [`fc_is_admin_notice_dismissed`](/lite/hooks/fc_is_admin_notice_dismissed/) Filters whether a Fluid Checkout admin notice is dismissed.
+- [`fc_is_admin_preview_request`](/lite/hooks/fc_is_admin_preview_request/) Filter whether the current request is a preview request.
+- [`fc_is_admin_settings_layout_page`](/lite/hooks/fc_is_admin_settings_layout_page/) Filters whether the current request is for an admin page with the settings page layout.
 - [`fc_is_billing_address_available_for_shipping`](/lite/hooks/fc_is_billing_address_available_for_shipping/) Filters whether the billing address can be used as the shipping address.
 - [`fc_is_billing_address_before_shipping_address`](/lite/hooks/fc_is_billing_address_before_shipping_address/) Filters whether the billing address is displayed before the shipping address.
 - [`fc_is_billing_address_data_same_as_shipping_before`](/lite/hooks/fc_is_billing_address_data_same_as_shipping_before/) Filters the early result of comparing billing address data with the shipping address.
@@ -293,6 +336,7 @@ Actions and filters in Fluid Checkout Lite.
 - [`fc_is_checkout_layout_multistep`](/lite/hooks/fc_is_checkout_layout_multistep/) Filters whether the checkout uses the multi-step layout.
 - [`fc_is_checkout_page_or_fragment`](/lite/hooks/fc_is_checkout_page_or_fragment/) Filters whether the current request is the checkout page or a checkout fragment.
 - [`fc_is_current_step`](/lite/hooks/fc_is_current_step/) Filters whether a checkout step is the current step.
+- [`fc_is_order_pay_page_or_fragment`](/lite/hooks/fc_is_order_pay_page_or_fragment/) Filters whether the current request is the order pay page or an order pay fragment.
 - [`fc_is_shipping_address_available_for_billing`](/lite/hooks/fc_is_shipping_address_available_for_billing/) Filters whether the shipping address can be used as the billing address.
 - [`fc_is_shipping_address_data_same_as_billing_before`](/lite/hooks/fc_is_shipping_address_data_same_as_billing_before/) Filters the early result of comparing shipping address data with the billing address.
 - [`fc_is_shipping_same_as_billing_checked`](/lite/hooks/fc_is_shipping_same_as_billing_checked/) Filters whether the shipping address is the same as the billing address.
@@ -302,18 +346,21 @@ Actions and filters in Fluid Checkout Lite.
 - [`fc_is_substep_complete_shipping_address_field_keys_skip_list`](/lite/hooks/fc_is_substep_complete_shipping_address_field_keys_skip_list/) Filters whether substep complete shipping address field keys skip list.
 - [`fc_is_substep_complete_{substep_id}`](/lite/hooks/fc_is_substep_complete_substep_id/) Filters whether a checkout substep is complete.
 - [`fc_js_settings`](/lite/hooks/fc_js_settings/) Filters the JavaScript settings passed to the Fluid Checkout frontend script.
-- [`fc_layout_selector_option_image_url`](/lite/hooks/fc_layout_selector_option_image_url/) Filters the URL for the layout selector option image.
+- [`fc_js_settings_admin`](/lite/hooks/fc_js_settings_admin/) Filters the JavaScript settings passed to Fluid Checkout admin scripts as `fcSettingsAdmin`.
+- [`fc_local_pickup_settings`](/lite/hooks/fc_local_pickup_settings/) Filters the Local pickup settings.
+- [`fc_local_pickup_shipping_zone_fields_options`](/lite/hooks/fc_local_pickup_shipping_zone_fields_options/) Filters the options for the local pickup shipping zone fields setting.
 - [`fc_locale_language_variant`](/lite/hooks/fc_locale_language_variant/) Filters the locale used for each language variant when loading translations.
 - [`fc_login_form_class`](/lite/hooks/fc_login_form_class/) Filters the CSS class for the login form.
 - [`fc_login_form_inner_class`](/lite/hooks/fc_login_form_inner_class/) Filters the CSS class for the login form inner.
 - [`fc_login_form_wrapper_class`](/lite/hooks/fc_login_form_wrapper_class/) Filters the CSS class for the login form wrapper.
 - [`fc_mailcheck_suggestion_message`](/lite/hooks/fc_mailcheck_suggestion_message/) Filters the email typo suggestion message.
 - [`fc_next_step_button_classes`](/lite/hooks/fc_next_step_button_classes/) Filters the CSS classes for the next step button.
-- [`fc_next_step_button_label`](/lite/hooks/fc_next_step_button_label/) Filters the label of the button that proceeds to the next checkout step.
 - [`fc_no_order_notes_order_review_notice`](/lite/hooks/fc_no_order_notes_order_review_notice/) Filters the no order notes order review notice.
 - [`fc_no_substep_review_text_notice`](/lite/hooks/fc_no_substep_review_text_notice/) Filters the no substep review text notice.
 - [`fc_no_validation_icon_field_keys`](/lite/hooks/fc_no_validation_icon_field_keys/) Filters the no validation icon field keys.
 - [`fc_no_validation_icon_field_types`](/lite/hooks/fc_no_validation_icon_field_types/) Filters the no validation icon field types.
+- [`fc_optional_fields_link_label_lowercase`](/lite/hooks/fc_optional_fields_link_label_lowercase/) Filters whether "Add" link labels are lowercased for the current locale.
+- [`fc_optional_fields_link_label_preserve_case_languages`](/lite/hooks/fc_optional_fields_link_label_preserve_case_languages/) Filters the locales and language codes that keep "Add" link labels capitalized.
 - [`fc_order_review_title`](/lite/hooks/fc_order_review_title/) Filters the order review title.
 - [`fc_order_summary_continue_button_classes`](/lite/hooks/fc_order_summary_continue_button_classes/) Filters the CSS classes of the order summary continue button.
 - [`fc_order_summary_display_desktop_edit_cart_link`](/lite/hooks/fc_order_summary_display_desktop_edit_cart_link/) Filters the order summary display desktop edit cart link.
@@ -329,8 +376,11 @@ Actions and filters in Fluid Checkout Lite.
 - [`fc_payment_method_review_text_{chosen_method_key}`](/lite/hooks/fc_payment_method_review_text_chosen_method_key/) Filters the review text for the chosen payment method.
 - [`fc_payment_not_needed_message`](/lite/hooks/fc_payment_not_needed_message/) Filters the message shown when the order total does not require payment.
 - [`fc_place_order_button_classes`](/lite/hooks/fc_place_order_button_classes/) Filters the CSS classes for the place order button.
+- [`fc_prevent_shipping_method_autoselect`](/lite/hooks/fc_prevent_shipping_method_autoselect/) Filters whether automatic selection of the first shipping method is prevented.
+- [`fc_pro_address_book_settings`](/lite/hooks/fc_pro_address_book_settings/) Filters the Address book settings.
 - [`fc_pro_cart_settings`](/lite/hooks/fc_pro_cart_settings/) Filters the cart settings.
 - [`fc_pro_checkout_review_order_table_classes`](/lite/hooks/fc_pro_checkout_review_order_table_classes/) Filters extra CSS classes on the checkout order review table.
+- [`fc_pro_is_order_pay_page_or_fragment`](/lite/hooks/fc_pro_is_order_pay_page_or_fragment/) Filters whether order pay page or fragment.
 - [`fc_pro_order_details_customer_billing_address_formatted`](/lite/hooks/fc_pro_order_details_customer_billing_address_formatted/) Filters the formatted billing address shown in order details.
 - [`fc_pro_order_details_customer_billing_address_label`](/lite/hooks/fc_pro_order_details_customer_billing_address_label/) Filters the billing address label shown in order details.
 - [`fc_pro_order_details_customer_information_show_shipping`](/lite/hooks/fc_pro_order_details_customer_information_show_shipping/) Filters whether the shipping address column is shown in order details.
@@ -342,10 +392,19 @@ Actions and filters in Fluid Checkout Lite.
 - [`fc_progress_bar_step_title_{step_id}`](/lite/hooks/fc_progress_bar_step_title_step_id/) Filters the progress bar label of a checkout step.
 - [`fc_register_checkout_step_args`](/lite/hooks/fc_register_checkout_step_args/) Filters the register checkout step args.
 - [`fc_register_checkout_substep_args`](/lite/hooks/fc_register_checkout_substep_args/) Filters the register checkout substep args.
+- [`fc_rest_api_documentation_endpoint_classes`](/lite/hooks/fc_rest_api_documentation_endpoint_classes/) Filter endpoint classes included in the REST API documentation export.
+- [`fc_rest_api_error_definitions`](/lite/hooks/fc_rest_api_error_definitions/) Filter REST API error definitions for `fluid-checkout/v1`.
+- [`fc_rest_api_feature_error_code_map`](/lite/hooks/fc_rest_api_feature_error_code_map/) Filter feature-layer error code => REST `fc_api_*` code map.
 - [`fc_save_new_address_data_billing_skip_update`](/lite/hooks/fc_save_new_address_data_billing_skip_update/) Filters the save new address data billing skip update.
 - [`fc_save_new_address_data_shipping_skip_update`](/lite/hooks/fc_save_new_address_data_shipping_skip_update/) Filters the save new address data shipping skip update.
 - [`fc_select2_field_types`](/lite/hooks/fc_select2_field_types/) Filters the select2 field types.
 - [`fc_set_parsed_posted_data`](/lite/hooks/fc_set_parsed_posted_data/) Filters the parsed checkout form data before it is stored.
+- [`fc_settings_context_profile`](/lite/hooks/fc_settings_context_profile/) Filters the settings profile slug to overlay for the current request.
+- [`fc_settings_effective_values`](/lite/hooks/fc_settings_effective_values/) Filter the effective settings values for the current request.
+- [`fc_settings_header_logo_after_title`](/lite/hooks/fc_settings_header_logo_after_title/) Filters HTML beside the settings header logo link (not inside the link).
+- [`fc_settings_promo_actions_html`](/lite/hooks/fc_settings_promo_actions_html/) Filters settings promo card action HTML.
+- [`fc_setup_checklist_steps`](/lite/hooks/fc_setup_checklist_steps/) Filters the getting-started checklist steps on the Dashboard.
+- [`fc_setup_checklist_tab_to_step`](/lite/hooks/fc_setup_checklist_tab_to_step/) Filters settings tabs that mark a getting-started checklist step when visited.
 - [`fc_shipping_method_description_html_element`](/lite/hooks/fc_shipping_method_description_html_element/) Filters the shipping method description HTML element.
 - [`fc_shipping_method_display_package_content_substep_text_lines`](/lite/hooks/fc_shipping_method_display_package_content_substep_text_lines/) Filters the shipping method display package content substep text lines.
 - [`fc_shipping_method_display_package_destination_substep_text_lines`](/lite/hooks/fc_shipping_method_display_package_destination_substep_text_lines/) Filters whether the package destination is included in the shipping method review text.
@@ -366,7 +425,6 @@ Actions and filters in Fluid Checkout Lite.
 - [`fc_shipping_method_substep_text_package_destination_text`](/lite/hooks/fc_shipping_method_substep_text_package_destination_text/) Filters the shipping method substep text package destination text.
 - [`fc_shipping_method_substep_text_package_review_text_lines`](/lite/hooks/fc_shipping_method_substep_text_package_review_text_lines/) Filters the shipping method substep text package review text lines.
 - [`fc_shipping_method_substep_text_package_review_text_lines_before_contents`](/lite/hooks/fc_shipping_method_substep_text_package_review_text_lines_before_contents/) Filters the shipping method substep text package review text lines before contents.
-- [`fc_shipping_methods_disable_auto_select`](/lite/hooks/fc_shipping_methods_disable_auto_select/) Filters the shipping methods disable auto select.
 - [`fc_shipping_not_needed_shipping_field_keys`](/lite/hooks/fc_shipping_not_needed_shipping_field_keys/) Filters the shipping not needed shipping field keys.
 - [`fc_shipping_phone_field_args`](/lite/hooks/fc_shipping_phone_field_args/) Filters the shipping phone field args.
 - [`fc_shipping_same_as_billing_display_substep_review_text_notice`](/lite/hooks/fc_shipping_same_as_billing_display_substep_review_text_notice/) Filters whether the shipping substep review text shows the same-as-billing notice.
@@ -374,6 +432,9 @@ Actions and filters in Fluid Checkout Lite.
 - [`fc_shipping_same_as_billing_field_value`](/lite/hooks/fc_shipping_same_as_billing_field_value/) Filters a shipping field value copied from the matching billing field.
 - [`fc_shipping_same_as_billing_option_label`](/lite/hooks/fc_shipping_same_as_billing_option_label/) Filters the label of the "same as billing address" option.
 - [`fc_shipping_same_as_billing_skip_fields`](/lite/hooks/fc_shipping_same_as_billing_skip_fields/) Filters the shipping same as billing skip fields.
+- [`fc_shipping_step_substep_visibility`](/lite/hooks/fc_shipping_step_substep_visibility/) Filter the visibility of the shipping step substeps, as `yes` or `no` for each substep ID.
+- [`fc_should_load_admin_preview`](/lite/hooks/fc_should_load_admin_preview/) Filter whether to load the admin preview for the current request.
+- [`fc_should_load_pro_features`](/lite/hooks/fc_should_load_pro_features/) Filter whether to load the Fluid Checkout PRO features for the current request. Return `false` to run the request with the Lite features only.
 - [`fc_show_account_creation_notice_checkout_contact_step_text`](/lite/hooks/fc_show_account_creation_notice_checkout_contact_step_text/) Filters the show account creation notice checkout contact step text.
 - [`fc_show_billing_section_highlighted`](/lite/hooks/fc_show_billing_section_highlighted/) Filters the show billing section highlighted.
 - [`fc_show_order_totals_row_highlighted`](/lite/hooks/fc_show_order_totals_row_highlighted/) Filters the show order totals row highlighted.
@@ -391,7 +452,7 @@ Actions and filters in Fluid Checkout Lite.
 - [`fc_substep_{substep_id}_attributes`](/lite/hooks/fc_substep_substep_id_attributes/) Filters additional attributes for the substep output, allowing other plugins to add or modify attributes.
 - [`fc_substep_{substep_id}_text`](/lite/hooks/fc_substep_substep_id_text/) Filters the rendered review text HTML for a checkout substep.
 - [`fc_substep_{substep_id}_text_lines`](/lite/hooks/fc_substep_substep_id_text_lines/) Filters the review text lines for a checkout substep.
-- [`fc_substep_text_{address_type}_address_field_keys_skip_list`](/lite/hooks/fc_substep_text_address_type_address_field_keys_skip_list/) Filters the rendered review text HTML for a checkout substep.
+- [`fc_substep_text_{address_type}_address_field_keys_skip_list`](/lite/hooks/fc_substep_text_address_type_address_field_keys_skip_list/) Filters the field keys skipped in the address substep review text.
 - [`fc_substep_text_contact_field_keys_skip_list`](/lite/hooks/fc_substep_text_contact_field_keys_skip_list/) Filters the substep text contact field keys skip list.
 - [`fc_substep_text_display_value_{field_key}`](/lite/hooks/fc_substep_text_display_value_field_key/) Filters the substep review display value for one checkout field.
 - [`fc_substep_text_display_value_{field_type}`](/lite/hooks/fc_substep_text_display_value_field_type/) Filters the substep review display value for a checkout field type.
@@ -403,12 +464,17 @@ Actions and filters in Fluid Checkout Lite.
 - [`fc_telemetry_api_url`](/lite/hooks/fc_telemetry_api_url/) Filters the remote telemetry API base URL.
 - [`fc_telemetry_client_config`](/lite/hooks/fc_telemetry_client_config/) Filters the telemetry client config for an API URL.
 - [`fc_telemetry_cron_hook`](/lite/hooks/fc_telemetry_cron_hook/) Filters the WP-Cron hook used for telemetry.
+- [`fc_telemetry_guided_setup_progress`](/lite/hooks/fc_telemetry_guided_setup_progress/) Filters guided setup progress before telemetry HTTP send.
 - [`fc_telemetry_is_domain_eligible`](/lite/hooks/fc_telemetry_is_domain_eligible/) Filters whether a site domain may send telemetry.
 - [`fc_telemetry_own_plugins`](/lite/hooks/fc_telemetry_own_plugins/) Filters the own plugins registered for telemetry.
+- [`fc_telemetry_payload`](/lite/hooks/fc_telemetry_payload/) Filters the telemetry payload before it is sent or previewed.
 - [`fc_thwcfe_clear_field_keys_skip_list`](/lite/hooks/fc_thwcfe_clear_field_keys_skip_list/) Filters the thwcfe clear field keys skip list.
+- [`fc_trust_symbols_settings`](/lite/hooks/fc_trust_symbols_settings/) Filters the Trust badges settings.
 - [`fc_update_fragments`](/lite/hooks/fc_update_fragments/) Filters the HTML fragments returned by the fragment-refresh request.
 - [`fc_upsell_order_bump_section_position_args`](/lite/hooks/fc_upsell_order_bump_section_position_args/) Filters the upsell order bump section position args.
 - [`fc_use_verbose_loading_indicator`](/lite/hooks/fc_use_verbose_loading_indicator/) Filters the use verbose loading indicator.
+- [`fc_vat_{current_section}_settings`](/lite/hooks/fc_vat_current_section_settings/) Filters the settings for one VAT Assistant section.
+- [`fc_wc_accounts_managed_option_ids`](/lite/hooks/fc_wc_accounts_managed_option_ids/) Filters WooCommerce Accounts option IDs managed in Fluid Checkout settings.
 - [`fc_wrapper_classes`](/lite/hooks/fc_wrapper_classes/) Filters the CSS classes for the wrapper.
 - [`fc_wrapper_classes_add_payment_method_page`](/lite/hooks/fc_wrapper_classes_add_payment_method_page/) Filters the CSS classes of the wrapper on the add-payment-method page.
 

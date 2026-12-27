@@ -414,7 +414,7 @@ test('catalog exclusions skip fc_lcs_ prefixes and internal license hook names',
   }
 });
 
-test('PRO publishes all 16 fc_vat_ hooks from the merged filters export', () => {
+test('PRO publishes the fc_vat_ hooks that remain in the merged filters export', () => {
   const catalog = JSON.parse(fs.readFileSync(path.join(root, 'plugins.json'), 'utf8'));
   const plugin = catalog.plugins.find((entry) => entry.id === 'pro');
   const actions = JSON.parse(fs.readFileSync(path.join(root, 'data/pro/actions.json'), 'utf8'));
@@ -429,8 +429,13 @@ test('PRO publishes all 16 fc_vat_ hooks from the merged filters export', () => 
   assert.deepEqual(plugin.hookPrefixes, ['fc_pro_', 'fc_', 'fc_adb_', 'fc_gaa_', 'fc_vat_']);
   assert.deepEqual(fixture.pro.hookPrefixes, plugin.hookPrefixes);
   const vatHooks = result.hooks.filter((hook) => hook.name.startsWith('fc_vat_'));
-  assert.equal(vatHooks.length, 16);
-  assert.ok(vatHooks.every((hook) => hook.name.startsWith('fc_vat_')));
+  assert.deepEqual(vatHooks.map((hook) => hook.name), [
+    'fc_vat_account_vat_company_field_script_settings',
+    'fc_vat_admin_script_settings',
+    'fc_vat_is_vat_number_field',
+    'fc_vat_number_field_args',
+    'fc_vat_vat_number_account_details_field_additional_args',
+  ]);
 
   const sidebarLabels = sidebar
     .flatMap((item) => (Array.isArray(item.items) ? item.items : []))
@@ -440,10 +445,6 @@ test('PRO publishes all 16 fc_vat_ hooks from the merged filters export', () => 
     vatHooks.map((hook) => hook.name),
     sidebarLabels,
   );
-
-  const compat = vatHooks.find((hook) => hook.name === 'fc_vat_enable_compat_plugin_{plugin_slug}');
-  assert.ok(compat.hook.aliases.includes('fc_vat_enable_compat_plugin_woocommerce-germanized-pro'));
-  assert.ok(compat.hook.aliases.includes('fc_vat_enable_compat_plugin_woocommerce-checkout-field-editor-pro'));
 });
 
 test('hooks index places the hand-written intro above the hook list', () => {

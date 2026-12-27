@@ -26,7 +26,7 @@ apply_filters( 'fc_is_cart_page_or_fragment', $value );
 
 - `1.6.0`
 
-Source: `inc/checkout-steps.php`
+Source: `inc/utils.php`
 
 ## Examples
 

@@ -24,7 +24,7 @@ apply_filters( 'fc_checkout_contact_login_link_classes', $classes );
 
 ## Since
 
-- `4.2.8`
+- `5.0.0`
 
 Source: `templates/fc/checkout-steps/checkout/form-contact-login.php`
 

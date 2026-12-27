@@ -24,6 +24,6 @@ apply_filters( 'fc_addons_catalog', $catalog );
 
 ## Since
 
-- `4.2.8`
+- `5.0.0`
 
 Source: `inc/admin/admin-setting-type-fc-addons.php`

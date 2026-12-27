@@ -25,6 +25,6 @@ apply_filters( 'fc_telemetry_cron_hook', $cron_hook, $api_url );
 
 ## Since
 
-- `4.2.8`
+Not documented.
 
 Source: `inc/admin/fc-telemetry-client.php`

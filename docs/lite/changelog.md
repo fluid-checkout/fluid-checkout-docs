@@ -19,6 +19,54 @@ Looking for Fluid Checkout PRO changes? See the [PRO changelog](/pro/changelog/)
 
 This project follows the [changelog format and semantic version numbers](/changelog-format/).
 
+## 5.1.0 - 2026-12-14 {/* #5-1-0 */}
+
+* Bump tested up to WordPress 7.2 and WooCommerce 11.4
+* Added: Support for side cart feature (PRO feature).
+* Added: Compatibility with theme Synex.
+* Added: Compatibility with plugin GLS for WooCommerce (by GLS).
+* Added: Compatibility with plugin Helcim Commerce for WooCommerce.
+* Added: Compatibility with plugin WCFM - WooCommerce Multivendor Marketplace (by WC Lovers).
+* Improved: Compatibility with plugin Klarna Payments for WooCommerce 4.14.
+* Improved: Coupon code messages at checkout, including on block themes and with the Astra, Neve, and Woodmart themes.
+* Improved: Show the `not-allowed` cursor on links and buttons that do nothing in the live preview.
+* Improved: Keep the page content in place in the live preview when switching between pages with and without a scrollbar.
+* Improved: Turn off the highlighted background for billing and shipping address sections by default.
+* Improved: Show a short inline notice under the Design template options when Split and 1 column are selected, with links to trust badges and widgets. Hide the notice when trust badge widget areas are enabled and sidebars already have widgets.
+* Fixed: Compatibility with theme Twenty Twenty-Four. Fix select fields height and extra spacing at checkout, missing spacing above the search field of open select fields, and the order summary Continue button style on mobile.
+* Fixed: Compatibility with theme Twenty Twenty-One. Checkout radio buttons and checkboxes.
+* Fixed: Compatibility with theme Woodmart. Prevent the sticky order summary from briefly sitting under the theme header while scrolling when the site header is shown at checkout.
+* Fixed: Coupon code Apply button overflowing the coupon code field when the form field height is changed in the design editor (PRO feature).
+* Fixed: Two error messages shown below the same checkout field when placing the order fails.
+* Fixed: Saved addresses and other values filled by the page being copied to other fields after the live preview reloads.
+* Fixed: Keep the country and state selected in the live preview after it reloads.
+* Fixed: Background of the guest checkout section separator not matching the background behind it with some design templates and themes.
+* Fixed: Duplicate "Enter your address to view shipping options" message on the cart page when no address is entered yet.
+* Fixed: Coupon code field includes an autocomplete attribute so browser form checks no longer flag the field.
+* Fixed: State and country fields rendered as a hidden input no longer use a label `for` attribute that points at that hidden input. The label is restored when the state field becomes a text box or dropdown.
+* Fixed: Address fields filled by autofill being cleared while the checkout is updating, or not triggering a checkout update.
+* Fixed: Google API key field squeezed to a tiny width on the Address autocomplete settings when the admin language uses longer button labels.
+* Fixed: Extra processing on every option read on the site caused by settings profiles.
+* Fixed: Shipping and billing postcode no longer cleared by a raced checkout update, which could save the order with zero tax while the ZIP still appeared on the order address.
+* Fixed: Fatal error caused by infinite recursion when flushing the object cache while another plugin translates strings using saved options.
+* Fixed: Selected shipping method not shown in the order summary and review text with plugins that use custom keys for shipping packages.
+
+## 5.0.1 - 2026-11-18 {/* #5-0-1 */}
+
+* Improved: Show a notice on the coupon codes settings when WooCommerce coupons are disabled, with a link to enable them.
+* Improved: Disable coupon codes settings on the checkout and cart settings when WooCommerce coupons are disabled.
+* Fixed: Compatibility with theme Woodmart. Keep the sticky order summary and progress bar below the theme sticky header when the site header is shown at checkout.
+* Fixed: Compatibility with plugin Aelia Currency Switcher. Prevent an infinite recursion when the design editor loads the Order pay preview, which exhausted PHP memory.
+* Fixed: Compatibility with plugin Oxygen 6. Load Breakdance compatibility when Oxygen runs the Breakdance engine, and fix layout and styles for themeless Oxygen cart and checkout pages.
+* Fixed: Compatibility with plugin Kustom Checkout for WooCommerce (formerly Klarna Checkout). Prevent a fatal error when Kustom Checkout is the selected payment method on checkout. The same issue is fixed for Svea Checkout, Dintero Checkout, PaysonCheckout, and Nets Easy.
+* Fixed: Requests to external services failing in the settings preview.
+* Fixed: WooCommerce feature compatibility declared from an invalid plugin file when Lite runs bundled inside Fluid Checkout PRO.
+* Fixed: Hide the "Enter your address to view shipping options" message on the cart page when shipping rates are already displayed for a saved address.
+* Fixed: Optional fields that WooCommerce hides for the selected country, such as postcode in the United Arab Emirates, no longer show an "Add ..." link. Optional fields the country still shows keep that link, and the link updates when the customer changes country.
+* Fixed: Fatal error when a checkout or address field is null or not an array while adding the field description class.
+* Fixed: Store API cart requests failing when the order or account checkout field group is not present.
+* Fixed: Do not show the coupon code section on checkout when WooCommerce coupons are disabled.
+
 ## 5.0.0 - 2026-11-08 {/* #5-0-0 */}
 
 * Bump tested up to WooCommerce 11.3

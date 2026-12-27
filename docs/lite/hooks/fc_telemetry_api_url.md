@@ -25,6 +25,6 @@ apply_filters( 'fc_telemetry_api_url', $api_url, $plugin_slug );
 
 ## Since
 
-- `4.2.8`
+- `5.0.0`
 
 Source: `fluid-checkout.php`

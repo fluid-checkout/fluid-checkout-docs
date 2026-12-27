@@ -22,11 +22,11 @@ apply_filters( 'fc_dashboard_addon_actions_html', $html, $addon, $action_type, $
 | --- | --- | --- |
 | `$html` | `string` | Default actions HTML. |
 | `$addon` | `array` | Catalog item. |
-| `$action_type` | `string` | activated\|activate\|purchase (or custom from extensions). |
+| `$action_type` | `string` | activated\|activate\|purchase\|coming_soon\|learn_more (or custom from extensions). |
 | `$plugin_file` | `string` | Plugin basename. |
 
 ## Since
 
-- `4.2.8`
+- `5.0.0`
 
 Source: `inc/admin/admin-setting-type-fc-addons.php`
