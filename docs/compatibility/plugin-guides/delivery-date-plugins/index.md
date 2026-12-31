@@ -14,7 +14,7 @@ Fluid Checkout works with several popular plugins that add order delivery date o
 Currently, [Fluid Checkout PRO](https://fluidcheckout.com/) is compatible with the following delivery date or pickup date plugins:
 
 - [Order Delivery for WooCommerce by Kestrel](https://woocommerce.com/products/woocommerce-order-delivery/)
-- [Iconic Delivery Slots for WooCommerce](https://woocommerce.com/products/iconic-delivery-slots-for-woocommerce/)
+- Iconic Delivery Slots for WooCommerce
 - [Order Delivery Date Pro for WooCommerce by Tyche Softwares](https://www.tychesoftwares.com/products/woocommerce-order-delivery-date-pro-plugin/)
 - [Delivery & Pickup Date Time for WooCommerce By CodeRockz (free version)](https://wordpress.org/plugins/woo-delivery/)
 - [Delivery & Pickup Date Time for WooCommerce By CodeRockz (paid PRO version)](https://coderockz.com/downloads/woocommerce-delivery-date-time-wordpress-plugin/)

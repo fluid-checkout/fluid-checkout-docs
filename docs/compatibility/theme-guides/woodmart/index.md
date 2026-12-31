@@ -66,5 +66,5 @@ If you are unsure about how to add the code snippets to your website, check our 
 
 ### Filters
 
-- [`fc_compat_theme_woodmart_disable_theme_checkout_options`](/lite/hooks/fc_compat_theme_woodmart_disable_theme_checkout_options/) – Controls whether to disable Woodmart theme checkout options
-- [`fc_pro_cart_section_hook_priority_woodmart_free_gifts`](/pro/hooks/fc_pro_cart_section_hook_priority_woodmart_free_gifts/) – Filters the hook priority for Woodmart theme free gifts section.
+- [`fc_compat_theme_woodmart_disable_theme_checkout_options`](/lite/hooks/fc_compat_theme_woodmart_disable_theme_checkout_options/): Controls whether to disable Woodmart theme checkout options
+- [`fc_pro_cart_section_hook_priority_woodmart_free_gifts`](/pro/hooks/fc_pro_cart_section_hook_priority_woodmart_free_gifts/): Filters the hook priority for Woodmart theme free gifts section.

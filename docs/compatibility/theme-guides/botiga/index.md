@@ -129,11 +129,11 @@ If you have any of these features enabled in the Botiga theme and Botiga PRO plu
 
 Botiga PRO includes a feature to enable Google Address Autocomplete on the checkout page.
 
-If you have our [Google Address Autocomplete add-on](https://fluidcheckout.com/fc-google-address-autocomplete/) installed and activated, the autocomplete feature from the theme will be automatically disabled, and the feature from our add-on will be used instead.
+If you have our [Google Address Autocomplete add-on](https://fluidcheckout.com/docs/feature-google-address-autocomplete/) installed and activated, the autocomplete feature from the theme will be automatically disabled, and the feature from our add-on will be used instead.
 
 ![Screenshot showing the Botiga theme options disabled when using the Google Address Autocomplete add-on.](./img/fcgaa-compat-theme-botiga.png)
 
-The following theme settings will be automatically disabled when using our [Google Address Autocomplete add-on](https://fluidcheckout.com/fc-google-address-autocomplete/):
+The following theme settings will be automatically disabled when using our [Google Address Autocomplete add-on](https://fluidcheckout.com/docs/feature-google-address-autocomplete/):
 
 - WP Admin > Appearance > Customize 
   - Google Autocomplete

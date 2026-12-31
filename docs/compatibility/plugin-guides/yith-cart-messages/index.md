@@ -32,5 +32,5 @@ From our perspective, these issues are actual bugs of the plugin *YITH WooCommer
 
 Currently, the only solution available would be to **change the position used to display each cart message** as follows:
 
-- From “Before cart **contents**” –> to “Before cart **table**“;
-- From “After cart **contents**” –> to “After cart **table**“.
+- From “Before cart **contents**” -> to “Before cart **table**“;
+- From “After cart **contents**” -> to “After cart **table**“.

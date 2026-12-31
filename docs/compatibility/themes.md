@@ -20,13 +20,13 @@ Some themes ship with a companion plugin, such as Astra Pro, GP Premium, or Bloc
 - Aora
 - Aperitif
 - Artemis
-- Astra (including the Astra Pro add-on)
+- Astra (including the Astra Pro add-on). [See the guide](/compatibility/themes/astra/).
 - Atomion. You can choose to show the theme's order progress bar. [See the guide](/compatibility/themes/atomion/).
-- Avada (including Avada Builder)
+- Avada (including Avada Builder). [See the guide](/compatibility/themes/avada/).
 - Avanam
 - Beaver Builder Theme
-- BeTheme
-- Blocksy
+- BeTheme. [See the guide](/compatibility/themes/betheme/).
+- Blocksy. [See the guide](/compatibility/themes/blocksy/).
 - Bookshelf
 - Botiga (including Botiga Pro). If your theme colors use a dark background, turn on dark mode in Fluid Checkout. [See the guide](/compatibility/themes/botiga/).
 - BuddyBoss
@@ -36,22 +36,22 @@ Some themes ship with a companion plugin, such as Astra Pro, GP Premium, or Bloc
 - Divi. Use the classic checkout shortcode instead of the Divi Builder checkout widgets. [See the guide](/compatibility/themes/divi/).
 - Diza
 - Electro
-- Enfold
+- Enfold. [See the guide](/compatibility/themes/enfold/).
 - Ettore (including Ettore Core)
 - Fennik
-- Flatsome
-- GeneratePress (including GP Premium)
+- Flatsome. [See the guide](/compatibility/themes/flatsome/).
+- GeneratePress (including GP Premium). [See the guide](/compatibility/themes/generatepress/).
 - Gizmos
 - Go
 - Goya. The theme's floating labels do not fully work with the international phone field in Fluid Checkout PRO. [See the guide](/compatibility/themes/goya/).
 - Hazel
-- Hello Elementor
-- Hestia
+- Hello Elementor. [See the guide](/compatibility/themes/hello-elementor/).
+- Hestia. [See the guide](/compatibility/themes/hestia/).
 - Hub
 - Impreza
 - Iona
 - Ireca
-- Kadence (including Kadence Shop Kit)
+- Kadence (including Kadence Shop Kit). [See the guide](/compatibility/themes/kadence/).
 - Kapee
 - Kenta
 - Kentha
@@ -66,33 +66,33 @@ Some themes ship with a companion plugin, such as Astra Pro, GP Premium, or Bloc
 - Motta
 - Mr. Tailor
 - Neighborhood
-- Neve
+- Neve. [See the guide](/compatibility/themes/neve/).
 - NewStore
 - Nyture
 - OceanWP. Fluid Checkout replaces the theme's own multi-step checkout. [See the guide](/compatibility/themes/oceanwp/).
 - OnAir2
-- OnePress
+- OnePress. [See the guide](/compatibility/themes/onepress/).
 - Orchid Store
 - Page Builder Framework
 - PeakShops
 - Phlox
 - Phlox Pro
-- PopularFX
-- Porto
+- PopularFX. [See the guide](/compatibility/themes/popularfx/).
+- Porto. [See the guide](/compatibility/themes/porto/).
 - Pressmart. You can choose to show the theme's checkout progress bar. [See the guide](/compatibility/themes/pressmart/).
 - Qi (including Qode Framework)
 - Razzi
 - Rehub
 - Riode
 - Sahel
-- Salient
+- Salient. [See the guide](/compatibility/themes/salient/).
 - Savoy
 - Seese
-- Shoptimizer
+- Shoptimizer. [See the guide](/compatibility/themes/shoptimizer/).
 - SiteOrigin Corp
 - Smart Home
 - Sober
-- Storefront
+- Storefront. [See the guide](/compatibility/themes/storefront/).
 - Striz
 - Suki
 - Talemy
@@ -100,8 +100,8 @@ Some themes ship with a companion plugin, such as Astra Pro, GP Premium, or Bloc
 - The Hanger
 - The7
 - Thrive Theme
-- Twenty Twenty-Five
-- Twenty Twenty-Four
+- Twenty Twenty-Five. [See the guide](/compatibility/themes/twentytwentyfive/).
+- Twenty Twenty-Four. [See the guide](/compatibility/themes/twentytwentyfour/).
 - Twenty Twenty-One
 - Twenty Twenty-Three
 - Twenty Twenty-Two
@@ -110,7 +110,7 @@ Some themes ship with a companion plugin, such as Astra Pro, GP Premium, or Bloc
 - Understrap
 - Woodmart. Fluid Checkout turns off the theme's own checkout options, and you can turn them back on in WP Admin > Fluid Checkout > Settings. [See the guide](/compatibility/themes/woodmart/).
 - Woostify
-- XStore
+- XStore. [See the guide](/compatibility/themes/xstore/).
 - YITH Proteo
 - Zakra
 - ZK Nito. You can choose to show the field labels on the checkout page. [See the guide](/compatibility/themes/zk-nito/).

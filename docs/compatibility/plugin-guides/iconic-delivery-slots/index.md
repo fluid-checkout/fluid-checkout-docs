@@ -46,4 +46,4 @@ If you are unsure about how to add the code snippets to your website, check our 
 
 ### Filters
 
-- [`fc_pro_is_substep_delivery_slots_visible`](/pro/hooks/fc_pro_is_substep_delivery_slots_visible/) – Filters whether the delivery slots substep is visible.
+- [`fc_pro_is_substep_delivery_slots_visible`](/pro/hooks/fc_pro_is_substep_delivery_slots_visible/): Filters whether the delivery slots substep is visible.
