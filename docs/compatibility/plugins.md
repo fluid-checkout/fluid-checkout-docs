@@ -102,7 +102,7 @@ Shipping methods, pickup points, delivery dates, and labels.
 - Packlink PRO Shipping. [See the guide](/compatibility/plugins/packlink-pro-shipping/).
 - SEUR Oficial. [See the guide](/compatibility/plugins/seur/).
 - Shipping Packages for WooCommerce. **Fluid Checkout PRO**
-- Shipping Zones by Drawing (free and Premium). Not compatible with the local pickup feature of Fluid Checkout PRO. [See the guide](/compatibility/plugins/shipping-zones-by-drawing/).
+- Shipping Zones by Drawing (free and Premium). With the Local Pickup feature, use Fluid Checkout PRO 5.0.0 or later. [See the guide](/compatibility/plugins/shipping-zones-by-drawing/).
 - WooCommerce Carrier Agents
 - WooCommerce Correios. [See the guide](/compatibility/plugins/correios/).
 - WooCommerce Delivery Slots by Iconic. [See the guide](/compatibility/plugins/iconic-delivery-slots/).
