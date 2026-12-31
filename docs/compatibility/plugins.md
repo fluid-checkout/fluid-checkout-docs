@@ -202,16 +202,16 @@ Email marketing, abandoned carts, and upsells.
 
 - ActiveCampaign for WooCommerce. **Fluid Checkout PRO**
 - AutomateWoo - Birthdays Add-on
-- Brevo for WooCommerce (formerly Sendinblue)
+- Brevo for WooCommerce (formerly Sendinblue). [See the guide](/compatibility/plugins/brevo/).
 - Cart Abandonment Recovery Pro for WooCommerce
 - CartBounty (free and Pro)
 - Creative Mail
 - FluentCRM Pro
 - Klaviyo. [See the guide](/compatibility/plugins/klaviyo/).
 - Mailchimp for WooCommerce. The subscribe checkbox shows below the email field by default, and you can change this in the Fluid Checkout integration settings. [See the guide](/compatibility/plugins/mailchimp/).
-- MailerLite - WooCommerce integration
+- MailerLite - WooCommerce integration. [See the guide](/compatibility/plugins/mailerlite/).
 - MailPoet. [See the guide](/compatibility/plugins/mailpoet/).
-- Omnisend for WooCommerce
+- Omnisend for WooCommerce. [See the guide](/compatibility/plugins/omnisend/).
 - Upsell Funnel Builder for WooCommerce
 
 ## Email templates (2) {/* #email-templates */}
@@ -246,7 +246,7 @@ Captcha, firewalls, and checkout spam protection.
 
 Cache and performance plugins with explicit compatibility code.
 
-- Debloat
+- Debloat. [See the guide](/compatibility/plugins/debloat/).
 - LiteSpeed Cache. **Fluid Checkout PRO**. [See the guide](/compatibility/plugins/litespeed-cache/).
 - SiteGround Speed Optimizer. **Fluid Checkout PRO**. [See the guide](/compatibility/plugins/siteground-speed-optimizer/).
 
@@ -284,7 +284,7 @@ Plugins that ship with a theme. The matching theme is on the themes page when it
 
 Plugins that do not fit the groups above.
 
-- B2BKing. **Fluid Checkout PRO**
+- B2BKing. **Fluid Checkout PRO**. [See the guide](/compatibility/plugins/b2bking/).
 - FFL Checkout by TTG for WooCommerce
 - FooEvents for WooCommerce. [See the guide](/compatibility/plugins/fooevents/).
 - License Manager for WooCommerce. **Fluid Checkout PRO**. [See the guide](/compatibility/plugins/license-manager/).
