@@ -29,7 +29,7 @@ Some themes ship with a companion plugin, such as Astra Pro, GP Premium, or Bloc
 - Blocksy. [See the guide](/compatibility/themes/blocksy/).
 - Bookshelf
 - Botiga (including Botiga Pro). If your theme colors use a dark background, turn on dark mode in Fluid Checkout. [See the guide](/compatibility/themes/botiga/).
-- BuddyBoss
+- BuddyBoss. [See the guide](/compatibility/themes/buddyboss-theme/).
 - Cartsy
 - Cartzilla
 - Colibri WP. [See the guide](/compatibility/themes/colibri-wp/).
@@ -102,8 +102,8 @@ Some themes ship with a companion plugin, such as Astra Pro, GP Premium, or Bloc
 - Thrive Theme
 - Twenty Twenty-Five. [See the guide](/compatibility/themes/twentytwentyfive/).
 - Twenty Twenty-Four. [See the guide](/compatibility/themes/twentytwentyfour/).
-- Twenty Twenty-One
-- Twenty Twenty-Three
+- Twenty Twenty-One. [See the guide](/compatibility/themes/twentytwentyone/).
+- Twenty Twenty-Three. [See the guide](/compatibility/themes/twentytwentythree/).
 - Twenty Twenty-Two
 - Umea
 - Uncode. [See the guide](/compatibility/themes/uncode/).
