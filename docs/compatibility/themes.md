@@ -24,7 +24,7 @@ Some themes ship with a companion plugin, such as Astra Pro, GP Premium, or Bloc
 - Atomion. You can choose to show the theme's order progress bar. [See the guide](/compatibility/themes/atomion/).
 - Avada (including Avada Builder). [See the guide](/compatibility/themes/avada/).
 - Avanam
-- Beaver Builder Theme
+- Beaver Builder Theme. [See the guide](/compatibility/themes/beaver-builder-theme/).
 - BeTheme. [See the guide](/compatibility/themes/betheme/).
 - Blocksy. [See the guide](/compatibility/themes/blocksy/).
 - Bookshelf
@@ -61,7 +61,7 @@ Some themes ship with a companion plugin, such as Astra Pro, GP Premium, or Bloc
 - LeadEngine
 - Listable
 - Loobek
-- Martfury
+- Martfury. [See the guide](/compatibility/themes/martfury/).
 - Minimog. [See the guide](/compatibility/themes/minimog/).
 - Motta
 - Mr. Tailor
@@ -73,17 +73,17 @@ Some themes ship with a companion plugin, such as Astra Pro, GP Premium, or Bloc
 - OnAir2
 - OnePress. [See the guide](/compatibility/themes/onepress/).
 - Orchid Store
-- Page Builder Framework
+- Page Builder Framework. [See the guide](/compatibility/themes/page-builder-framework/).
 - PeakShops
 - Phlox. [See the guide](/compatibility/themes/phlox/).
 - Phlox Pro
 - PopularFX. [See the guide](/compatibility/themes/popularfx/).
 - Porto. [See the guide](/compatibility/themes/porto/).
 - Pressmart. You can choose to show the theme's checkout progress bar. [See the guide](/compatibility/themes/pressmart/).
-- Qi (including Qode Framework)
+- Qi (including Qode Framework). [See the guide](/compatibility/themes/qi/).
 - Razzi
 - Rehub. [See the guide](/compatibility/themes/rehub/).
-- Riode
+- Riode. [See the guide](/compatibility/themes/riode/).
 - Sahel
 - Salient. [See the guide](/compatibility/themes/salient/).
 - Savoy
@@ -99,12 +99,12 @@ Some themes ship with a companion plugin, such as Astra Pro, GP Premium, or Bloc
 - The Gem. You can choose to show the theme's checkout progress bar. [See the guide](/compatibility/themes/thegem/).
 - The Hanger
 - The7. [See the guide](/compatibility/themes/the7/).
-- Thrive Theme
+- Thrive Theme. [See the guide](/compatibility/themes/thrive-theme/).
 - Twenty Twenty-Five. [See the guide](/compatibility/themes/twentytwentyfive/).
 - Twenty Twenty-Four. [See the guide](/compatibility/themes/twentytwentyfour/).
 - Twenty Twenty-One. [See the guide](/compatibility/themes/twentytwentyone/).
 - Twenty Twenty-Three. [See the guide](/compatibility/themes/twentytwentythree/).
-- Twenty Twenty-Two
+- Twenty Twenty-Two. [See the guide](/compatibility/themes/twentytwentytwo/).
 - Umea
 - Uncode. [See the guide](/compatibility/themes/uncode/).
 - Understrap
