@@ -32,7 +32,7 @@ Some themes ship with a companion plugin, such as Astra Pro, GP Premium, or Bloc
 - BuddyBoss
 - Cartsy
 - Cartzilla
-- Colibri WP
+- Colibri WP. [See the guide](/compatibility/themes/colibri-wp/).
 - Divi. Use the classic checkout shortcode instead of the Divi Builder checkout widgets. [See the guide](/compatibility/themes/divi/).
 - Diza
 - Electro
@@ -42,7 +42,7 @@ Some themes ship with a companion plugin, such as Astra Pro, GP Premium, or Bloc
 - Flatsome. [See the guide](/compatibility/themes/flatsome/).
 - GeneratePress (including GP Premium). [See the guide](/compatibility/themes/generatepress/).
 - Gizmos
-- Go
+- Go. [See the guide](/compatibility/themes/go/).
 - Goya. The theme's floating labels do not fully work with the international phone field in Fluid Checkout PRO. [See the guide](/compatibility/themes/goya/).
 - Hazel
 - Hello Elementor. [See the guide](/compatibility/themes/hello-elementor/).
@@ -52,7 +52,7 @@ Some themes ship with a companion plugin, such as Astra Pro, GP Premium, or Bloc
 - Iona
 - Ireca
 - Kadence (including Kadence Shop Kit). [See the guide](/compatibility/themes/kadence/).
-- Kapee
+- Kapee. [See the guide](/compatibility/themes/kapee/).
 - Kenta
 - Kentha
 - Kiosko
@@ -62,7 +62,7 @@ Some themes ship with a companion plugin, such as Astra Pro, GP Premium, or Bloc
 - Listable
 - Loobek
 - Martfury
-- Minimog
+- Minimog. [See the guide](/compatibility/themes/minimog/).
 - Motta
 - Mr. Tailor
 - Neighborhood
@@ -75,7 +75,7 @@ Some themes ship with a companion plugin, such as Astra Pro, GP Premium, or Bloc
 - Orchid Store
 - Page Builder Framework
 - PeakShops
-- Phlox
+- Phlox. [See the guide](/compatibility/themes/phlox/).
 - Phlox Pro
 - PopularFX. [See the guide](/compatibility/themes/popularfx/).
 - Porto. [See the guide](/compatibility/themes/porto/).
@@ -109,7 +109,7 @@ Some themes ship with a companion plugin, such as Astra Pro, GP Premium, or Bloc
 - Uncode
 - Understrap
 - Woodmart. Fluid Checkout turns off the theme's own checkout options, and you can turn them back on in WP Admin > Fluid Checkout > Settings. [See the guide](/compatibility/themes/woodmart/).
-- Woostify
+- Woostify. [See the guide](/compatibility/themes/woostify/).
 - XStore. [See the guide](/compatibility/themes/xstore/).
 - YITH Proteo
 - Zakra
