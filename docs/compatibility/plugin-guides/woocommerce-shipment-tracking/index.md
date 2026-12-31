@@ -108,6 +108,7 @@ No setting turns this compatibility code on or off. It loads automatically when 
 - Lite: Lite has no compatibility code for WooCommerce Shipment Tracking.
 - Tracking template: PRO uses its own copy of the tracking template. That copy works the same as the template in WooCommerce Shipment Tracking 2.5.2. Later changes to the tracking template in WooCommerce Shipment Tracking do not appear automatically in PRO's copy. After updating WooCommerce Shipment Tracking on a staging site, check the order page before updating your live site.
 - Plugin folder: the compatibility code loads only when the plugin folder keeps its original name, `woocommerce-shipment-tracking`.
+- Purple theme: in version 5.1.1, with the Purple theme, the PRO order details overview and the Shipment Tracking table can extend beyond their container on desktop, hiding the order total. Check the order page on a staging site before going live.
 
 ## Get started
 
