@@ -16,4 +16,4 @@ If you are unsure about how to add the code snippets to your website, check our 
 
 ### Filters
 
-- [`fc_pro_cart_section_hook_priority_free_gifts_for_woocommerce`](/pro/hooks/fc_pro_cart_section_hook_priority_free_gifts_for_woocommerce/) – Filters the hook priority for the free gifts section.
+- [`fc_pro_cart_section_hook_priority_free_gifts_for_woocommerce`](/pro/hooks/fc_pro_cart_section_hook_priority_free_gifts_for_woocommerce/): Filters the hook priority for the free gifts section.

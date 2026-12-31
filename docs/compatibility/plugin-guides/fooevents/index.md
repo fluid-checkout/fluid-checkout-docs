@@ -16,8 +16,8 @@ If you are unsure about how to add the code snippets to your website, check our 
 
 ### Actions
 
-- [`fc_pro_woocommerce_attendee_details_after_fields`](/pro/hooks/fc_pro_woocommerce_attendee_details_after_fields/) – This action hook fires after the WooCommerce attendee details fields are rendered.
+- [`fc_pro_woocommerce_attendee_details_after_fields`](/pro/hooks/fc_pro_woocommerce_attendee_details_after_fields/): This action hook fires after the WooCommerce attendee details fields are rendered.
 
 ### Filters
 
-- [`fc_pro_fooevents_attendee_details_position_args`](/pro/hooks/fc_pro_fooevents_attendee_details_position_args/) – Filters the position arguments for the attendee details substep.
+- [`fc_pro_fooevents_attendee_details_position_args`](/pro/hooks/fc_pro_fooevents_attendee_details_position_args/): Filters the position arguments for the attendee details substep.

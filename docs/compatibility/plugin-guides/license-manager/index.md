@@ -16,4 +16,4 @@ If you are unsure about how to add the code snippets to your website, check our 
 
 ### Filters
 
-- [`fc_pro_license_manager_for_woocommerce_order_details_section_hook_priority_order_subscriptions`](/pro/hooks/fc_pro_license_manager_for_woocommerce_order_details_section_hook_priority_order_subscriptions/) – Filters the hook priority for the license manager section in order details.
+- [`fc_pro_license_manager_for_woocommerce_order_details_section_hook_priority_order_subscriptions`](/pro/hooks/fc_pro_license_manager_for_woocommerce_order_details_section_hook_priority_order_subscriptions/): Filters the hook priority for the license manager section in order details.

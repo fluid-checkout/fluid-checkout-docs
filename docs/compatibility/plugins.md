@@ -14,7 +14,7 @@ The list below is every plugin with explicit compatibility code in Fluid Checkou
 
 Where a plugin needs a specific setting, the entry has a short note and a link to the guide.
 
-## Payment gateways (32) {/* #payment-gateways */}
+## Payment gateways (33) {/* #payment-gateways */}
 
 Payment plugins with explicit compatibility code.
 
@@ -22,15 +22,15 @@ Payment plugins with explicit compatibility code.
 - Dintero Checkout for WooCommerce
 - FunnelKit Stripe Payment Gateway. **Fluid Checkout PRO**
 - Integration Rede for WooCommerce
-- Klarna Payments for WooCommerce
+- Klarna Payments for WooCommerce. [See the guide](/compatibility/plugins/klarna-payments/).
 - Kustom Checkout for WooCommerce (formerly Klarna Checkout for WooCommerce). [See the guide](/compatibility/plugins/klarna-checkout/).
-- Mercado Pago payments for WooCommerce
+- Mercado Pago payments for WooCommerce. [See the guide](/compatibility/plugins/mercado-pago/).
 - Mollie Payments for WooCommerce
 - Nets Easy for WooCommerce. [See the guide](/compatibility/plugins/nets-easy/).
 - PagSeguro for WooCommerce
 - Payment Plugins Braintree for WooCommerce. **Fluid Checkout PRO**
-- Payment Plugins for PayPal WooCommerce
-- Payment Plugins for Stripe WooCommerce
+- Payment Plugins for PayPal WooCommerce. [See the guide](/compatibility/plugins/payment-plugins-paypal/).
+- Payment Plugins for Stripe WooCommerce. [See the guide](/compatibility/plugins/payment-plugins-stripe/).
 - PayPal Brasil para WooCommerce
 - PayPlus Payment Gateway. Partial support.
 - PaysonCheckout for WooCommerce. [See the guide](/compatibility/plugins/paysoncheckout/).
@@ -43,12 +43,13 @@ Payment plugins with explicit compatibility code.
 - Up2pay e-Transactions. **Fluid Checkout PRO**
 - WebToffee PayPal Express Checkout Payment Gateway for WooCommerce
 - WooCommerce Amazon Pay
-- WooCommerce Authorize.Net Gateway
+- WooCommerce Authorize.Net Gateway. [See the guide](/compatibility/plugins/woocommerce-gateway-authorize-net-cim/).
 - WooCommerce Bambora Gateway
 - WooCommerce CobrosYA.com
 - WooCommerce PayPal Checkout Gateway
 - WooCommerce PayPal Payments
 - WooCommerce Stripe Payment Gateway
+- WooCommerce Square. [See the guide](/compatibility/plugins/woocommerce-square/).
 - WooPayments
 
 ### Express checkout buttons
@@ -59,8 +60,8 @@ With Fluid Checkout PRO, express payment buttons such as Google Pay, Apple Pay, 
 - Kustom Checkout for WooCommerce (formerly Klarna Checkout for WooCommerce)
 - Nets Easy for WooCommerce
 - Payment Plugins Braintree for WooCommerce
-- Payment Plugins for PayPal WooCommerce
-- Payment Plugins for Stripe WooCommerce
+- Payment Plugins for PayPal WooCommerce. [See the guide](/compatibility/plugins/payment-plugins-paypal/).
+- Payment Plugins for Stripe WooCommerce. [See the guide](/compatibility/plugins/payment-plugins-stripe/).
 - PaysonCheckout for WooCommerce
 - Svea Checkout for WooCommerce
 - WebToffee PayPal Express Checkout Payment Gateway for WooCommerce
@@ -88,7 +89,7 @@ Shipping methods, pickup points, delivery dates, and labels.
 - ELEX EasyPost Shipping Plugin
 - Estimated Delivery Date Plugin For WooCommerce. **Fluid Checkout PRO**
 - Flat Rate Shipping Method for WooCommerce
-- Flexible Shipping
+- Flexible Shipping. [See the guide](/compatibility/plugins/flexible-shipping/).
 - Free Shipping Label. **Fluid Checkout PRO**
 - GLS Shipping for WooCommerce
 - Hungarian Pickup Points and Shipping Labels for WooCommerce
@@ -128,9 +129,9 @@ Address autocomplete, postcode checkers, and city or region lists.
 
 Plugins that add or edit checkout fields.
 
-- Brazilian Market on WooCommerce
+- Brazilian Market on WooCommerce. [See the guide](/compatibility/plugins/brazilian-market/).
 - Checkout Field Editor for WooCommerce by ThemeHigh (free and Pro). Its Address Autofill option is not supported. Use Google Address Autocomplete in Fluid Checkout PRO instead. [See the guide](/compatibility/plugins/checkout-field-editor/).
-- Flexible Checkout Fields (free and Pro)
+- Flexible Checkout Fields (free and Pro). [See the guide](/compatibility/plugins/flexible-checkout-fields/).
 - Woo Additional Terms (free and Pro)
 - YITH WooCommerce Checkout Manager
 
@@ -181,7 +182,7 @@ Invoices, packing slips, and similar documents.
 
 - Challan - PDF Invoice and Packing Slip by WebAppick (free and Pro). **Fluid Checkout PRO**
 - SuperFaktúra WooCommerce
-- WooCommerce PDF Invoices and Packing Slips
+- WooCommerce PDF Invoices and Packing Slips. [See the guide](/compatibility/plugins/woocommerce-pdf-invoices-packing-slips/).
 - WooCommerce Print Invoices/Packing Lists. **Fluid Checkout PRO**
 
 ## Tax and EU checkout (6) {/* #tax-and-eu-checkout */}
@@ -189,11 +190,11 @@ Invoices, packing slips, and similar documents.
 Tax, VAT, and country-specific checkout plugins.
 
 - EU/UK VAT for WooCommerce
-- German Market
+- German Market. [See the guide](/compatibility/plugins/german-market/).
 - Germanized for WooCommerce (free and Pro). [See the guide](/compatibility/plugins/germanized/).
 - WooCommerce EU Vat and B2B
 - Woocommerce GUS/Regon
-- WooCommerce Italian Add-on Plus
+- WooCommerce Italian Add-on Plus. [See the guide](/compatibility/plugins/woocommerce-italian-add-on/).
 
 ## Analytics and marketing (13) {/* #analytics-and-marketing */}
 
@@ -206,10 +207,10 @@ Email marketing, abandoned carts, and upsells.
 - CartBounty (free and Pro)
 - Creative Mail
 - FluentCRM Pro
-- Klaviyo
+- Klaviyo. [See the guide](/compatibility/plugins/klaviyo/).
 - Mailchimp for WooCommerce. The subscribe checkbox shows below the email field by default, and you can change this in the Fluid Checkout integration settings. [See the guide](/compatibility/plugins/mailchimp/).
 - MailerLite - WooCommerce integration
-- MailPoet
+- MailPoet. [See the guide](/compatibility/plugins/mailpoet/).
 - Omnisend for WooCommerce
 - Upsell Funnel Builder for WooCommerce
 
@@ -238,7 +239,7 @@ Captcha, firewalls, and checkout spam protection.
 - Koala Google reCAPTCHA for WooCommerce. **Fluid Checkout PRO**
 - VerifyPass
 - Wordfence Login Security
-- Wordfence Security
+- Wordfence Security. [See the guide](/compatibility/plugins/wordfence/).
 - WP Armour Extended - Honeypot Anti Spam
 
 ## Caching and performance (3) {/* #caching-and-performance */}
@@ -246,8 +247,8 @@ Captcha, firewalls, and checkout spam protection.
 Cache and performance plugins with explicit compatibility code.
 
 - Debloat
-- LiteSpeed Cache. **Fluid Checkout PRO**
-- SiteGround Speed Optimizer. **Fluid Checkout PRO**
+- LiteSpeed Cache. **Fluid Checkout PRO**. [See the guide](/compatibility/plugins/litespeed-cache/).
+- SiteGround Speed Optimizer. **Fluid Checkout PRO**. [See the guide](/compatibility/plugins/siteground-speed-optimizer/).
 
 ## Page builders (5) {/* #page-builders */}
 
@@ -279,7 +280,7 @@ Plugins that ship with a theme. The matching theme is on the themes page when it
 - TemplateMela Core
 - Woodmart Core
 
-## Other plugins (15) {/* #other-plugins */}
+## Other plugins (16) {/* #other-plugins */}
 
 Plugins that do not fit the groups above.
 
@@ -287,7 +288,7 @@ Plugins that do not fit the groups above.
 - FFL Checkout by TTG for WooCommerce
 - FooEvents for WooCommerce. [See the guide](/compatibility/plugins/fooevents/).
 - License Manager for WooCommerce. **Fluid Checkout PRO**. [See the guide](/compatibility/plugins/license-manager/).
-- Polylang
+- Polylang. [See the guide](/compatibility/plugins/polylang/).
 - Shop as Client for WooCommerce
 - SMS for WooCommerce. **Fluid Checkout PRO**. To use international phone numbers, turn off its phone number validation. [See the guide](/compatibility/plugins/sms-for-woocommerce/).
 - The Bluehost Plugin
@@ -297,6 +298,7 @@ Plugins that do not fit the groups above.
 - WooCommerce Fast Cart
 - WooCommerce Lottery Pick Number. **Fluid Checkout PRO**
 - WooCommerce Price Based on Country. **Fluid Checkout PRO**
+- Side Cart WooCommerce (by XootiX). **Fluid Checkout PRO**. [See the guide](/compatibility/plugins/side-cart-woocommerce/).
 - WooCommerce Side Cart Premium. **Fluid Checkout PRO**
 
 
@@ -307,6 +309,7 @@ These pages are not part of the compatible plugin list. They describe a conflict
 - [Perfmatters](/compatibility/plugins/perfmatters/)
 - [Plugin Organizer](/compatibility/plugins/plugin-organizer/)
 - [YITH WooCommerce Cart Messages Premium](/compatibility/plugins/yith-cart-messages/)
+- [WPML and WooCommerce Multilingual](/compatibility/plugins/wpml/)
 
 ## When your plugin is not listed
 

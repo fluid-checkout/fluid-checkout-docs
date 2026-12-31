@@ -23,13 +23,13 @@ We believe it used to work well in previous versions of their plugin, but that i
 
 There is an explanation of this issue on our documentation at:
 
-- [Troubleshooting – jQuery events or vanilla JavaScript events not working](https://fluidcheckout.com/docs/troubleshoot-js-events/)
+- [Troubleshooting: jQuery events or vanilla JavaScript events not working](https://fluidcheckout.com/docs/troubleshoot-js-events/)
 
-As an alternative, we recommend using our [Google Address Autocomplete add-on](https://fluidcheckout.com/fc-google-address-autocomplete/) as it is 100% compatible with Fluid Checkout and also with the Checkout Field Editor PRO by ThemeHigh.
+As an alternative, we recommend using our [Google Address Autocomplete add-on](https://fluidcheckout.com/docs/feature-google-address-autocomplete/) as it is 100% compatible with Fluid Checkout and also with the Checkout Field Editor PRO by ThemeHigh.
 
 ## Address Autofill with our Google Address Autocomplete add-on
 
-When using the plugin Checkout Field Editor PRO by ThemeHigh and our [Google Address Autocomplete add-on](https://fluidcheckout.com/fc-google-address-autocomplete/), some features of the Checkout Field Editor PRO plugin might be deactivated. Having both our Google Address Autocomplete add-on and the “Address Autofill” enabled at the same time might cause errors such as the Google Maps scripts being loaded more than once, or loading unnecessary scripts, thus impacting performance.
+When using the plugin Checkout Field Editor PRO by ThemeHigh and our [Google Address Autocomplete add-on](https://fluidcheckout.com/docs/feature-google-address-autocomplete/), some features of the Checkout Field Editor PRO plugin might be deactivated. Having both our Google Address Autocomplete add-on and the “Address Autofill” enabled at the same time might cause errors such as the Google Maps scripts being loaded more than once, or loading unnecessary scripts, thus impacting performance.
 
 Since the main function for our Google Address Autocomplete add-on is to add the address autofill using the address suggestions from the Google Maps and Places APIs, our add-on will automatically deactivate the option “Address Autofill” from the Checkout Field Editor PRO plugin.
 
@@ -48,11 +48,11 @@ If you are unsure about how to add the code snippets to your website, check our 
 
 ### Filters
 
-- [`fc_integration_woo_checkout_field_editor_pro_enable_edit_address_changes`](/lite/hooks/fc_integration_woo_checkout_field_editor_pro_enable_edit_address_changes/) – Controls whether to enable edit address changes for WooCommerce Checkout Field Editor Pro.
-- [`fc_thwcfe_clear_field_keys_skip_list`](/lite/hooks/fc_thwcfe_clear_field_keys_skip_list/) – Defines field keys to skip when clearing THWCFE fields.
-- [`fc_pro_thwcfe_custom_section_substep_position_args`](/pro/hooks/fc_pro_thwcfe_custom_section_substep_position_args/) – Filters the position arguments for custom section substeps.
-- [`fc_pro_thwcfe_substep_text_display_value_show_field_label`](/pro/hooks/fc_pro_thwcfe_substep_text_display_value_show_field_label/) – Filters whether to show field labels in substep text.
-- [`fc_pro_thwcfe_substep_text_display_value_{field_type}`](https://fluidcheckout.com/docs/fc_pro_thwcfe_substep_text_display_value_field_type/) – Filters the display value for specific field types.
-- [`fc_pro_thwcfe_substep_text_display_value_{field_key}`](/pro/hooks/fc_pro_thwcfe_substep_text_display_value_field_key/) – Filters the display value for specific field keys.
-- `fc_pro_thwcfe_substep_text_content_none_{section_name}` – Filters the text displayed when a custom section has no content.
-- [`fc_pro_thwcfe_{section_name}_substep_text`](https://fluidcheckout.com/docs/fc_pro_thwcfe_section_name_substep_text/) – Filters the complete substep text HTML for a specific custom section.
+- [`fc_integration_woo_checkout_field_editor_pro_enable_edit_address_changes`](/lite/hooks/fc_integration_woo_checkout_field_editor_pro_enable_edit_address_changes/): Controls whether to enable edit address changes for WooCommerce Checkout Field Editor Pro.
+- [`fc_thwcfe_clear_field_keys_skip_list`](/lite/hooks/fc_thwcfe_clear_field_keys_skip_list/): Defines field keys to skip when clearing THWCFE fields.
+- [`fc_pro_thwcfe_custom_section_substep_position_args`](/pro/hooks/fc_pro_thwcfe_custom_section_substep_position_args/): Filters the position arguments for custom section substeps.
+- [`fc_pro_thwcfe_substep_text_display_value_show_field_label`](/pro/hooks/fc_pro_thwcfe_substep_text_display_value_show_field_label/): Filters whether to show field labels in substep text.
+- [`fc_pro_thwcfe_substep_text_display_value_{field_type}`](/pro/hooks/fc_pro_thwcfe_substep_text_display_value_field_argstype/): Filters the display value for specific field types.
+- [`fc_pro_thwcfe_substep_text_display_value_{field_key}`](/pro/hooks/fc_pro_thwcfe_substep_text_display_value_field_key/): Filters the display value for specific field keys.
+- `fc_pro_thwcfe_substep_text_content_none_{section_name}`: Filters the text displayed when a custom section has no content.
+- `fc_pro_thwcfe_{section_name}_substep_text`: Filters the complete substep text HTML for a specific custom section.

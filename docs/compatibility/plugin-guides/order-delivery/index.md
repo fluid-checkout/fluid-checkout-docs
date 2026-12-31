@@ -48,6 +48,6 @@ If you are unsure about how to add the code snippets to your website, check our 
 
 ### Filters
 
-- `fc_pro_woocommerce_order_delivery_substep_title` – Filters the sub-step title for order delivery substep.
-- `fc_pro_woocommerce_order_delivery_position_args` – Filters the position arguments for the order delivery sub-step.
-- `fc_pro_woocommerce_order_delivery_priority` – Filters the priority for the order delivery integration.
+- `fc_pro_woocommerce_order_delivery_substep_title`: Filters the sub-step title for order delivery substep.
+- `fc_pro_woocommerce_order_delivery_position_args`: Filters the position arguments for the order delivery sub-step.
+- `fc_pro_woocommerce_order_delivery_priority`: Filters the priority for the order delivery integration.

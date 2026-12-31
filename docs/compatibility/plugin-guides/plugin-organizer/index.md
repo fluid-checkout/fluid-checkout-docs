@@ -15,7 +15,7 @@ When deactivating/disabling Fluid Checkout globally with the **Plugin Organizer*
 
 Even if you activate Fluid Checkout only on the checkout page or via the *Plugin Filters* feature of the Plugin Organizer, Fluid Checkout would still be disabled for WooCommerce AJAX calls because these requests use the homepage URL with query string parameters, and data is sent via HTTP POST method.
 
-**You can use*****Plugin Filters*****to enable Fluid Checkout for the specific WooCommerce AJAX calls**. However, the wildcard char `*` does not work in this context, so you’ll have to add each specific WooCommerce AJAX URL.
+**You can use <em>Plugin Filters</em> to enable Fluid Checkout for the specific WooCommerce AJAX calls**. However, the wildcard char `*` does not work in this context, so you’ll have to add each specific WooCommerce AJAX URL.
 
 Also, keep in mind Fluid Checkout affects the following pages and URL paths:
 
