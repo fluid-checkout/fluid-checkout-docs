@@ -163,6 +163,7 @@ Before going live: On a staging site, check the checkout, cart, thank you and or
 
 - Slideshow: in the distraction free checkout and cart, turning on "Additional header sections" shows the theme's fancy header, page title and cart progress, but not the theme's slideshow. Check the checkout and cart on a staging site before going live.
 - Floating navigation: the sticky progress bar and order summary follow the theme's navigation only with the Slide, Fade and Sticky floating navigation styles. Check the sticky elements on a staging site before going live.
+- Page sidebar: The7 adds a right sidebar to pages by default. With the theme header enabled, disable the page sidebar on the checkout page to use the full width.
 
 ## Get started
 

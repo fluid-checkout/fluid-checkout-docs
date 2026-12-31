@@ -131,6 +131,7 @@ Before going live: On a staging site, check the quantity fields on product pages
 ## Known issues
 
 - Quantity buttons: the removal of the theme's quantity buttons is not limited to the checkout page. Check the quantity fields on other pages of a staging site before going live.
+- PRO cart buttons: the PRO cart's "Proceed to checkout" and cross-sell "Select options" buttons appear as plain text links. Turning on Fluid Checkout's custom button design or colors may help. Check the cart page on a staging site before going live.
 
 ## Get started
 

@@ -120,6 +120,7 @@ In WP Admin > Fluid Checkout > Settings, under "Address book", the PRO setting "
 - Pay for order page: PRO does not change the country on the page where the customer pays for an existing order.
 - Checking the checkout: check the checkout as a guest and as a logged-in customer on a staging site before going live.
 - Plugin folder: the compatibility code loads only when the plugin folder keeps its original name, `woocommerce-product-price-based-on-countries`.
+- Cart after an address change: the cart can display the newly selected shipping address alongside the price for the previously selected country after the address is changed at checkout. Check the cart after changing the shipping country on a staging site before going live.
 
 ## Get started
 
