@@ -189,7 +189,7 @@ Invoices, packing slips, and similar documents.
 
 Tax, VAT, and country-specific checkout plugins.
 
-- EU/UK VAT for WooCommerce
+- EU/UK VAT for WooCommerce. [See the guide](/compatibility/plugins/eu-uk-vat/).
 - German Market. [See the guide](/compatibility/plugins/german-market/).
 - Germanized for WooCommerce (free and Pro). [See the guide](/compatibility/plugins/germanized/).
 - WooCommerce EU Vat and B2B
@@ -240,7 +240,7 @@ Captcha, firewalls, and checkout spam protection.
 - VerifyPass
 - Wordfence Login Security
 - Wordfence Security. [See the guide](/compatibility/plugins/wordfence/).
-- WP Armour Extended - Honeypot Anti Spam
+- WP Armour Extended - Honeypot Anti Spam. [See the guide](/compatibility/plugins/wp-armour-extended/).
 
 ## Caching and performance (3) {/* #caching-and-performance */}
 
@@ -296,7 +296,7 @@ Plugins that do not fit the groups above.
 - Uncanny Groups for LearnDash. **Fluid Checkout PRO**
 - WCFM - WooCommerce Multivendor Marketplace. [See the guide](/compatibility/plugins/wcfm/).
 - Wawp Country Code and Chat Widget for WooCommerce
-- WooCommerce Fast Cart
+- WooCommerce Fast Cart. [See the guide](/compatibility/plugins/fast-cart/).
 - WooCommerce Lottery Pick Number. **Fluid Checkout PRO**
 - WooCommerce Price Based on Country. **Fluid Checkout PRO**. [See the guide](/compatibility/plugins/price-based-on-country/).
 - Side Cart WooCommerce (by XootiX). **Fluid Checkout PRO**. [See the guide](/compatibility/plugins/side-cart-woocommerce/).
