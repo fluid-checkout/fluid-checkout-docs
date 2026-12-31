@@ -35,7 +35,7 @@ Some themes ship with a companion plugin, such as Astra Pro, GP Premium, or Bloc
 - Colibri WP. [See the guide](/compatibility/themes/colibri-wp/).
 - Divi. Use the classic checkout shortcode instead of the Divi Builder checkout widgets. [See the guide](/compatibility/themes/divi/).
 - Diza
-- Electro
+- Electro. [See the guide](/compatibility/themes/electro/).
 - Enfold. [See the guide](/compatibility/themes/enfold/).
 - Ettore (including Ettore Core)
 - Fennik
@@ -48,7 +48,7 @@ Some themes ship with a companion plugin, such as Astra Pro, GP Premium, or Bloc
 - Hello Elementor. [See the guide](/compatibility/themes/hello-elementor/).
 - Hestia. [See the guide](/compatibility/themes/hestia/).
 - Hub
-- Impreza
+- Impreza. [See the guide](/compatibility/themes/impreza/).
 - Iona
 - Ireca
 - Kadence (including Kadence Shop Kit). [See the guide](/compatibility/themes/kadence/).
@@ -98,7 +98,7 @@ Some themes ship with a companion plugin, such as Astra Pro, GP Premium, or Bloc
 - Talemy
 - The Gem. You can choose to show the theme's checkout progress bar. [See the guide](/compatibility/themes/thegem/).
 - The Hanger
-- The7
+- The7. [See the guide](/compatibility/themes/the7/).
 - Thrive Theme
 - Twenty Twenty-Five. [See the guide](/compatibility/themes/twentytwentyfive/).
 - Twenty Twenty-Four. [See the guide](/compatibility/themes/twentytwentyfour/).
@@ -106,13 +106,13 @@ Some themes ship with a companion plugin, such as Astra Pro, GP Premium, or Bloc
 - Twenty Twenty-Three
 - Twenty Twenty-Two
 - Umea
-- Uncode
+- Uncode. [See the guide](/compatibility/themes/uncode/).
 - Understrap
 - Woodmart. Fluid Checkout turns off the theme's own checkout options, and you can turn them back on in WP Admin > Fluid Checkout > Settings. [See the guide](/compatibility/themes/woodmart/).
 - Woostify. [See the guide](/compatibility/themes/woostify/).
 - XStore. [See the guide](/compatibility/themes/xstore/).
 - YITH Proteo
-- Zakra
+- Zakra. [See the guide](/compatibility/themes/zakra/).
 - ZK Nito. You can choose to show the field labels on the checkout page. [See the guide](/compatibility/themes/zk-nito/).
 - Zota
 
