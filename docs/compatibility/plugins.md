@@ -20,7 +20,7 @@ Payment plugins with explicit compatibility code.
 
 - Deposits and Partial Payments for WooCommerce - Pro. **Fluid Checkout PRO**
 - Dintero Checkout for WooCommerce
-- FunnelKit Stripe Payment Gateway. **Fluid Checkout PRO**
+- FunnelKit Stripe Payment Gateway. **Fluid Checkout PRO**. [See the guide](/compatibility/plugins/funnelkit-stripe/).
 - Integration Rede for WooCommerce
 - Klarna Payments for WooCommerce. [See the guide](/compatibility/plugins/klarna-payments/).
 - Kustom Checkout for WooCommerce (formerly Klarna Checkout for WooCommerce). [See the guide](/compatibility/plugins/klarna-checkout/).
@@ -42,7 +42,7 @@ Payment plugins with explicit compatibility code.
 - Tilopay
 - Up2pay e-Transactions. **Fluid Checkout PRO**
 - WebToffee PayPal Express Checkout Payment Gateway for WooCommerce
-- WooCommerce Amazon Pay
+- WooCommerce Amazon Pay. [See the guide](/compatibility/plugins/amazon-pay/).
 - WooCommerce Authorize.Net Gateway. [See the guide](/compatibility/plugins/woocommerce-gateway-authorize-net-cim/).
 - WooCommerce Bambora Gateway
 - WooCommerce CobrosYA.com
@@ -65,7 +65,7 @@ With Fluid Checkout PRO, express payment buttons such as Google Pay, Apple Pay, 
 - PaysonCheckout for WooCommerce
 - Svea Checkout for WooCommerce
 - WebToffee PayPal Express Checkout Payment Gateway for WooCommerce
-- WooCommerce Amazon Pay
+- WooCommerce Amazon Pay. [See the guide](/compatibility/plugins/amazon-pay/).
 - WooCommerce Stripe Payment Gateway
 - WooPayments
 
@@ -82,7 +82,7 @@ Shipping methods, pickup points, delivery dates, and labels.
 - BOX NOW Delivery Croatia
 - BRT Fermopoint
 - Calculadora de frete melhorada para lojas brasileiras. **Fluid Checkout PRO**
-- Colissimo shipping methods for WooCommerce
+- Colissimo shipping methods for WooCommerce. [See the guide](/compatibility/plugins/colissimo/).
 - CurieRO
 - Delivery and Pickup Date Time for WooCommerce by CodeRockz (free and Pro). **Fluid Checkout PRO**. [See the guide](/compatibility/plugins/coderockz-delivery-date-time/).
 - DPD Baltic Shipping
@@ -106,7 +106,7 @@ Shipping methods, pickup points, delivery dates, and labels.
 - WooCommerce Carrier Agents
 - WooCommerce Correios. [See the guide](/compatibility/plugins/correios/).
 - WooCommerce Delivery Slots by Iconic. [See the guide](/compatibility/plugins/iconic-delivery-slots/).
-- WooCommerce FedEx Shipping Pro
+- WooCommerce FedEx Shipping Pro. [See the guide](/compatibility/plugins/fedex-shipping-pro/).
 - WooCommerce Local Pickup Plus. **Fluid Checkout PRO**. [See the guide](/compatibility/plugins/local-pickup-plus/).
 - WooCommerce Shipit. **Fluid Checkout PRO**
 - WooCommerce Shipment Tracking. **Fluid Checkout PRO**. [See the guide](/compatibility/plugins/woocommerce-shipment-tracking/).
@@ -133,7 +133,7 @@ Plugins that add or edit checkout fields.
 - Checkout Field Editor for WooCommerce by ThemeHigh (free and Pro). Its Address Autofill option is not supported. Use Google Address Autocomplete in Fluid Checkout PRO instead. [See the guide](/compatibility/plugins/checkout-field-editor/).
 - Flexible Checkout Fields (free and Pro). [See the guide](/compatibility/plugins/flexible-checkout-fields/).
 - Woo Additional Terms (free and Pro)
-- YITH WooCommerce Checkout Manager
+- YITH WooCommerce Checkout Manager. [See the guide](/compatibility/plugins/yith-checkout-manager/).
 
 Not compatible, and not included in Checkout fields: Checkout Fields Manager for WooCommerce (WooCommerce Checkout Manager) by QuadLayers. Checkout Field Editor by ThemeHigh is the plugin we support instead. [See the QuadLayers guide](/compatibility/plugins/quadlayers-checkout-manager/).
 
@@ -204,7 +204,7 @@ Email marketing, abandoned carts, and upsells.
 - AutomateWoo - Birthdays Add-on
 - Brevo for WooCommerce (formerly Sendinblue). [See the guide](/compatibility/plugins/brevo/).
 - Cart Abandonment Recovery Pro for WooCommerce. [See the guide](/compatibility/plugins/cart-abandonment-recovery-pro/).
-- CartBounty (free and Pro)
+- CartBounty (free and Pro). [See the guide](/compatibility/plugins/cartbounty/).
 - Creative Mail
 - FluentCRM Pro. [See the guide](/compatibility/plugins/fluentcrm-pro/).
 - Klaviyo. [See the guide](/compatibility/plugins/klaviyo/).
@@ -229,7 +229,7 @@ Social login, phone login, and email verification.
 - Digits. Partial support. Some fixes are needed in Digits itself. [See the guide](/compatibility/plugins/digits/).
 - Nextend Social Login. Choose a Connect button option for the billing form in the Nextend settings. [See the guide](/compatibility/plugins/nextend-social-login/).
 - OTP Login/Signup Woocommerce Premium
-- WooCommerce Social Login
+- WooCommerce Social Login. [See the guide](/compatibility/plugins/social-login/).
 
 ## Security and anti-spam (6) {/* #security-and-anti-spam */}
 
@@ -280,7 +280,7 @@ Plugins that ship with a theme. The matching theme is on the themes page when it
 - TemplateMela Core
 - Woodmart Core
 
-## Other plugins (16) {/* #other-plugins */}
+## Other plugins (17) {/* #other-plugins */}
 
 Plugins that do not fit the groups above.
 
@@ -292,8 +292,9 @@ Plugins that do not fit the groups above.
 - Shop as Client for WooCommerce
 - SMS for WooCommerce. **Fluid Checkout PRO**. To use international phone numbers, turn off its phone number validation. [See the guide](/compatibility/plugins/sms-for-woocommerce/).
 - The Bluehost Plugin
-- TI WooCommerce Wishlist Premium
+- TI WooCommerce Wishlist Premium. [See the guide](/compatibility/plugins/ti-wishlist-premium/).
 - Uncanny Groups for LearnDash. **Fluid Checkout PRO**
+- WCFM - WooCommerce Multivendor Marketplace. [See the guide](/compatibility/plugins/wcfm/).
 - Wawp Country Code and Chat Widget for WooCommerce
 - WooCommerce Fast Cart
 - WooCommerce Lottery Pick Number. **Fluid Checkout PRO**
