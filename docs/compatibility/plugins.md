@@ -107,7 +107,7 @@ Shipping methods, pickup points, delivery dates, and labels.
 - WooCommerce Correios. [See the guide](/compatibility/plugins/correios/).
 - WooCommerce Delivery Slots by Iconic. [See the guide](/compatibility/plugins/iconic-delivery-slots/).
 - WooCommerce FedEx Shipping Pro
-- WooCommerce Local Pickup Plus. **Fluid Checkout PRO**
+- WooCommerce Local Pickup Plus. **Fluid Checkout PRO**. [See the guide](/compatibility/plugins/local-pickup-plus/).
 - WooCommerce Shipit. **Fluid Checkout PRO**
 - WooCommerce Shipment Tracking. **Fluid Checkout PRO**. [See the guide](/compatibility/plugins/woocommerce-shipment-tracking/).
 - Woocommerce UPS Israel Domestic Printing Plugin
@@ -165,14 +165,14 @@ Plugins that limit or step product quantities.
 Subscription plugins with explicit compatibility code.
 
 - SUMO Subscriptions
-- Woo All Products For Subscriptions. **Fluid Checkout PRO**
+- Woo All Products For Subscriptions. **Fluid Checkout PRO**. [See the guide](/compatibility/plugins/all-products-for-subscriptions/).
 - WooCommerce Subscriptions. [See the guide](/compatibility/plugins/woocommerce-subscriptions/).
 
 ## Product options (3) {/* #product-options */}
 
 Product add-ons and file uploads.
 
-- Extra Product Options and Add-Ons for WooCommerce
+- Extra Product Options and Add-Ons for WooCommerce. [See the guide](/compatibility/plugins/extra-product-options/).
 - WooCommerce Upload Files
 - YITH WooCommerce Uploads Premium
 
@@ -203,10 +203,10 @@ Email marketing, abandoned carts, and upsells.
 - ActiveCampaign for WooCommerce. **Fluid Checkout PRO**
 - AutomateWoo - Birthdays Add-on
 - Brevo for WooCommerce (formerly Sendinblue). [See the guide](/compatibility/plugins/brevo/).
-- Cart Abandonment Recovery Pro for WooCommerce
+- Cart Abandonment Recovery Pro for WooCommerce. [See the guide](/compatibility/plugins/cart-abandonment-recovery-pro/).
 - CartBounty (free and Pro)
 - Creative Mail
-- FluentCRM Pro
+- FluentCRM Pro. [See the guide](/compatibility/plugins/fluentcrm-pro/).
 - Klaviyo. [See the guide](/compatibility/plugins/klaviyo/).
 - Mailchimp for WooCommerce. The subscribe checkbox shows below the email field by default, and you can change this in the Fluid Checkout integration settings. [See the guide](/compatibility/plugins/mailchimp/).
 - MailerLite - WooCommerce integration. [See the guide](/compatibility/plugins/mailerlite/).
@@ -257,7 +257,7 @@ Page builders and checkout funnel plugins.
 - Breakdance. Add the header class to your Breakdance header so the checkout lines up below it. [See the guide](/compatibility/plugins/breakdance/).
 - CartFlows. Use the "Other" ready template with the checkout shortcode, and turn off the CartFlows layout, field, and design options. [See the guide](/compatibility/plugins/cartflows/).
 - Elementor Pro. Add the cart and checkout with the Shortcode widget. [See the guide](/compatibility/plugins/elementor/).
-- Oxygen Builder
+- Oxygen Builder. [See the guide](/compatibility/plugins/oxygen/).
 - The Plus Addons for Elementor Pro. **Fluid Checkout PRO**
 
 ## Theme companion plugins (15) {/* #theme-companion-plugins */}
