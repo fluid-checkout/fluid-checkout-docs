@@ -82,7 +82,7 @@ Some themes ship with a companion plugin, such as Astra Pro, GP Premium, or Bloc
 - Pressmart. You can choose to show the theme's checkout progress bar. [See the guide](/compatibility/themes/pressmart/).
 - Qi (including Qode Framework)
 - Razzi
-- Rehub
+- Rehub. [See the guide](/compatibility/themes/rehub/).
 - Riode
 - Sahel
 - Salient. [See the guide](/compatibility/themes/salient/).
