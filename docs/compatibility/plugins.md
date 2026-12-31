@@ -99,17 +99,17 @@ Shipping methods, pickup points, delivery dates, and labels.
 - Omniva shipping
 - Order Delivery Date Pro for WooCommerce. **Fluid Checkout PRO**. [See the guide](/compatibility/plugins/delivery-date-plugins/).
 - Order Delivery for WooCommerce (by Kestrel). **Fluid Checkout PRO**. You can show the delivery date as an inline calendar. [See the guide](/compatibility/plugins/order-delivery/).
-- Packlink PRO Shipping
+- Packlink PRO Shipping. [See the guide](/compatibility/plugins/packlink-pro-shipping/).
 - SEUR Oficial. [See the guide](/compatibility/plugins/seur/).
 - Shipping Packages for WooCommerce. **Fluid Checkout PRO**
 - Shipping Zones by Drawing (free and Premium). Not compatible with the local pickup feature of Fluid Checkout PRO. [See the guide](/compatibility/plugins/shipping-zones-by-drawing/).
 - WooCommerce Carrier Agents
-- WooCommerce Correios
+- WooCommerce Correios. [See the guide](/compatibility/plugins/correios/).
 - WooCommerce Delivery Slots by Iconic. [See the guide](/compatibility/plugins/iconic-delivery-slots/).
 - WooCommerce FedEx Shipping Pro
 - WooCommerce Local Pickup Plus. **Fluid Checkout PRO**
 - WooCommerce Shipit. **Fluid Checkout PRO**
-- WooCommerce Shipment Tracking. **Fluid Checkout PRO**
+- WooCommerce Shipment Tracking. **Fluid Checkout PRO**. [See the guide](/compatibility/plugins/woocommerce-shipment-tracking/).
 - Woocommerce UPS Israel Domestic Printing Plugin
 
 ## Address and location (8) {/* #address-and-location */}
@@ -218,7 +218,7 @@ Email marketing, abandoned carts, and upsells.
 
 Plugins that change the design of WooCommerce emails.
 
-- Email Template Customizer for WooCommerce
+- Email Template Customizer for WooCommerce. [See the guide](/compatibility/plugins/mailonix/).
 - WooCommerce Email Template Customizer Premium
 
 ## Login and accounts (5) {/* #login-and-accounts */}
@@ -297,7 +297,7 @@ Plugins that do not fit the groups above.
 - Wawp Country Code and Chat Widget for WooCommerce
 - WooCommerce Fast Cart
 - WooCommerce Lottery Pick Number. **Fluid Checkout PRO**
-- WooCommerce Price Based on Country. **Fluid Checkout PRO**
+- WooCommerce Price Based on Country. **Fluid Checkout PRO**. [See the guide](/compatibility/plugins/price-based-on-country/).
 - Side Cart WooCommerce (by XootiX). **Fluid Checkout PRO**. [See the guide](/compatibility/plugins/side-cart-woocommerce/).
 - WooCommerce Side Cart Premium. **Fluid Checkout PRO**
 

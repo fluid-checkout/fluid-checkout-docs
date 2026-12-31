@@ -148,6 +148,7 @@ The theme container and sticky header changes apply only when the checkout or ca
 - Checkout progress: the description of the "Checkout progress" setting mentions the cart and order received pages, but the theme's progress section shows only at checkout. Check the checkout, cart and order received pages on a staging site before going live.
 - Place order button: in version 5.1.1, the place order button does not use the checkout button colors chosen in the theme. Check the place order button on a staging site before going live.
 - Side cart: the PRO side cart is off by default. There is no dedicated side cart compatibility for this theme. If you turn it on, check it on a staging site before going live.
+- On desktop screens, the PRO cart page may appear compressed on the right side, with prices and buttons extending outside or overlapping their panels. Check the cart page on a staging site before going live.
 
 ## Get started
 
