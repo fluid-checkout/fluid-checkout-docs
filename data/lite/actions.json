@@ -2115,104 +2115,6 @@
         },
         {
             "name": "woocommerce_email_customer_address_section",
-            "file": "templates/fc/checkout-steps/emails/email-addresses.php",
-            "type": "action",
-            "doc": {
-                "description": "Fires after the core address fields in emails.",
-                "long_description": "",
-                "tags": [
-                    {
-                        "name": "since",
-                        "content": "8.6.0"
-                    },
-                    {
-                        "name": "param",
-                        "content": "Address type. Either 'billing' or 'shipping'.",
-                        "types": [
-                            "string"
-                        ],
-                        "variable": "$type"
-                    },
-                    {
-                        "name": "param",
-                        "content": "Order instance.",
-                        "types": [
-                            "\\WC_Order"
-                        ],
-                        "variable": "$order"
-                    },
-                    {
-                        "name": "param",
-                        "content": "If this email is being sent to the admin or not.",
-                        "types": [
-                            "bool"
-                        ],
-                        "variable": "$sent_to_admin"
-                    },
-                    {
-                        "name": "param",
-                        "content": "If this email is plain text or not.",
-                        "types": [
-                            "bool"
-                        ],
-                        "variable": "$plain_text"
-                    }
-                ],
-                "long_description_html": ""
-            },
-            "args": 4
-        },
-        {
-            "name": "woocommerce_email_customer_address_section",
-            "file": "templates/fc/checkout-steps/emails/email-addresses.php",
-            "type": "action",
-            "doc": {
-                "description": "Fires after the core address fields in emails.",
-                "long_description": "",
-                "tags": [
-                    {
-                        "name": "since",
-                        "content": "8.6.0"
-                    },
-                    {
-                        "name": "param",
-                        "content": "Address type. Either 'billing' or 'shipping'.",
-                        "types": [
-                            "string"
-                        ],
-                        "variable": "$type"
-                    },
-                    {
-                        "name": "param",
-                        "content": "Order instance.",
-                        "types": [
-                            "\\WC_Order"
-                        ],
-                        "variable": "$order"
-                    },
-                    {
-                        "name": "param",
-                        "content": "If this email is being sent to the admin or not.",
-                        "types": [
-                            "bool"
-                        ],
-                        "variable": "$sent_to_admin"
-                    },
-                    {
-                        "name": "param",
-                        "content": "If this email is plain text or not.",
-                        "types": [
-                            "bool"
-                        ],
-                        "variable": "$plain_text"
-                    }
-                ],
-                "long_description_html": ""
-            },
-            "args": 4
-        },
-        {
-            "name": "woocommerce_email_customer_address_section",
             "file": "templates/fc/checkout-steps/emails/plain/email-addresses.php",
             "type": "action",
             "doc": {
@@ -2263,6 +2165,104 @@
         {
             "name": "woocommerce_email_customer_address_section",
             "file": "templates/fc/checkout-steps/emails/plain/email-addresses.php",
+            "type": "action",
+            "doc": {
+                "description": "Fires after the core address fields in emails.",
+                "long_description": "",
+                "tags": [
+                    {
+                        "name": "since",
+                        "content": "8.6.0"
+                    },
+                    {
+                        "name": "param",
+                        "content": "Address type. Either 'billing' or 'shipping'.",
+                        "types": [
+                            "string"
+                        ],
+                        "variable": "$type"
+                    },
+                    {
+                        "name": "param",
+                        "content": "Order instance.",
+                        "types": [
+                            "\\WC_Order"
+                        ],
+                        "variable": "$order"
+                    },
+                    {
+                        "name": "param",
+                        "content": "If this email is being sent to the admin or not.",
+                        "types": [
+                            "bool"
+                        ],
+                        "variable": "$sent_to_admin"
+                    },
+                    {
+                        "name": "param",
+                        "content": "If this email is plain text or not.",
+                        "types": [
+                            "bool"
+                        ],
+                        "variable": "$plain_text"
+                    }
+                ],
+                "long_description_html": ""
+            },
+            "args": 4
+        },
+        {
+            "name": "woocommerce_email_customer_address_section",
+            "file": "templates/fc/checkout-steps/emails/email-addresses.php",
+            "type": "action",
+            "doc": {
+                "description": "Fires after the core address fields in emails.",
+                "long_description": "",
+                "tags": [
+                    {
+                        "name": "since",
+                        "content": "8.6.0"
+                    },
+                    {
+                        "name": "param",
+                        "content": "Address type. Either 'billing' or 'shipping'.",
+                        "types": [
+                            "string"
+                        ],
+                        "variable": "$type"
+                    },
+                    {
+                        "name": "param",
+                        "content": "Order instance.",
+                        "types": [
+                            "\\WC_Order"
+                        ],
+                        "variable": "$order"
+                    },
+                    {
+                        "name": "param",
+                        "content": "If this email is being sent to the admin or not.",
+                        "types": [
+                            "bool"
+                        ],
+                        "variable": "$sent_to_admin"
+                    },
+                    {
+                        "name": "param",
+                        "content": "If this email is plain text or not.",
+                        "types": [
+                            "bool"
+                        ],
+                        "variable": "$plain_text"
+                    }
+                ],
+                "long_description_html": ""
+            },
+            "args": 4
+        },
+        {
+            "name": "woocommerce_email_customer_address_section",
+            "file": "templates/fc/checkout-steps/emails/email-addresses.php",
             "type": "action",
             "doc": {
                 "description": "Fires after the core address fields in emails.",

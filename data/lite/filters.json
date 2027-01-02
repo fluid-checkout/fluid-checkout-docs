@@ -768,42 +768,6 @@
         {
             "name": "fc_' . $current_section . '_settings",
             "aliases": [
-                "fc__settings"
-            ],
-            "file": "inc/admin/admin-settings-dashboard.php",
-            "type": "filter",
-            "doc": {
-                "description": "Filters the settings for one Fluid Checkout admin section.",
-                "long_description": "The dynamic portion of the hook name, `$current_section`, refers to the settings section slug. The dashboard section slug is an empty string, so the hook name is `fc__settings`. Possible hook names include:\n - `fc__settings`",
-                "tags": [
-                    {
-                        "name": "since",
-                        "content": "1.3.1"
-                    },
-                    {
-                        "name": "param",
-                        "content": "Settings to output.",
-                        "types": [
-                            "array"
-                        ],
-                        "variable": "$settings"
-                    },
-                    {
-                        "name": "param",
-                        "content": "Current settings section slug. An empty string is the dashboard section.",
-                        "types": [
-                            "string"
-                        ],
-                        "variable": "$current_section"
-                    }
-                ],
-                "long_description_html": "<p>The dynamic portion of the hook name, <code>$current_section</code>, refers to the settings section slug. The dashboard section slug is an empty string, so the hook name is <code>fc__settings</code>. Possible hook names include:</p> <ul> <li><code>fc__settings</code></li> </ul>"
-            },
-            "args": 2
-        },
-        {
-            "name": "fc_' . $current_section . '_settings",
-            "aliases": [
                 "fc_integrations_settings"
             ],
             "file": "inc/admin/admin-settings-integrations.php",
@@ -898,6 +862,42 @@
                     }
                 ],
                 "long_description_html": "<p>The dynamic portion of the hook name, <code>$current_section</code>, refers to the settings section slug. Possible hook names include:</p> <ul> <li><code>fc_license_keys_settings</code></li> </ul>"
+            },
+            "args": 2
+        },
+        {
+            "name": "fc_' . $current_section . '_settings",
+            "aliases": [
+                "fc__settings"
+            ],
+            "file": "inc/admin/admin-settings-dashboard.php",
+            "type": "filter",
+            "doc": {
+                "description": "Filters the settings for one Fluid Checkout admin section.",
+                "long_description": "The dynamic portion of the hook name, `$current_section`, refers to the settings section slug. The dashboard section slug is an empty string, so the hook name is `fc__settings`. Possible hook names include:\n - `fc__settings`",
+                "tags": [
+                    {
+                        "name": "since",
+                        "content": "1.3.1"
+                    },
+                    {
+                        "name": "param",
+                        "content": "Settings to output.",
+                        "types": [
+                            "array"
+                        ],
+                        "variable": "$settings"
+                    },
+                    {
+                        "name": "param",
+                        "content": "Current settings section slug. An empty string is the dashboard section.",
+                        "types": [
+                            "string"
+                        ],
+                        "variable": "$current_section"
+                    }
+                ],
+                "long_description_html": "<p>The dynamic portion of the hook name, <code>$current_section</code>, refers to the settings section slug. The dashboard section slug is an empty string, so the hook name is <code>fc__settings</code>. Possible hook names include:</p> <ul> <li><code>fc__settings</code></li> </ul>"
             },
             "args": 2
         },
@@ -1523,31 +1523,6 @@
         },
         {
             "name": "fc_admin_settings",
-            "file": "inc/admin/admin-settings-page.php",
-            "type": "filter",
-            "doc": {
-                "description": "Filters the settings fields for one tab of the Fluid Checkout settings page.",
-                "long_description": "",
-                "tags": [
-                    {
-                        "name": "since",
-                        "content": "5.0.0"
-                    },
-                    {
-                        "name": "param",
-                        "content": "Settings section slug. An empty string is the dashboard section.",
-                        "types": [
-                            "string"
-                        ],
-                        "variable": "$section"
-                    }
-                ],
-                "long_description_html": ""
-            },
-            "args": 2
-        },
-        {
-            "name": "fc_admin_settings",
             "file": "inc/admin/admin-tab-fluid-checkout.php",
             "type": "filter",
             "doc": {
@@ -1565,6 +1540,31 @@
                             "string"
                         ],
                         "variable": "$current_section"
+                    }
+                ],
+                "long_description_html": ""
+            },
+            "args": 2
+        },
+        {
+            "name": "fc_admin_settings",
+            "file": "inc/admin/admin-settings-page.php",
+            "type": "filter",
+            "doc": {
+                "description": "Filters the settings fields for one tab of the Fluid Checkout settings page.",
+                "long_description": "",
+                "tags": [
+                    {
+                        "name": "since",
+                        "content": "5.0.0"
+                    },
+                    {
+                        "name": "param",
+                        "content": "Settings section slug. An empty string is the dashboard section.",
+                        "types": [
+                            "string"
+                        ],
+                        "variable": "$section"
                     }
                 ],
                 "long_description_html": ""
@@ -2424,7 +2424,7 @@
         },
         {
             "name": "fc_checkout_coupons_script_settings",
-            "file": "inc/enqueue.php",
+            "file": "inc/checkout-coupon-codes.php",
             "type": "filter",
             "doc": {
                 "description": "Filters the coupon code settings passed to the frontend script.",
@@ -2449,7 +2449,7 @@
         },
         {
             "name": "fc_checkout_coupons_script_settings",
-            "file": "inc/checkout-coupon-codes.php",
+            "file": "inc/enqueue.php",
             "type": "filter",
             "doc": {
                 "description": "Filters the coupon code settings passed to the frontend script.",
@@ -3048,57 +3048,57 @@
         },
         {
             "name": "fc_checkout_maybe_disable_place_order_button",
-            "file": "inc/checkout-steps.php",
-            "type": "filter",
-            "doc": {
-                "description": "Filters whether the place order button is disabled until the last checkout step.",
-                "long_description": "",
-                "tags": [
-                    {
-                        "name": "since",
-                        "content": "1.6.1"
-                    },
-                    {
-                        "name": "param",
-                        "content": "Value to filter. Default <code>yes</code>.",
-                        "types": [
-                            "string"
-                        ],
-                        "variable": "$value"
-                    }
-                ],
-                "long_description_html": ""
-            },
-            "args": 1
-        },
-        {
-            "name": "fc_checkout_maybe_disable_place_order_button",
-            "file": "inc/checkout-steps.php",
-            "type": "filter",
-            "doc": {
-                "description": "Filters whether the place order button is disabled until the last checkout step.",
-                "long_description": "",
-                "tags": [
-                    {
-                        "name": "since",
-                        "content": "1.6.1"
-                    },
-                    {
-                        "name": "param",
-                        "content": "Value to filter. Default <code>yes</code>.",
-                        "types": [
-                            "string"
-                        ],
-                        "variable": "$value"
-                    }
-                ],
-                "long_description_html": ""
-            },
-            "args": 1
-        },
-        {
-            "name": "fc_checkout_maybe_disable_place_order_button",
             "file": "inc/compat/plugins/compat-plugin-woocommerce-paypal-payments.php",
+            "type": "filter",
+            "doc": {
+                "description": "Filters whether the place order button is disabled until the last checkout step.",
+                "long_description": "",
+                "tags": [
+                    {
+                        "name": "since",
+                        "content": "1.6.1"
+                    },
+                    {
+                        "name": "param",
+                        "content": "Value to filter. Default <code>yes</code>.",
+                        "types": [
+                            "string"
+                        ],
+                        "variable": "$value"
+                    }
+                ],
+                "long_description_html": ""
+            },
+            "args": 1
+        },
+        {
+            "name": "fc_checkout_maybe_disable_place_order_button",
+            "file": "inc/checkout-steps.php",
+            "type": "filter",
+            "doc": {
+                "description": "Filters whether the place order button is disabled until the last checkout step.",
+                "long_description": "",
+                "tags": [
+                    {
+                        "name": "since",
+                        "content": "1.6.1"
+                    },
+                    {
+                        "name": "param",
+                        "content": "Value to filter. Default <code>yes</code>.",
+                        "types": [
+                            "string"
+                        ],
+                        "variable": "$value"
+                    }
+                ],
+                "long_description_html": ""
+            },
+            "args": 1
+        },
+        {
+            "name": "fc_checkout_maybe_disable_place_order_button",
+            "file": "inc/checkout-steps.php",
             "type": "filter",
             "doc": {
                 "description": "Filters whether the place order button is disabled until the last checkout step.",
@@ -3780,7 +3780,7 @@
         },
         {
             "name": "fc_compat_klarna_checkout_skip_undo_hooks_classes",
-            "file": "inc/compat/plugins/compat-plugin-svea-checkout-for-woocommerce.php",
+            "file": "inc/compat/plugins/compat-plugin-klarna-checkout-for-woocommerce.php",
             "type": "filter",
             "doc": {
                 "description": "Filters the classes whose checkout hooks are not restored when leaving Klarna Checkout or Svea Checkout.",
@@ -3805,7 +3805,7 @@
         },
         {
             "name": "fc_compat_klarna_checkout_skip_undo_hooks_classes",
-            "file": "inc/compat/plugins/compat-plugin-klarna-checkout-for-woocommerce.php",
+            "file": "inc/compat/plugins/compat-plugin-svea-checkout-for-woocommerce.php",
             "type": "filter",
             "doc": {
                 "description": "Filters the classes whose checkout hooks are not restored when leaving Klarna Checkout or Svea Checkout.",
@@ -3830,7 +3830,7 @@
         },
         {
             "name": "fc_compat_klarna_checkout_skip_undo_hooks_early_classes",
-            "file": "inc/compat/plugins/compat-plugin-svea-checkout-for-woocommerce.php",
+            "file": "inc/compat/plugins/compat-plugin-klarna-checkout-for-woocommerce.php",
             "type": "filter",
             "doc": {
                 "description": "Filters the classes whose checkout hooks are not restored early when leaving Klarna Checkout or Svea Checkout.",
@@ -3855,7 +3855,7 @@
         },
         {
             "name": "fc_compat_klarna_checkout_skip_undo_hooks_early_classes",
-            "file": "inc/compat/plugins/compat-plugin-klarna-checkout-for-woocommerce.php",
+            "file": "inc/compat/plugins/compat-plugin-svea-checkout-for-woocommerce.php",
             "type": "filter",
             "doc": {
                 "description": "Filters the classes whose checkout hooks are not restored early when leaving Klarna Checkout or Svea Checkout.",
@@ -5162,7 +5162,7 @@
         },
         {
             "name": "fc_fix_zoom_in_form_fields_mobile_devices",
-            "file": "inc/checkout-steps.php",
+            "file": "inc/account-edit-address.php",
             "type": "filter",
             "doc": {
                 "description": "Filters whether form fields use a 16px font size to prevent mobile browsers from zooming in.",
@@ -5187,7 +5187,7 @@
         },
         {
             "name": "fc_fix_zoom_in_form_fields_mobile_devices",
-            "file": "inc/account-edit-address.php",
+            "file": "inc/checkout-steps.php",
             "type": "filter",
             "doc": {
                 "description": "Filters whether form fields use a 16px font size to prevent mobile browsers from zooming in.",
@@ -6847,252 +6847,56 @@
         },
         {
             "name": "fc_override_template_with_theme_file",
-            "file": "inc/checkout-page-template.php",
-            "type": "filter",
-            "doc": {
-                "description": "Filters whether a theme template file may replace a plugin template.",
-                "long_description": "",
-                "tags": [
-                    {
-                        "name": "since",
-                        "content": "1.2.0"
-                    },
-                    {
-                        "name": "param",
-                        "content": "Value to filter. Default false.",
-                        "types": [
-                            "bool"
-                        ],
-                        "variable": "$value"
-                    },
-                    {
-                        "name": "param",
-                        "content": "Located template path.",
-                        "types": [
-                            "string"
-                        ],
-                        "variable": "$template"
-                    },
-                    {
-                        "name": "param",
-                        "content": "Template name.",
-                        "types": [
-                            "string"
-                        ],
-                        "variable": "$template_name"
-                    },
-                    {
-                        "name": "param",
-                        "content": "Template path.",
-                        "types": [
-                            "string"
-                        ],
-                        "variable": "$template_path"
-                    }
-                ],
-                "long_description_html": ""
-            },
-            "args": 4
-        },
-        {
-            "name": "fc_override_template_with_theme_file",
-            "file": "inc/checkout-steps.php",
-            "type": "filter",
-            "doc": {
-                "description": "Filters whether a theme template file may replace a plugin template.",
-                "long_description": "",
-                "tags": [
-                    {
-                        "name": "since",
-                        "content": "1.2.0"
-                    },
-                    {
-                        "name": "param",
-                        "content": "Value to filter. Default false.",
-                        "types": [
-                            "bool"
-                        ],
-                        "variable": "$value"
-                    },
-                    {
-                        "name": "param",
-                        "content": "Located template path.",
-                        "types": [
-                            "string"
-                        ],
-                        "variable": "$template"
-                    },
-                    {
-                        "name": "param",
-                        "content": "Template name.",
-                        "types": [
-                            "string"
-                        ],
-                        "variable": "$template_name"
-                    },
-                    {
-                        "name": "param",
-                        "content": "Template path.",
-                        "types": [
-                            "string"
-                        ],
-                        "variable": "$template_path"
-                    }
-                ],
-                "long_description_html": ""
-            },
-            "args": 4
-        },
-        {
-            "name": "fc_override_template_with_theme_file",
-            "file": "inc/compat/plugins/compat-plugin-lp-express-shipping-method-for-woocommerce.php",
-            "type": "filter",
-            "doc": {
-                "description": "Filters whether a theme template file may replace a plugin template.",
-                "long_description": "",
-                "tags": [
-                    {
-                        "name": "since",
-                        "content": "1.2.0"
-                    },
-                    {
-                        "name": "param",
-                        "content": "Value to filter. Default false.",
-                        "types": [
-                            "bool"
-                        ],
-                        "variable": "$value"
-                    },
-                    {
-                        "name": "param",
-                        "content": "Located template path.",
-                        "types": [
-                            "string"
-                        ],
-                        "variable": "$template"
-                    },
-                    {
-                        "name": "param",
-                        "content": "Template name.",
-                        "types": [
-                            "string"
-                        ],
-                        "variable": "$template_name"
-                    },
-                    {
-                        "name": "param",
-                        "content": "Template path.",
-                        "types": [
-                            "string"
-                        ],
-                        "variable": "$template_path"
-                    }
-                ],
-                "long_description_html": ""
-            },
-            "args": 4
-        },
-        {
-            "name": "fc_override_template_with_theme_file",
-            "file": "inc/compat/plugins/compat-plugin-woo-ups-pickup.php",
-            "type": "filter",
-            "doc": {
-                "description": "Filters whether a theme template file may replace a plugin template.",
-                "long_description": "",
-                "tags": [
-                    {
-                        "name": "since",
-                        "content": "1.2.0"
-                    },
-                    {
-                        "name": "param",
-                        "content": "Value to filter. Default false.",
-                        "types": [
-                            "bool"
-                        ],
-                        "variable": "$value"
-                    },
-                    {
-                        "name": "param",
-                        "content": "Located template path.",
-                        "types": [
-                            "string"
-                        ],
-                        "variable": "$template"
-                    },
-                    {
-                        "name": "param",
-                        "content": "Template name.",
-                        "types": [
-                            "string"
-                        ],
-                        "variable": "$template_name"
-                    },
-                    {
-                        "name": "param",
-                        "content": "Template path.",
-                        "types": [
-                            "string"
-                        ],
-                        "variable": "$template_path"
-                    }
-                ],
-                "long_description_html": ""
-            },
-            "args": 4
-        },
-        {
-            "name": "fc_override_template_with_theme_file",
-            "file": "inc/compat/plugins/compat-plugin-woocommerce-subscriptions.php",
-            "type": "filter",
-            "doc": {
-                "description": "Filters whether a theme template file may replace a plugin template.",
-                "long_description": "",
-                "tags": [
-                    {
-                        "name": "since",
-                        "content": "1.2.0"
-                    },
-                    {
-                        "name": "param",
-                        "content": "Value to filter. Default false.",
-                        "types": [
-                            "bool"
-                        ],
-                        "variable": "$value"
-                    },
-                    {
-                        "name": "param",
-                        "content": "Located template path.",
-                        "types": [
-                            "string"
-                        ],
-                        "variable": "$template"
-                    },
-                    {
-                        "name": "param",
-                        "content": "Template name.",
-                        "types": [
-                            "string"
-                        ],
-                        "variable": "$template_name"
-                    },
-                    {
-                        "name": "param",
-                        "content": "Template path.",
-                        "types": [
-                            "string"
-                        ],
-                        "variable": "$template_path"
-                    }
-                ],
-                "long_description_html": ""
-            },
-            "args": 4
-        },
-        {
-            "name": "fc_override_template_with_theme_file",
             "file": "inc/compat/plugins/compat-plugin-curiero-plugin.php",
+            "type": "filter",
+            "doc": {
+                "description": "Filters whether a theme template file may replace a plugin template.",
+                "long_description": "",
+                "tags": [
+                    {
+                        "name": "since",
+                        "content": "1.2.0"
+                    },
+                    {
+                        "name": "param",
+                        "content": "Value to filter. Default false.",
+                        "types": [
+                            "bool"
+                        ],
+                        "variable": "$value"
+                    },
+                    {
+                        "name": "param",
+                        "content": "Located template path.",
+                        "types": [
+                            "string"
+                        ],
+                        "variable": "$template"
+                    },
+                    {
+                        "name": "param",
+                        "content": "Template name.",
+                        "types": [
+                            "string"
+                        ],
+                        "variable": "$template_name"
+                    },
+                    {
+                        "name": "param",
+                        "content": "Template path.",
+                        "types": [
+                            "string"
+                        ],
+                        "variable": "$template_path"
+                    }
+                ],
+                "long_description_html": ""
+            },
+            "args": 4
+        },
+        {
+            "name": "fc_override_template_with_theme_file",
+            "file": "inc/compat/plugins/compat-plugin-woocommerce-germanized.php",
             "type": "filter",
             "doc": {
                 "description": "Filters whether a theme template file may replace a plugin template.",
@@ -7190,7 +6994,105 @@
         },
         {
             "name": "fc_override_template_with_theme_file",
-            "file": "inc/compat/plugins/compat-plugin-woocommerce-germanized.php",
+            "file": "inc/compat/plugins/compat-plugin-lp-express-shipping-method-for-woocommerce.php",
+            "type": "filter",
+            "doc": {
+                "description": "Filters whether a theme template file may replace a plugin template.",
+                "long_description": "",
+                "tags": [
+                    {
+                        "name": "since",
+                        "content": "1.2.0"
+                    },
+                    {
+                        "name": "param",
+                        "content": "Value to filter. Default false.",
+                        "types": [
+                            "bool"
+                        ],
+                        "variable": "$value"
+                    },
+                    {
+                        "name": "param",
+                        "content": "Located template path.",
+                        "types": [
+                            "string"
+                        ],
+                        "variable": "$template"
+                    },
+                    {
+                        "name": "param",
+                        "content": "Template name.",
+                        "types": [
+                            "string"
+                        ],
+                        "variable": "$template_name"
+                    },
+                    {
+                        "name": "param",
+                        "content": "Template path.",
+                        "types": [
+                            "string"
+                        ],
+                        "variable": "$template_path"
+                    }
+                ],
+                "long_description_html": ""
+            },
+            "args": 4
+        },
+        {
+            "name": "fc_override_template_with_theme_file",
+            "file": "inc/compat/plugins/compat-plugin-woocommerce-subscriptions.php",
+            "type": "filter",
+            "doc": {
+                "description": "Filters whether a theme template file may replace a plugin template.",
+                "long_description": "",
+                "tags": [
+                    {
+                        "name": "since",
+                        "content": "1.2.0"
+                    },
+                    {
+                        "name": "param",
+                        "content": "Value to filter. Default false.",
+                        "types": [
+                            "bool"
+                        ],
+                        "variable": "$value"
+                    },
+                    {
+                        "name": "param",
+                        "content": "Located template path.",
+                        "types": [
+                            "string"
+                        ],
+                        "variable": "$template"
+                    },
+                    {
+                        "name": "param",
+                        "content": "Template name.",
+                        "types": [
+                            "string"
+                        ],
+                        "variable": "$template_name"
+                    },
+                    {
+                        "name": "param",
+                        "content": "Template path.",
+                        "types": [
+                            "string"
+                        ],
+                        "variable": "$template_path"
+                    }
+                ],
+                "long_description_html": ""
+            },
+            "args": 4
+        },
+        {
+            "name": "fc_override_template_with_theme_file",
+            "file": "inc/compat/plugins/compat-plugin-woo-ups-pickup.php",
             "type": "filter",
             "doc": {
                 "description": "Filters whether a theme template file may replace a plugin template.",
@@ -7336,6 +7238,104 @@
             "args": 4
         },
         {
+            "name": "fc_override_template_with_theme_file",
+            "file": "inc/checkout-steps.php",
+            "type": "filter",
+            "doc": {
+                "description": "Filters whether a theme template file may replace a plugin template.",
+                "long_description": "",
+                "tags": [
+                    {
+                        "name": "since",
+                        "content": "1.2.0"
+                    },
+                    {
+                        "name": "param",
+                        "content": "Value to filter. Default false.",
+                        "types": [
+                            "bool"
+                        ],
+                        "variable": "$value"
+                    },
+                    {
+                        "name": "param",
+                        "content": "Located template path.",
+                        "types": [
+                            "string"
+                        ],
+                        "variable": "$template"
+                    },
+                    {
+                        "name": "param",
+                        "content": "Template name.",
+                        "types": [
+                            "string"
+                        ],
+                        "variable": "$template_name"
+                    },
+                    {
+                        "name": "param",
+                        "content": "Template path.",
+                        "types": [
+                            "string"
+                        ],
+                        "variable": "$template_path"
+                    }
+                ],
+                "long_description_html": ""
+            },
+            "args": 4
+        },
+        {
+            "name": "fc_override_template_with_theme_file",
+            "file": "inc/checkout-page-template.php",
+            "type": "filter",
+            "doc": {
+                "description": "Filters whether a theme template file may replace a plugin template.",
+                "long_description": "",
+                "tags": [
+                    {
+                        "name": "since",
+                        "content": "1.2.0"
+                    },
+                    {
+                        "name": "param",
+                        "content": "Value to filter. Default false.",
+                        "types": [
+                            "bool"
+                        ],
+                        "variable": "$value"
+                    },
+                    {
+                        "name": "param",
+                        "content": "Located template path.",
+                        "types": [
+                            "string"
+                        ],
+                        "variable": "$template"
+                    },
+                    {
+                        "name": "param",
+                        "content": "Template name.",
+                        "types": [
+                            "string"
+                        ],
+                        "variable": "$template_name"
+                    },
+                    {
+                        "name": "param",
+                        "content": "Template path.",
+                        "types": [
+                            "string"
+                        ],
+                        "variable": "$template_path"
+                    }
+                ],
+                "long_description_html": ""
+            },
+            "args": 4
+        },
+        {
             "name": "fc_parsed_posted_data_reset_field_keys",
             "file": "inc/checkout-steps.php",
             "type": "filter",
@@ -7395,7 +7395,7 @@
         },
         {
             "name": "fc_place_order_button_classes",
-            "file": "inc/checkout-steps.php",
+            "file": "inc/compat/plugins/compat-plugin-woocommerce-paypal-payments.php",
             "type": "filter",
             "doc": {
                 "description": "Filters the CSS classes for the place order button.",
@@ -7420,7 +7420,7 @@
         },
         {
             "name": "fc_place_order_button_classes",
-            "file": "inc/compat/plugins/compat-plugin-woocommerce-paypal-payments.php",
+            "file": "inc/checkout-steps.php",
             "type": "filter",
             "doc": {
                 "description": "Filters the CSS classes for the place order button.",
@@ -7586,7 +7586,7 @@
         },
         {
             "name": "fc_pro_order_details_customer_billing_address_formatted",
-            "file": "templates/fc/checkout-steps/emails/email-addresses.php",
+            "file": "templates/fc/checkout-steps/emails/plain/email-addresses.php",
             "type": "filter",
             "doc": {
                 "description": "Filters the formatted billing address shown in order details.",
@@ -7619,7 +7619,7 @@
         },
         {
             "name": "fc_pro_order_details_customer_billing_address_formatted",
-            "file": "templates/fc/checkout-steps/emails/plain/email-addresses.php",
+            "file": "templates/fc/checkout-steps/emails/email-addresses.php",
             "type": "filter",
             "doc": {
                 "description": "Filters the formatted billing address shown in order details.",
@@ -7652,7 +7652,7 @@
         },
         {
             "name": "fc_pro_order_details_customer_billing_address_label",
-            "file": "templates/fc/checkout-steps/emails/email-addresses.php",
+            "file": "templates/fc/checkout-steps/emails/plain/email-addresses.php",
             "type": "filter",
             "doc": {
                 "description": "Filters the billing address label shown in order details.",
@@ -7685,7 +7685,7 @@
         },
         {
             "name": "fc_pro_order_details_customer_billing_address_label",
-            "file": "templates/fc/checkout-steps/emails/plain/email-addresses.php",
+            "file": "templates/fc/checkout-steps/emails/email-addresses.php",
             "type": "filter",
             "doc": {
                 "description": "Filters the billing address label shown in order details.",
@@ -7718,7 +7718,7 @@
         },
         {
             "name": "fc_pro_order_details_customer_information_show_shipping",
-            "file": "templates/fc/checkout-steps/emails/email-addresses.php",
+            "file": "templates/fc/checkout-steps/emails/plain/email-addresses.php",
             "type": "filter",
             "doc": {
                 "description": "Filters whether the shipping address column is shown in order details.",
@@ -7751,7 +7751,7 @@
         },
         {
             "name": "fc_pro_order_details_customer_information_show_shipping",
-            "file": "templates/fc/checkout-steps/emails/plain/email-addresses.php",
+            "file": "templates/fc/checkout-steps/emails/email-addresses.php",
             "type": "filter",
             "doc": {
                 "description": "Filters whether the shipping address column is shown in order details.",
@@ -7784,7 +7784,7 @@
         },
         {
             "name": "fc_pro_order_details_customer_shipping_address_formatted",
-            "file": "templates/fc/checkout-steps/emails/email-addresses.php",
+            "file": "templates/fc/checkout-steps/emails/plain/email-addresses.php",
             "type": "filter",
             "doc": {
                 "description": "Filters the formatted shipping address shown in order details.",
@@ -7817,7 +7817,7 @@
         },
         {
             "name": "fc_pro_order_details_customer_shipping_address_formatted",
-            "file": "templates/fc/checkout-steps/emails/plain/email-addresses.php",
+            "file": "templates/fc/checkout-steps/emails/email-addresses.php",
             "type": "filter",
             "doc": {
                 "description": "Filters the formatted shipping address shown in order details.",
@@ -7850,7 +7850,7 @@
         },
         {
             "name": "fc_pro_order_details_customer_shipping_address_label",
-            "file": "templates/fc/checkout-steps/emails/email-addresses.php",
+            "file": "templates/fc/checkout-steps/emails/plain/email-addresses.php",
             "type": "filter",
             "doc": {
                 "description": "Filters the shipping address label shown in order details.",
@@ -7883,7 +7883,7 @@
         },
         {
             "name": "fc_pro_order_details_customer_shipping_address_label",
-            "file": "templates/fc/checkout-steps/emails/plain/email-addresses.php",
+            "file": "templates/fc/checkout-steps/emails/email-addresses.php",
             "type": "filter",
             "doc": {
                 "description": "Filters the shipping address label shown in order details.",
@@ -8436,7 +8436,7 @@
         },
         {
             "name": "fc_shipping_method_description_html_element",
-            "file": "inc/checkout-steps.php",
+            "file": "inc/compat/plugins/compat-plugin-flexible-shipping.php",
             "type": "filter",
             "doc": {
                 "description": "Filters the shipping method description HTML element.",
@@ -8461,7 +8461,7 @@
         },
         {
             "name": "fc_shipping_method_description_html_element",
-            "file": "inc/compat/plugins/compat-plugin-flexible-shipping.php",
+            "file": "inc/checkout-steps.php",
             "type": "filter",
             "doc": {
                 "description": "Filters the shipping method description HTML element.",
@@ -8578,7 +8578,7 @@
         },
         {
             "name": "fc_shipping_method_has_cost",
-            "file": "inc/checkout-steps.php",
+            "file": "inc/compat/plugins/compat-plugin-woocommerce-subscriptions.php",
             "type": "filter",
             "doc": {
                 "description": "Filters the shipping method has cost.",
@@ -8611,7 +8611,7 @@
         },
         {
             "name": "fc_shipping_method_has_cost",
-            "file": "inc/compat/plugins/compat-plugin-woocommerce-subscriptions.php",
+            "file": "inc/checkout-steps.php",
             "type": "filter",
             "doc": {
                 "description": "Filters the shipping method has cost.",
@@ -8760,7 +8760,7 @@
         },
         {
             "name": "fc_shipping_method_option_image_html",
-            "file": "inc/checkout-steps.php",
+            "file": "inc/compat/plugins/compat-plugin-woocommerce-subscriptions.php",
             "type": "filter",
             "doc": {
                 "description": "Filters the HTML for the shipping method option image.",
@@ -8793,7 +8793,7 @@
         },
         {
             "name": "fc_shipping_method_option_image_html",
-            "file": "inc/compat/plugins/compat-plugin-woocommerce-subscriptions.php",
+            "file": "inc/checkout-steps.php",
             "type": "filter",
             "doc": {
                 "description": "Filters the HTML for the shipping method option image.",
@@ -8826,7 +8826,7 @@
         },
         {
             "name": "fc_shipping_method_option_image_markup",
-            "file": "inc/checkout-steps.php",
+            "file": "inc/compat/plugins/compat-plugin-woocommerce-subscriptions.php",
             "type": "filter",
             "doc": {
                 "description": "Filters the HTML for the shipping method option image.",
@@ -8867,7 +8867,7 @@
         },
         {
             "name": "fc_shipping_method_option_image_markup",
-            "file": "inc/compat/plugins/compat-plugin-woocommerce-subscriptions.php",
+            "file": "inc/checkout-steps.php",
             "type": "filter",
             "doc": {
                 "description": "Filters the HTML for the shipping method option image.",
@@ -8908,7 +8908,7 @@
         },
         {
             "name": "fc_shipping_method_option_label_markup",
-            "file": "inc/checkout-steps.php",
+            "file": "inc/compat/plugins/compat-plugin-woocommerce-subscriptions.php",
             "type": "filter",
             "doc": {
                 "description": "Filters the label markup of a shipping method option.",
@@ -8941,7 +8941,7 @@
         },
         {
             "name": "fc_shipping_method_option_label_markup",
-            "file": "inc/compat/plugins/compat-plugin-woocommerce-subscriptions.php",
+            "file": "inc/checkout-steps.php",
             "type": "filter",
             "doc": {
                 "description": "Filters the label markup of a shipping method option.",
@@ -9088,39 +9088,6 @@
         },
         {
             "name": "fc_shipping_method_option_price",
-            "file": "inc/checkout-steps.php",
-            "type": "filter",
-            "doc": {
-                "description": "Filters the shipping method option price.",
-                "long_description": "",
-                "tags": [
-                    {
-                        "name": "since",
-                        "content": "3.0.2"
-                    },
-                    {
-                        "name": "param",
-                        "content": "Method costs.",
-                        "types": [
-                            "mixed"
-                        ],
-                        "variable": "$method_costs"
-                    },
-                    {
-                        "name": "param",
-                        "content": "Method.",
-                        "types": [
-                            "\\WC_Shipping_Rate"
-                        ],
-                        "variable": "$method"
-                    }
-                ],
-                "long_description_html": ""
-            },
-            "args": 2
-        },
-        {
-            "name": "fc_shipping_method_option_price",
             "file": "inc/compat/plugins/compat-plugin-woocommerce-subscriptions.php",
             "type": "filter",
             "doc": {
@@ -9153,8 +9120,41 @@
             "args": 2
         },
         {
-            "name": "fc_shipping_method_option_price_markup",
+            "name": "fc_shipping_method_option_price",
             "file": "inc/checkout-steps.php",
+            "type": "filter",
+            "doc": {
+                "description": "Filters the shipping method option price.",
+                "long_description": "",
+                "tags": [
+                    {
+                        "name": "since",
+                        "content": "3.0.2"
+                    },
+                    {
+                        "name": "param",
+                        "content": "Method costs.",
+                        "types": [
+                            "mixed"
+                        ],
+                        "variable": "$method_costs"
+                    },
+                    {
+                        "name": "param",
+                        "content": "Method.",
+                        "types": [
+                            "\\WC_Shipping_Rate"
+                        ],
+                        "variable": "$method"
+                    }
+                ],
+                "long_description_html": ""
+            },
+            "args": 2
+        },
+        {
+            "name": "fc_shipping_method_option_price_markup",
+            "file": "inc/compat/plugins/compat-plugin-woocommerce-subscriptions.php",
             "type": "filter",
             "doc": {
                 "description": "Filters the HTML for the shipping method option price.",
@@ -9195,7 +9195,7 @@
         },
         {
             "name": "fc_shipping_method_option_price_markup",
-            "file": "inc/compat/plugins/compat-plugin-woocommerce-subscriptions.php",
+            "file": "inc/checkout-steps.php",
             "type": "filter",
             "doc": {
                 "description": "Filters the HTML for the shipping method option price.",
@@ -9286,7 +9286,7 @@
         },
         {
             "name": "fc_shipping_method_substep_text_chosen_method_label",
-            "file": "inc/checkout-steps.php",
+            "file": "inc/compat/plugins/compat-plugin-woocommerce-subscriptions.php",
             "type": "filter",
             "doc": {
                 "description": "Filters the label for the shipping method substep text chosen method.",
@@ -9319,7 +9319,7 @@
         },
         {
             "name": "fc_shipping_method_substep_text_chosen_method_label",
-            "file": "inc/compat/plugins/compat-plugin-woocommerce-subscriptions.php",
+            "file": "inc/checkout-steps.php",
             "type": "filter",
             "doc": {
                 "description": "Filters the label for the shipping method substep text chosen method.",
@@ -9352,7 +9352,7 @@
         },
         {
             "name": "fc_shipping_method_substep_text_package_destination_data",
-            "file": "inc/checkout-steps.php",
+            "file": "inc/compat/plugins/compat-plugin-woocommerce-subscriptions.php",
             "type": "filter",
             "doc": {
                 "description": "Filters the shipping method substep text package destination data.",
@@ -9372,11 +9372,11 @@
                     },
                     {
                         "name": "param",
-                        "content": "Zero-based package index.",
+                        "content": "Recurring cart package key.",
                         "types": [
-                            "int"
+                            "mixed"
                         ],
-                        "variable": "$package_index"
+                        "variable": "$recurring_cart_package_key"
                     },
                     {
                         "name": "param",
@@ -9388,11 +9388,11 @@
                     },
                     {
                         "name": "param",
-                        "content": "Chosen method.",
+                        "content": "Chosen recurring method.",
                         "types": [
-                            "string"
+                            "mixed"
                         ],
-                        "variable": "$chosen_method"
+                        "variable": "$chosen_recurring_method"
                     },
                     {
                         "name": "param",
@@ -9409,7 +9409,7 @@
         },
         {
             "name": "fc_shipping_method_substep_text_package_destination_data",
-            "file": "inc/compat/plugins/compat-plugin-woocommerce-subscriptions.php",
+            "file": "inc/checkout-steps.php",
             "type": "filter",
             "doc": {
                 "description": "Filters the shipping method substep text package destination data.",
@@ -9429,63 +9429,6 @@
                     },
                     {
                         "name": "param",
-                        "content": "Recurring cart package key.",
-                        "types": [
-                            "mixed"
-                        ],
-                        "variable": "$recurring_cart_package_key"
-                    },
-                    {
-                        "name": "param",
-                        "content": "Shipping package data.",
-                        "types": [
-                            "array"
-                        ],
-                        "variable": "$package"
-                    },
-                    {
-                        "name": "param",
-                        "content": "Chosen recurring method.",
-                        "types": [
-                            "mixed"
-                        ],
-                        "variable": "$chosen_recurring_method"
-                    },
-                    {
-                        "name": "param",
-                        "content": "Method.",
-                        "types": [
-                            "\\WC_Shipping_Rate"
-                        ],
-                        "variable": "$method"
-                    }
-                ],
-                "long_description_html": ""
-            },
-            "args": 5
-        },
-        {
-            "name": "fc_shipping_method_substep_text_package_destination_text",
-            "file": "inc/checkout-steps.php",
-            "type": "filter",
-            "doc": {
-                "description": "Filters the shipping method substep text package destination text.",
-                "long_description": "",
-                "tags": [
-                    {
-                        "name": "since",
-                        "content": "3.0.3"
-                    },
-                    {
-                        "name": "param",
-                        "content": "Destination text.",
-                        "types": [
-                            "string"
-                        ],
-                        "variable": "$destination_text"
-                    },
-                    {
-                        "name": "param",
                         "content": "Zero-based package index.",
                         "types": [
                             "int"
@@ -9579,11 +9522,11 @@
             "args": 5
         },
         {
-            "name": "fc_shipping_method_substep_text_package_review_text_lines",
+            "name": "fc_shipping_method_substep_text_package_destination_text",
             "file": "inc/checkout-steps.php",
             "type": "filter",
             "doc": {
-                "description": "Filters the shipping method substep text package review text lines.",
+                "description": "Filters the shipping method substep text package destination text.",
                 "long_description": "",
                 "tags": [
                     {
@@ -9592,11 +9535,11 @@
                     },
                     {
                         "name": "param",
-                        "content": "Package review text lines.",
+                        "content": "Destination text.",
                         "types": [
                             "string"
                         ],
-                        "variable": "$package_review_text_lines"
+                        "variable": "$destination_text"
                     },
                     {
                         "name": "param",
@@ -9693,11 +9636,11 @@
             "args": 5
         },
         {
-            "name": "fc_shipping_method_substep_text_package_review_text_lines_before_contents",
+            "name": "fc_shipping_method_substep_text_package_review_text_lines",
             "file": "inc/checkout-steps.php",
             "type": "filter",
             "doc": {
-                "description": "Filters the shipping method substep text package review text lines before contents.",
+                "description": "Filters the shipping method substep text package review text lines.",
                 "long_description": "",
                 "tags": [
                     {
@@ -9792,6 +9735,63 @@
                             "mixed"
                         ],
                         "variable": "$chosen_recurring_method"
+                    },
+                    {
+                        "name": "param",
+                        "content": "Method.",
+                        "types": [
+                            "\\WC_Shipping_Rate"
+                        ],
+                        "variable": "$method"
+                    }
+                ],
+                "long_description_html": ""
+            },
+            "args": 5
+        },
+        {
+            "name": "fc_shipping_method_substep_text_package_review_text_lines_before_contents",
+            "file": "inc/checkout-steps.php",
+            "type": "filter",
+            "doc": {
+                "description": "Filters the shipping method substep text package review text lines before contents.",
+                "long_description": "",
+                "tags": [
+                    {
+                        "name": "since",
+                        "content": "3.0.3"
+                    },
+                    {
+                        "name": "param",
+                        "content": "Package review text lines.",
+                        "types": [
+                            "string"
+                        ],
+                        "variable": "$package_review_text_lines"
+                    },
+                    {
+                        "name": "param",
+                        "content": "Zero-based package index.",
+                        "types": [
+                            "int"
+                        ],
+                        "variable": "$package_index"
+                    },
+                    {
+                        "name": "param",
+                        "content": "Shipping package data.",
+                        "types": [
+                            "array"
+                        ],
+                        "variable": "$package"
+                    },
+                    {
+                        "name": "param",
+                        "content": "Chosen method.",
+                        "types": [
+                            "string"
+                        ],
+                        "variable": "$chosen_method"
                     },
                     {
                         "name": "param",
