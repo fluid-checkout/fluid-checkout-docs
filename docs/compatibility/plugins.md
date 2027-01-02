@@ -41,7 +41,7 @@ Payment plugins with explicit compatibility code.
 - Svea Checkout for WooCommerce
 - Tamara Checkout
 - Tilopay
-- Up2pay e-Transactions. **Fluid Checkout PRO**
+- Up2pay e-Transactions WooCommerce Payment Gateway. **Fluid Checkout PRO**. [See the guide](/compatibility/plugins/up2pay/).
 - WooCommerce Amazon Pay. [See the guide](/compatibility/plugins/amazon-pay/).
 - WooCommerce Authorize.Net Gateway. [See the guide](/compatibility/plugins/woocommerce-gateway-authorize-net-cim/).
 - WooCommerce Bambora Gateway
@@ -90,8 +90,8 @@ Shipping methods, pickup points, delivery dates, and labels.
 - Estimated Delivery Date Plugin For WooCommerce. **Fluid Checkout PRO**
 - Flat Rate Shipping Method for WooCommerce. [See the guide](/compatibility/plugins/flat-rate-shipping/).
 - Flexible Shipping. [See the guide](/compatibility/plugins/flexible-shipping/).
-- Free Shipping Label. **Fluid Checkout PRO**
-- GLS Shipping for WooCommerce
+- Free Shipping Label and Progress Bar for WooCommerce. **Fluid Checkout PRO**. [See the guide](/compatibility/plugins/free-shipping-label/).
+- GLS Shipping for WooCommerce. [See the guide](/compatibility/plugins/gls-shipping/).
 - Hungarian Pickup Points and Shipping Labels for WooCommerce. [See the guide](/compatibility/plugins/hungarian-pickup-points/).
 - LP Express Shipping Method for WooCommerce
 - Mondial Relay - WordPress
@@ -145,20 +145,20 @@ Coupons, loyalty points, gift cards, and dynamic pricing.
 - Advanced Coupons for WooCommerce Free. Loyalty points and store credit show before the checkout steps. [See the guide](/compatibility/plugins/advanced-coupons/).
 - Free Gifts for WooCommerce. **Fluid Checkout PRO**. [See the guide](/compatibility/plugins/free-gifts/).
 - Gift Cards - Coupon Input
+- Loyalty Points Rewards and Referral for WooCommerce – WPLoyalty (free and Pro). **Fluid Checkout PRO**. [See the guide](/compatibility/plugins/wployalty/).
 - Loyalty Program for WooCommerce (for Advanced Coupons)
 - WooCommerce Buy One Get One Free
 - WooCommerce Gift Cards. **Fluid Checkout PRO**. [See the guide](/compatibility/plugins/woocommerce-gift-cards/).
 - WooCommerce Points and Rewards. **Fluid Checkout PRO**. [See the guide](/compatibility/plugins/woocommerce-points-and-rewards/).
 - WooCommerce Quantity Discounts, Rules and Swatches
 - WooCommerce Smart Coupons. Choose where the available coupons show in the Fluid Checkout integration settings. [See the guide](/compatibility/plugins/smart-coupons/).
-- WPLoyalty (free and Pro). **Fluid Checkout PRO**
 
 ## Quantity limits (2) {/* #quantity-limits */}
 
 Plugins that limit or step product quantities.
 
 - Min Max Step Quantity Limits Manager for WooCommerce by WPFactory (free and Pro). **Fluid Checkout PRO**
-- WooCommerce Quantity Manager (by Barn2). **Fluid Checkout PRO**
+- WooCommerce Quantity Manager (by Barn2 Plugins). **Fluid Checkout PRO**. [See the guide](/compatibility/plugins/quantity-manager/).
 
 ## Subscriptions (3) {/* #subscriptions */}
 
@@ -183,7 +183,7 @@ Invoices, packing slips, and similar documents.
 - Challan - PDF Invoice and Packing Slip by WebAppick (free and Pro). **Fluid Checkout PRO**. [See the guide](/compatibility/plugins/challan/).
 - SuperFaktúra WooCommerce
 - WooCommerce PDF Invoices and Packing Slips. [See the guide](/compatibility/plugins/woocommerce-pdf-invoices-packing-slips/).
-- WooCommerce Print Invoices/Packing Lists. **Fluid Checkout PRO**
+- WooCommerce Print Invoices/Packing Lists. **Fluid Checkout PRO**. [See the guide](/compatibility/plugins/print-invoices-packing-lists/).
 
 ## Tax and EU checkout (6) {/* #tax-and-eu-checkout */}
 
