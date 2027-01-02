@@ -58,7 +58,7 @@ import Head from '@docusaurus/Head';
 
 # Compatibility with Phlox Theme for WooCommerce
 
-Fluid Checkout has compatibility code for the Phlox theme, available since Lite 1.4.0. Fluid Checkout adapts the checkout container, fields and payment method labels to Phlox. Fluid Checkout PRO adds matching changes for the cart page. This page covers Phlox in the theme folder phlox. Phlox Pro, in the folder phlox-pro, has separate compatibility files.
+Fluid Checkout has compatibility code for the Phlox theme, available since Lite 1.4.0. Fluid Checkout adapts the checkout container, fields and payment method labels to Phlox. Fluid Checkout PRO adds matching changes for the cart page. This page covers Phlox in the theme folder phlox. Phlox Pro, in the folder phlox-pro, has separate compatibility files. Phlox Core Elements is a companion plugin with its own guide: [Phlox Core Elements compatibility](https://docs.fluidcheckout.com/compatibility/plugins/phlox-core-elements/).
 
 We recommend that you check the checkout and cart on a staging site before going live.
 

@@ -99,7 +99,7 @@ Checkout styles (Lite): Lite makes these changes:
 
 Theme scripts (Lite): on the checkout page, when "Checkout template" is set to "Theme's header and footer", Lite removes two of the theme's scripts. Lite keeps these scripts on the order received and order pay pages, and when the checkout uses "Distraction free header and footer". Check the checkout, including the theme's header and footer, on a staging site before going live.
 
-If your site uses the separate free Phlox theme, see its guide, [Phlox compatibility](https://docs.fluidcheckout.com/compatibility/themes/phlox/). For other compatible themes, see [Theme compatibility](https://docs.fluidcheckout.com/compatibility/themes/).
+If your site uses the separate free Phlox theme, see its guide, [Phlox compatibility](https://docs.fluidcheckout.com/compatibility/themes/phlox/). Phlox Core Elements is a companion plugin with its own guide: [Phlox Core Elements compatibility](https://docs.fluidcheckout.com/compatibility/plugins/phlox-core-elements/). For other compatible themes, see [Theme compatibility](https://docs.fluidcheckout.com/compatibility/themes/).
 
 ![Checkout with the theme active and the default distraction free header and footer.](./img/phlox-pro-checkout-distraction-free.webp)
 

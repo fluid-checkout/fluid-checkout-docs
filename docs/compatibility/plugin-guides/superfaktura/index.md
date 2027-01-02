@@ -112,6 +112,10 @@ Before going live, check the following on a staging site:
 - Billing step with "Buy as Business client" unchecked
 - Checkout update after changing "VAT #"
 
+## Known issues
+
+- Company name for business clients: in version 5.1.1, in Lite and PRO, when "Add company billing fields to checkout" is on (the default), checking "Buy as Business client" shows the ID #, TAX ID # and VAT # fields but keeps the Company name field hidden. If Company name is set as required, customers are asked to fill in a field they can't see. Before going live, check the business client fields on a staging site.
+
 ## Get started
 
 [Get Lite on WordPress.org](https://wordpress.org/plugins/fluid-checkout/) · [Get PRO](https://fluidcheckout.com/pricing/) · [Getting started guide](https://fluidcheckout.com/docs/getting-started-fluid-checkout/)

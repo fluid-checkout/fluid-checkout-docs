@@ -109,6 +109,7 @@ Hezarfen settings are in WooCommerce > Settings > Hezarfen:
 ## Known issues
 
 - Checkout field display: in version 5.1.1, while Hezarfen is active, Lite does not apply its usual adjustments to checkout fields, such as the email description, autocomplete and showing the email field first. PRO includes this Lite compatibility code, so the same change happens in PRO. Check the checkout fields on a staging site before going live.
+- Field icons and descriptions after switching to Turkey: in version 5.1.1, after the country is switched to Turkey, the validation check icon can overlap the dropdown arrow on Hezarfen's select fields, and the "House number and street name" description can stay under the Neighborhood field until the checkout fields refresh. Before going live, check the Turkish address fields on a staging site.
 
 ## Get started
 
