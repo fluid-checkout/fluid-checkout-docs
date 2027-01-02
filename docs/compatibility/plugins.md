@@ -28,6 +28,7 @@ Payment plugins with explicit compatibility code.
 - Mollie Payments for WooCommerce
 - Nets Easy for WooCommerce. [See the guide](/compatibility/plugins/nets-easy/).
 - PagSeguro for WooCommerce
+- Payment Gateway of PayPal for WooCommerce (by ThemeHigh). [See the guide](/compatibility/plugins/themehigh-paypal/).
 - Payment Plugins Braintree for WooCommerce. **Fluid Checkout PRO**
 - Payment Plugins for PayPal WooCommerce. [See the guide](/compatibility/plugins/payment-plugins-paypal/).
 - Payment Plugins for Stripe WooCommerce. [See the guide](/compatibility/plugins/payment-plugins-stripe/).
@@ -41,7 +42,6 @@ Payment plugins with explicit compatibility code.
 - Tamara Checkout
 - Tilopay
 - Up2pay e-Transactions. **Fluid Checkout PRO**
-- WebToffee PayPal Express Checkout Payment Gateway for WooCommerce. [See the guide](/compatibility/plugins/themehigh-paypal/).
 - WooCommerce Amazon Pay. [See the guide](/compatibility/plugins/amazon-pay/).
 - WooCommerce Authorize.Net Gateway. [See the guide](/compatibility/plugins/woocommerce-gateway-authorize-net-cim/).
 - WooCommerce Bambora Gateway
@@ -59,12 +59,12 @@ With Fluid Checkout PRO, express payment buttons such as Google Pay, Apple Pay, 
 - Dintero Checkout for WooCommerce
 - Kustom Checkout for WooCommerce (formerly Klarna Checkout for WooCommerce)
 - Nets Easy for WooCommerce
+- Payment Gateway of PayPal for WooCommerce (by ThemeHigh). [See the guide](/compatibility/plugins/themehigh-paypal/).
 - Payment Plugins Braintree for WooCommerce
 - Payment Plugins for PayPal WooCommerce. [See the guide](/compatibility/plugins/payment-plugins-paypal/).
 - Payment Plugins for Stripe WooCommerce. [See the guide](/compatibility/plugins/payment-plugins-stripe/).
 - PaysonCheckout for WooCommerce
 - Svea Checkout for WooCommerce
-- WebToffee PayPal Express Checkout Payment Gateway for WooCommerce. [See the guide](/compatibility/plugins/themehigh-paypal/).
 - WooCommerce Amazon Pay. [See the guide](/compatibility/plugins/amazon-pay/).
 - WooCommerce Stripe Payment Gateway
 - WooPayments
@@ -81,7 +81,7 @@ Shipping methods, pickup points, delivery dates, and labels.
 - Biteship for WooCommerce
 - BOX NOW Delivery Croatia
 - BRT Fermopoint
-- Calculadora de frete melhorada para lojas brasileiras. **Fluid Checkout PRO**. [See the guide](/compatibility/plugins/better-shipping-calculator-brazil/).
+- Campos Checkout Brasileiro para WooCommerce (by Link Nacional). **Fluid Checkout PRO**. [See the guide](/compatibility/plugins/better-shipping-calculator-brazil/).
 - Colissimo shipping methods for WooCommerce. [See the guide](/compatibility/plugins/colissimo/).
 - CurieRO
 - Delivery and Pickup Date Time for WooCommerce by CodeRockz (free and Pro). **Fluid Checkout PRO**. [See the guide](/compatibility/plugins/coderockz-delivery-date-time/).
