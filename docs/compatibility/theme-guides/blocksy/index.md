@@ -58,7 +58,7 @@ import Head from '@docusaurus/Head';
 
 # Compatibility with Blocksy Theme for WooCommerce
 
-Fluid Checkout has compatibility code for the Blocksy theme by CreativeThemes and for Blocksy Companion (Premium). Lite adjusts the quantity fields, the sticky elements and the field styles for Blocksy, and supports the Blocksy light and dark color modes with Blocksy Companion (Premium). With the PRO side cart on, the Blocksy header cart opens the side cart. This page covers what the compatibility code does, the difference between Lite and PRO, and the settings that matter.
+Fluid Checkout has compatibility code for the Blocksy theme by CreativeThemes and for Blocksy Companion (Premium). Lite adjusts the quantity fields, the sticky elements and the field styles for Blocksy, and supports the Blocksy light and dark color modes with Blocksy Companion (Premium). With the PRO side cart on, the Blocksy header cart opens the side cart. This page covers what the compatibility code does, the difference between Lite and PRO, and the settings that matter. Blocksy Companion (Premium) also has its own guide: [Blocksy Companion Pro compatibility](https://docs.fluidcheckout.com/compatibility/plugins/blocksy-companion-pro/).
 
 We recommend that you check the checkout and cart on a staging site before going live.
 

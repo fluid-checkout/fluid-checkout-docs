@@ -83,6 +83,10 @@ No setting turns this compatibility on or off. The compatibility code loads auto
 
 Before going live: on a staging site, check the city dropdown on the cart page, the checkout page and the edit address page.
 
+## Known issues
+
+- Validation icon on the city dropdown: in version 5.1.1, after a valid city is picked, the validation check icon can overlap the dropdown arrow on the city field. Before going live, check the city field on a staging site.
+
 ## Get started
 
 [Get Lite on WordPress.org](https://wordpress.org/plugins/fluid-checkout/) · [Get PRO](https://fluidcheckout.com/pricing/) · [Getting started guide](https://fluidcheckout.com/docs/getting-started-fluid-checkout/)

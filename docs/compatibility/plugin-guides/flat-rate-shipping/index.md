@@ -68,7 +68,7 @@ import Head from '@docusaurus/Head';
 
 # Compatibility with Flat Rate Shipping Method for WooCommerce
 
-Fluid Checkout has compatibility code for Flat Rate Shipping Method for WooCommerce by Dotstore, available since Lite 4.1.2. It shows the shipping plugin's tooltips next to shipping method names and adds estimated delivery information to shipping method descriptions. Fluid Checkout PRO applies the same tooltip styles to its cart page.
+Fluid Checkout has compatibility code for Flat Rate Shipping Method for WooCommerce by Dotstore, available since Lite 4.1.2. It shows the shipping plugin's tooltips next to shipping method names and adds estimated delivery information to shipping method descriptions. Fluid Checkout PRO applies the same tooltip styles to its cart page. Advanced Flat Rate Shipping For WooCommerce Premium is a separate product with its own guide: [Advanced Flat Rate Shipping Premium compatibility](https://docs.fluidcheckout.com/compatibility/plugins/advanced-flat-rate-shipping-premium/).
 
 We recommend that you check the cart and checkout on a staging site before going live.
 

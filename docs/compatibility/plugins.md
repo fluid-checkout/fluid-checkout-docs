@@ -18,7 +18,7 @@ Where a plugin needs a specific setting, the entry has a short note and a link t
 
 Payment plugins with explicit compatibility code.
 
-- Deposits and Partial Payments for WooCommerce - Pro. **Fluid Checkout PRO**
+- Deposits & Partial Payments for WooCommerce (Pro). **Fluid Checkout PRO**. [See the guide](/compatibility/plugins/deposits-partial-payments-pro/).
 - Dintero Checkout for WooCommerce
 - FunnelKit Stripe Payment Gateway. **Fluid Checkout PRO**. [See the guide](/compatibility/plugins/funnelkit-stripe/).
 - Integration Rede for WooCommerce
@@ -77,16 +77,16 @@ WooCommerce PayPal Payments, Mollie Payments for WooCommerce, and Amazon Payment
 
 Shipping methods, pickup points, delivery dates, and labels.
 
-- Advanced Flat Rate Shipping For WooCommerce Premium
+- Advanced Flat Rate Shipping For WooCommerce Premium. [See the guide](/compatibility/plugins/advanced-flat-rate-shipping-premium/).
 - Biteship for WooCommerce
 - BOX NOW Delivery Croatia
-- BRT Fermopoint
+- BRT Fermopoint. [See the guide](/compatibility/plugins/brt-fermopoint/).
 - Campos Checkout Brasileiro para WooCommerce (by Link Nacional). **Fluid Checkout PRO**. [See the guide](/compatibility/plugins/better-shipping-calculator-brazil/).
 - Colissimo shipping methods for WooCommerce. [See the guide](/compatibility/plugins/colissimo/).
-- CurieRO
+- CurieRO. [See the guide](/compatibility/plugins/curiero/).
 - Delivery and Pickup Date Time for WooCommerce by CodeRockz (free and Pro). **Fluid Checkout PRO**. [See the guide](/compatibility/plugins/coderockz-delivery-date-time/).
 - DPD Baltic Shipping. [See the guide](/compatibility/plugins/dpd-baltic/).
-- ELEX EasyPost Shipping Plugin
+- ELEX EasyPost Shipping Plugin (UPS, FedEx, Canada Post & USPS). [See the guide](/compatibility/plugins/elex-easypost/).
 - Estimated Delivery Date Plugin For WooCommerce. **Fluid Checkout PRO**
 - Flat Rate Shipping Method for WooCommerce. [See the guide](/compatibility/plugins/flat-rate-shipping/).
 - Flexible Shipping. [See the guide](/compatibility/plugins/flexible-shipping/).
@@ -129,10 +129,10 @@ Address autocomplete, postcode checkers, and city or region lists.
 
 Plugins that add or edit checkout fields.
 
+- Additional Terms Lite for WooCommerce and Woo Additional Terms (PRO). [See the guide](/compatibility/plugins/woo-additional-terms/).
 - Brazilian Market on WooCommerce. [See the guide](/compatibility/plugins/brazilian-market/).
 - Checkout Field Editor for WooCommerce by ThemeHigh (free and Pro). Its Address Autofill option is not supported. Use Google Address Autocomplete in Fluid Checkout PRO instead. [See the guide](/compatibility/plugins/checkout-field-editor/).
 - Flexible Checkout Fields (free and Pro). [See the guide](/compatibility/plugins/flexible-checkout-fields/).
-- Woo Additional Terms (free and Pro)
 - YITH WooCommerce Checkout Manager. [See the guide](/compatibility/plugins/yith-checkout-manager/).
 
 Not compatible, and not included in Checkout fields: Checkout Fields Manager for WooCommerce (WooCommerce Checkout Manager) by QuadLayers. Checkout Field Editor by ThemeHigh is the plugin we support instead. [See the QuadLayers guide](/compatibility/plugins/quadlayers-checkout-manager/).
@@ -201,7 +201,7 @@ Tax, VAT, and country-specific checkout plugins.
 Email marketing, abandoned carts, and upsells.
 
 - ActiveCampaign for WooCommerce. **Fluid Checkout PRO**. [See the guide](/compatibility/plugins/activecampaign/).
-- AutomateWoo - Birthdays Add-on
+- AutomateWoo (Birthdays Add-on). [See the guide](/compatibility/plugins/automatewoo-birthdays/).
 - Brevo for WooCommerce (formerly Sendinblue). [See the guide](/compatibility/plugins/brevo/).
 - Cart Abandonment Recovery Pro for WooCommerce. [See the guide](/compatibility/plugins/cart-abandonment-recovery-pro/).
 - CartBounty (free and Pro). [See the guide](/compatibility/plugins/cartbounty/).
@@ -235,7 +235,7 @@ Social login, phone login, and email verification.
 
 Captcha, firewalls, and checkout spam protection.
 
-- Captcha Pro
+- Captcha Pro by BestWebSoft. [See the guide](/compatibility/plugins/captcha-pro/).
 - Koala Google reCAPTCHA for WooCommerce. **Fluid Checkout PRO**
 - VerifyPass
 - Wordfence Login Security
@@ -268,12 +268,12 @@ Plugins that ship with a theme. The matching theme is on the themes page when it
 - Astra Pro
 - Auxin Shop
 - Avada Builder
-- Blocksy Companion Pro
+- Blocksy Companion (Premium). [See the guide](/compatibility/plugins/blocksy-companion-pro/).
 - Botiga Pro. **Fluid Checkout PRO**
 - Ettore Core
 - GP Premium
 - Kadence Shop Kit
-- Phlox Core Elements. **Fluid Checkout PRO**
+- Phlox Core Elements. **Fluid Checkout PRO**. [See the guide](/compatibility/plugins/phlox-core-elements/).
 - Qode Framework
 - Storefront Powerpack. Its checkout layout options are turned off while Fluid Checkout is active. [See the guide](/compatibility/plugins/storefront-powerpack/).
 - TemplateMela Autorapid
