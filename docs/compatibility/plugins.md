@@ -28,6 +28,7 @@ Payment plugins with explicit compatibility code.
 - Mollie Payments for WooCommerce
 - Nets Easy for WooCommerce. [See the guide](/compatibility/plugins/nets-easy/).
 - PagSeguro for WooCommerce
+- Payment Gateway of PayPal for WooCommerce (by ThemeHigh). [See the guide](/compatibility/plugins/themehigh-paypal/).
 - Payment Plugins Braintree for WooCommerce. **Fluid Checkout PRO**
 - Payment Plugins for PayPal WooCommerce. [See the guide](/compatibility/plugins/payment-plugins-paypal/).
 - Payment Plugins for Stripe WooCommerce. [See the guide](/compatibility/plugins/payment-plugins-stripe/).
@@ -35,13 +36,12 @@ Payment plugins with explicit compatibility code.
 - PayPlus Payment Gateway. Partial support.
 - PaysonCheckout for WooCommerce. [See the guide](/compatibility/plugins/paysoncheckout/).
 - Rede WooCommerce
-- Revolut Gateway for WooCommerce
+- Revolut Gateway for WooCommerce. [See the guide](/compatibility/plugins/revolut-gateway/).
 - Rvvup for WooCommerce
 - Svea Checkout for WooCommerce
 - Tamara Checkout
 - Tilopay
 - Up2pay e-Transactions. **Fluid Checkout PRO**
-- WebToffee PayPal Express Checkout Payment Gateway for WooCommerce
 - WooCommerce Amazon Pay. [See the guide](/compatibility/plugins/amazon-pay/).
 - WooCommerce Authorize.Net Gateway. [See the guide](/compatibility/plugins/woocommerce-gateway-authorize-net-cim/).
 - WooCommerce Bambora Gateway
@@ -59,12 +59,12 @@ With Fluid Checkout PRO, express payment buttons such as Google Pay, Apple Pay, 
 - Dintero Checkout for WooCommerce
 - Kustom Checkout for WooCommerce (formerly Klarna Checkout for WooCommerce)
 - Nets Easy for WooCommerce
+- Payment Gateway of PayPal for WooCommerce (by ThemeHigh). [See the guide](/compatibility/plugins/themehigh-paypal/).
 - Payment Plugins Braintree for WooCommerce
 - Payment Plugins for PayPal WooCommerce. [See the guide](/compatibility/plugins/payment-plugins-paypal/).
 - Payment Plugins for Stripe WooCommerce. [See the guide](/compatibility/plugins/payment-plugins-stripe/).
 - PaysonCheckout for WooCommerce
 - Svea Checkout for WooCommerce
-- WebToffee PayPal Express Checkout Payment Gateway for WooCommerce
 - WooCommerce Amazon Pay. [See the guide](/compatibility/plugins/amazon-pay/).
 - WooCommerce Stripe Payment Gateway
 - WooPayments
@@ -81,18 +81,18 @@ Shipping methods, pickup points, delivery dates, and labels.
 - Biteship for WooCommerce
 - BOX NOW Delivery Croatia
 - BRT Fermopoint
-- Calculadora de frete melhorada para lojas brasileiras. **Fluid Checkout PRO**
+- Campos Checkout Brasileiro para WooCommerce (by Link Nacional). **Fluid Checkout PRO**. [See the guide](/compatibility/plugins/better-shipping-calculator-brazil/).
 - Colissimo shipping methods for WooCommerce. [See the guide](/compatibility/plugins/colissimo/).
 - CurieRO
 - Delivery and Pickup Date Time for WooCommerce by CodeRockz (free and Pro). **Fluid Checkout PRO**. [See the guide](/compatibility/plugins/coderockz-delivery-date-time/).
 - DPD Baltic Shipping
 - ELEX EasyPost Shipping Plugin
 - Estimated Delivery Date Plugin For WooCommerce. **Fluid Checkout PRO**
-- Flat Rate Shipping Method for WooCommerce
+- Flat Rate Shipping Method for WooCommerce. [See the guide](/compatibility/plugins/flat-rate-shipping/).
 - Flexible Shipping. [See the guide](/compatibility/plugins/flexible-shipping/).
 - Free Shipping Label. **Fluid Checkout PRO**
 - GLS Shipping for WooCommerce
-- Hungarian Pickup Points and Shipping Labels for WooCommerce
+- Hungarian Pickup Points and Shipping Labels for WooCommerce. [See the guide](/compatibility/plugins/hungarian-pickup-points/).
 - LP Express Shipping Method for WooCommerce
 - Mondial Relay - WordPress
 - MyParcel. Delivery options always show below the shipping methods. [See the guide](/compatibility/plugins/myparcel/).
@@ -141,7 +141,7 @@ Not compatible, and not included in Checkout fields: Checkout Fields Manager for
 
 Coupons, loyalty points, gift cards, and dynamic pricing.
 
-- Acowebs WooCommerce Dynamic Pricing (free and Pro)
+- Acowebs WooCommerce Dynamic Pricing (free and Pro). [See the guide](/compatibility/plugins/aco-dynamic-pricing/).
 - Advanced Coupons for WooCommerce Free. Loyalty points and store credit show before the checkout steps. [See the guide](/compatibility/plugins/advanced-coupons/).
 - Free Gifts for WooCommerce. **Fluid Checkout PRO**. [See the guide](/compatibility/plugins/free-gifts/).
 - Gift Cards - Coupon Input
@@ -164,7 +164,7 @@ Plugins that limit or step product quantities.
 
 Subscription plugins with explicit compatibility code.
 
-- SUMO Subscriptions
+- SUMO Subscriptions. [See the guide](/compatibility/plugins/sumo-subscriptions/).
 - Woo All Products For Subscriptions. **Fluid Checkout PRO**. [See the guide](/compatibility/plugins/all-products-for-subscriptions/).
 - WooCommerce Subscriptions. [See the guide](/compatibility/plugins/woocommerce-subscriptions/).
 
@@ -180,7 +180,7 @@ Product add-ons and file uploads.
 
 Invoices, packing slips, and similar documents.
 
-- Challan - PDF Invoice and Packing Slip by WebAppick (free and Pro). **Fluid Checkout PRO**
+- Challan - PDF Invoice and Packing Slip by WebAppick (free and Pro). **Fluid Checkout PRO**. [See the guide](/compatibility/plugins/challan/).
 - SuperFaktúra WooCommerce
 - WooCommerce PDF Invoices and Packing Slips. [See the guide](/compatibility/plugins/woocommerce-pdf-invoices-packing-slips/).
 - WooCommerce Print Invoices/Packing Lists. **Fluid Checkout PRO**
@@ -200,7 +200,7 @@ Tax, VAT, and country-specific checkout plugins.
 
 Email marketing, abandoned carts, and upsells.
 
-- ActiveCampaign for WooCommerce. **Fluid Checkout PRO**
+- ActiveCampaign for WooCommerce. **Fluid Checkout PRO**. [See the guide](/compatibility/plugins/activecampaign/).
 - AutomateWoo - Birthdays Add-on
 - Brevo for WooCommerce (formerly Sendinblue). [See the guide](/compatibility/plugins/brevo/).
 - Cart Abandonment Recovery Pro for WooCommerce. [See the guide](/compatibility/plugins/cart-abandonment-recovery-pro/).
@@ -300,7 +300,7 @@ Plugins that do not fit the groups above.
 - WooCommerce Lottery Pick Number. **Fluid Checkout PRO**
 - WooCommerce Price Based on Country. **Fluid Checkout PRO**. [See the guide](/compatibility/plugins/price-based-on-country/).
 - Side Cart WooCommerce (by XootiX). **Fluid Checkout PRO**. [See the guide](/compatibility/plugins/side-cart-woocommerce/).
-- WooCommerce Side Cart Premium. **Fluid Checkout PRO**
+- WooCommerce Side Cart Premium. **Fluid Checkout PRO**. [See the guide](/compatibility/plugins/side-cart-woocommerce/).
 
 
 ## Related guides
