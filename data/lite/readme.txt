@@ -396,6 +396,11 @@ The plugin provides widget areas in strategic positions on the checkout page for
 Fluid Checkout Lite users can get help on our [support page](https://fluidcheckout.com/support/), which is the preferred way, or in the [support forum on WordPress.org](https://wordpress.org/support/plugin/fluid-checkout/). Fluid Checkout PRO users get priority support.
 
 
+= Where do I report security bugs found in this plugin? =
+
+Please report security bugs found in the source code of the Fluid Checkout for WooCommerce – Lite plugin through the [Patchstack Vulnerability Disclosure Program](https://patchstack.com/database/vdp/9bc37605-fd61-4e07-bdc3-c4e3b02098b9). The Patchstack team will assist you with verification, CVE assignment, and notify the developers of this plugin.
+
+
 == Screenshots ==
 
 1. Multi-step checkout that guides shoppers one step at a time: contact, shipping, payment.
