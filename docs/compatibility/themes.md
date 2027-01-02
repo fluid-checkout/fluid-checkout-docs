@@ -72,11 +72,11 @@ Some themes ship with a companion plugin, such as Astra Pro, GP Premium, or Bloc
 - OceanWP. Fluid Checkout replaces the theme's own multi-step checkout. [See the guide](/compatibility/themes/oceanwp/).
 - OnAir2
 - OnePress. [See the guide](/compatibility/themes/onepress/).
-- Orchid Store
+- Orchid Store. [See the guide](/compatibility/themes/orchid-store/).
 - Page Builder Framework. [See the guide](/compatibility/themes/page-builder-framework/).
 - PeakShops
 - Phlox. [See the guide](/compatibility/themes/phlox/).
-- Phlox Pro
+- Phlox Pro. [See the guide](/compatibility/themes/phlox-pro/).
 - PopularFX. [See the guide](/compatibility/themes/popularfx/).
 - Porto. [See the guide](/compatibility/themes/porto/).
 - Pressmart. You can choose to show the theme's checkout progress bar. [See the guide](/compatibility/themes/pressmart/).
@@ -89,7 +89,7 @@ Some themes ship with a companion plugin, such as Astra Pro, GP Premium, or Bloc
 - Savoy
 - Seese
 - Shoptimizer. [See the guide](/compatibility/themes/shoptimizer/).
-- SiteOrigin Corp
+- SiteOrigin Corp. [See the guide](/compatibility/themes/siteorigin-corp/).
 - Smart Home
 - Sober
 - Storefront. [See the guide](/compatibility/themes/storefront/).
