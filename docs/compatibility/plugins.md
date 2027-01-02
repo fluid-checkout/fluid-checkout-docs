@@ -29,7 +29,7 @@ Payment plugins with explicit compatibility code.
 - Nets Easy for WooCommerce. [See the guide](/compatibility/plugins/nets-easy/).
 - PagSeguro for WooCommerce
 - Payment Gateway of PayPal for WooCommerce (by ThemeHigh). [See the guide](/compatibility/plugins/themehigh-paypal/).
-- Payment Plugins Braintree for WooCommerce. **Fluid Checkout PRO**
+- Payment Plugins Braintree For WooCommerce. **Fluid Checkout PRO**. [See the guide](/compatibility/plugins/payment-plugins-braintree/).
 - Payment Plugins for PayPal WooCommerce. [See the guide](/compatibility/plugins/payment-plugins-paypal/).
 - Payment Plugins for Stripe WooCommerce. [See the guide](/compatibility/plugins/payment-plugins-stripe/).
 - PayPal Brasil para WooCommerce
@@ -39,8 +39,8 @@ Payment plugins with explicit compatibility code.
 - Revolut Gateway for WooCommerce. [See the guide](/compatibility/plugins/revolut-gateway/).
 - Rvvup for WooCommerce
 - Svea Checkout for WooCommerce
-- Tamara Checkout
-- Tilopay
+- Tamara Checkout. [See the guide](/compatibility/plugins/tamara/).
+- Tilopay. [See the guide](/compatibility/plugins/tilopay/).
 - Up2pay e-Transactions WooCommerce Payment Gateway. **Fluid Checkout PRO**. [See the guide](/compatibility/plugins/up2pay/).
 - WooCommerce Amazon Pay. [See the guide](/compatibility/plugins/amazon-pay/).
 - WooCommerce Authorize.Net Gateway. [See the guide](/compatibility/plugins/woocommerce-gateway-authorize-net-cim/).
@@ -60,7 +60,7 @@ With Fluid Checkout PRO, express payment buttons such as Google Pay, Apple Pay, 
 - Kustom Checkout for WooCommerce (formerly Klarna Checkout for WooCommerce)
 - Nets Easy for WooCommerce
 - Payment Gateway of PayPal for WooCommerce (by ThemeHigh). [See the guide](/compatibility/plugins/themehigh-paypal/).
-- Payment Plugins Braintree for WooCommerce
+- Payment Plugins Braintree For WooCommerce. [See the guide](/compatibility/plugins/payment-plugins-braintree/).
 - Payment Plugins for PayPal WooCommerce. [See the guide](/compatibility/plugins/payment-plugins-paypal/).
 - Payment Plugins for Stripe WooCommerce. [See the guide](/compatibility/plugins/payment-plugins-stripe/).
 - PaysonCheckout for WooCommerce
@@ -85,7 +85,7 @@ Shipping methods, pickup points, delivery dates, and labels.
 - Colissimo shipping methods for WooCommerce. [See the guide](/compatibility/plugins/colissimo/).
 - CurieRO
 - Delivery and Pickup Date Time for WooCommerce by CodeRockz (free and Pro). **Fluid Checkout PRO**. [See the guide](/compatibility/plugins/coderockz-delivery-date-time/).
-- DPD Baltic Shipping
+- DPD Baltic Shipping. [See the guide](/compatibility/plugins/dpd-baltic/).
 - ELEX EasyPost Shipping Plugin
 - Estimated Delivery Date Plugin For WooCommerce. **Fluid Checkout PRO**
 - Flat Rate Shipping Method for WooCommerce. [See the guide](/compatibility/plugins/flat-rate-shipping/).
@@ -117,12 +117,12 @@ Shipping methods, pickup points, delivery dates, and labels.
 Address autocomplete, postcode checkers, and city or region lists.
 
 - Fetchify
-- Hezarfen For Woocommerce
+- Hezarfen for WooCommerce. [See the guide](/compatibility/plugins/hezarfen/).
 - MkRapel Regiones y Ciudades de Chile para WooCommerce
 - Sg Checkout Location Picker for WooCommerce
 - SG Map to Address
 - States, Cities, and Places for WooCommerce. Partial support.
-- WC City Select
+- WC City Select. [See the guide](/compatibility/plugins/wc-city-select/).
 - WooCommerce NL Postcode Checker
 
 ## Checkout fields (5) {/* #checkout-fields */}
@@ -157,7 +157,7 @@ Coupons, loyalty points, gift cards, and dynamic pricing.
 
 Plugins that limit or step product quantities.
 
-- Min Max Step Quantity Limits Manager for WooCommerce by WPFactory (free and Pro). **Fluid Checkout PRO**
+- Min Max Step Quantity Limits Manager for WooCommerce by WPFactory (free and Pro). **Fluid Checkout PRO**. [See the guide](/compatibility/plugins/min-max-step-quantity/).
 - WooCommerce Quantity Manager (by Barn2 Plugins). **Fluid Checkout PRO**. [See the guide](/compatibility/plugins/quantity-manager/).
 
 ## Subscriptions (3) {/* #subscriptions */}
@@ -181,7 +181,7 @@ Product add-ons and file uploads.
 Invoices, packing slips, and similar documents.
 
 - Challan - PDF Invoice and Packing Slip by WebAppick (free and Pro). **Fluid Checkout PRO**. [See the guide](/compatibility/plugins/challan/).
-- SuperFaktúra WooCommerce
+- SuperFaktura WooCommerce. [See the guide](/compatibility/plugins/superfaktura/).
 - WooCommerce PDF Invoices and Packing Slips. [See the guide](/compatibility/plugins/woocommerce-pdf-invoices-packing-slips/).
 - WooCommerce Print Invoices/Packing Lists. **Fluid Checkout PRO**. [See the guide](/compatibility/plugins/print-invoices-packing-lists/).
 
@@ -212,7 +212,7 @@ Email marketing, abandoned carts, and upsells.
 - MailerLite - WooCommerce integration. [See the guide](/compatibility/plugins/mailerlite/).
 - MailPoet. [See the guide](/compatibility/plugins/mailpoet/).
 - Omnisend for WooCommerce. [See the guide](/compatibility/plugins/omnisend/).
-- Upsell Funnel Builder for WooCommerce
+- Upsell Funnel Builder for WooCommerce. [See the guide](/compatibility/plugins/upsell-funnel-builder/).
 
 ## Email templates (2) {/* #email-templates */}
 
@@ -291,7 +291,7 @@ Plugins that do not fit the groups above.
 - Polylang. [See the guide](/compatibility/plugins/polylang/).
 - Shop as Client for WooCommerce
 - SMS for WooCommerce. **Fluid Checkout PRO**. To use international phone numbers, turn off its phone number validation. [See the guide](/compatibility/plugins/sms-for-woocommerce/).
-- The Bluehost Plugin
+- The Bluehost Plugin. [See the guide](/compatibility/plugins/bluehost/).
 - TI WooCommerce Wishlist Premium. [See the guide](/compatibility/plugins/ti-wishlist-premium/).
 - Uncanny Groups for LearnDash. **Fluid Checkout PRO**
 - WCFM - WooCommerce Multivendor Marketplace. [See the guide](/compatibility/plugins/wcfm/).
